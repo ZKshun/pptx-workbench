@@ -6,6 +6,24 @@
 
 - [第一阶段开发说明](docs/05-v1第一阶段-页面设计与制作.md) · [Issue #4](https://github.com/ZKshun/pptx-workbench/issues/4)
 - [项目开发原则](Principle.md)
+- [基准数据与样板预览](benchmarks/README.md) · 四份课程、三套可编辑主题包
+
+## 快速验证
+
+在仓库根目录使用 Python 3.11 或更高版本。以下命令安装依赖并运行离线测试。
+
+```powershell
+python -m pip install .
+python -m unittest discover -s tests -v
+```
+
+联网运行前在环境中设置 `DEEPSEEK_API_KEY`。程序会发送课程内容、素材说明及候选预览给 DeepSeek，按模型服务计费。
+
+```powershell
+python -m src.main --lesson physics --theme academic
+```
+
+从 `outputs/<run_id>/design.json` 查看选型，从 `production.json` 查看完整页面制作稿。SQLite 记录位于 `outputs/workbench.db`。当前阶段不导出成品课件。
 
 ## 项目目标
 

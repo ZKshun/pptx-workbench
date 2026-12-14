@@ -15,6 +15,8 @@ outputs/
 # 依赖与系统缓存
 node_modules/
 .venv/
+build/
+*.egg-info/
 __pycache__/
 .DS_Store
 Thumbs.db

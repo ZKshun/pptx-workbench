@@ -1,0 +1,4 @@
+interface:
+  display_name: "制作可编辑教学主题包"
+  short_description: "制作教学课件原生样板、生成清单与预览，并核验四门基准课程"
+  default_prompt: "使用 $create-pptx-theme 为 PPTX Workbench 新增一套适合初中地理的地图册风格可编辑主题包。"

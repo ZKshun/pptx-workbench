@@ -7,6 +7,13 @@
 - [第一阶段开发说明](docs/05-v1第一阶段-页面设计与制作.md) · [Issue #4](https://github.com/ZKshun/pptx-workbench/issues/4)
 - [项目开发原则](Principle.md)
 - [基准数据与样板预览](benchmarks/README.md) · 四份课程、三套可编辑主题包
+- [目录与代码阅读顺序](docs/05-v1第一阶段-页面设计与制作.md#第一阶段目录与阅读顺序) · 跟着物理第 13 页理解两个 Agent 的分工
+
+## 新增主题包
+
+在仓库内开启 Codex 对话，使用项目技能 [`$create-pptx-theme`](.agents/skills/create-pptx-theme/SKILL.md)。
+
+> 使用 $create-pptx-theme 为初中地理增加一套地图册风格的可编辑教学主题包，完成样板、清单、预览和四门课程的离线验证。
 
 ## 快速验证
 

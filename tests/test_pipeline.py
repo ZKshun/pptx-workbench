@@ -29,9 +29,10 @@ offline.parameters = {"model": "offline"}
 class PipelineTests(unittest.TestCase):
     def test_all_combinations(self):
         lessons = {"physics": 20, "mathematics": 18, "biology": 22, "chinese": 18}
+        themes = sorted(path.name for path in Path("benchmarks/themes").iterdir() if path.is_dir())
         with TemporaryDirectory() as tmp, closing(sqlite3.connect(Path(tmp) / "workbench.db")) as db:
             for name, count in lessons.items():
-                for theme in ("academic", "nature", "humanities"):
+                for theme in themes:
                     with self.subTest(lesson=name, theme=theme):
                         folder = run(Path("benchmarks/lessons") / name, Path("benchmarks/themes") / theme,
                                      Path(tmp), offline)
@@ -54,4 +55,4 @@ class PipelineTests(unittest.TestCase):
                             self.assertEqual(result["bindings"].get("table"), page.get("table"))
                             self.assertEqual(list(result["assets"].values()), page.get("asset_ids", []))
                             self.assertEqual(result["speaker_notes"], page["speaker_notes"])
-            self.assertEqual(db.execute("SELECT count(*) FROM runs").fetchone()[0], 12)
+            self.assertEqual(db.execute("SELECT count(*) FROM runs").fetchone()[0], len(lessons) * len(themes))

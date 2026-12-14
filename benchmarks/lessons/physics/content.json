@@ -1,0 +1,666 @@
+{
+  "lesson_id": "physics",
+  "version": "1.0",
+  "title": "汽化和液化",
+  "audience": "八年级",
+  "unit": "物态变化 · 45 分钟",
+  "sources": {
+    "lesson": "本项目原创教学设计 · 汽化和液化",
+    "reference": "OpenStax Physics 11.3 https://openstax.org/books/physics/pages/11-3-phase-change-and-latent-heat"
+  },
+  "assets": {
+    "boil": {
+      "path": "assets/boil.jpg",
+      "description": "玻璃容器中上升的大量气泡"
+    },
+    "dew": {
+      "path": "assets/dew.jpg",
+      "description": "冷窗上的水滴"
+    },
+    "linen": {
+      "path": "assets/linen.jpg",
+      "description": "迎风晾晒的湿布"
+    },
+    "mist": {
+      "path": "assets/mist.jpg",
+      "description": "壶嘴与白雾之间的空隙"
+    }
+  },
+  "pages": [
+    {
+      "page_id": "p01",
+      "revision": 1,
+      "intent": "导入",
+      "title": "汽化和液化",
+      "teaching_goal": "用生活现象提出物态变化问题",
+      "sections": [
+        {
+          "id": "s1",
+          "title": "从一滴水出发",
+          "points": [
+            "湿衣服晾干后，水去了哪里？"
+          ]
+        }
+      ],
+      "asset_ids": [
+        "boil"
+      ],
+      "speaker_notes": "先展示水的图像，再让学生写下一个能被观察验证的猜想。",
+      "source_refs": [
+        {
+          "source_id": "lesson",
+          "locator": "汽化和液化"
+        }
+      ]
+    },
+    {
+      "page_id": "p02",
+      "revision": 1,
+      "intent": "目标",
+      "title": "这节课要解释什么",
+      "teaching_goal": "明确三项可检验的学习目标",
+      "sections": [
+        {
+          "id": "s1",
+          "title": "识别",
+          "points": [
+            "说清水在变化前后的状态"
+          ]
+        },
+        {
+          "id": "s2",
+          "title": "比较",
+          "points": [
+            "从位置和温度区分两种汽化"
+          ]
+        },
+        {
+          "id": "s3",
+          "title": "应用",
+          "points": [
+            "用吸放热解释身边现象"
+          ]
+        }
+      ],
+      "speaker_notes": "最后让学生对照开课时的猜想，判断自己是否能用证据修正它。",
+      "source_refs": [
+        {
+          "source_id": "lesson",
+          "locator": "这节课要解释什么"
+        }
+      ]
+    },
+    {
+      "page_id": "p03",
+      "revision": 1,
+      "intent": "观察",
+      "title": "湿衣服为何慢慢变干",
+      "teaching_goal": "区分观察事实和推断",
+      "sections": [
+        {
+          "id": "s1",
+          "title": "观察到的变化",
+          "points": [
+            "衣服越来越轻，晾衣架下没有积水。",
+            "水可能以什么状态进入了空气？"
+          ]
+        }
+      ],
+      "asset_ids": [
+        "linen"
+      ],
+      "speaker_notes": "提示学生，质量的减少不等于水消失。引导他们设计称量前后的对照。",
+      "source_refs": [
+        {
+          "source_id": "lesson",
+          "locator": "湿衣服为何慢慢变干"
+        }
+      ]
+    },
+    {
+      "page_id": "p04",
+      "revision": 1,
+      "intent": "概念",
+      "title": "从液态到气态",
+      "teaching_goal": "准确表述汽化的方向和吸热特点",
+      "sections": [
+        {
+          "id": "s1",
+          "title": "汽化",
+          "points": [
+            "物质由液态变为气态的过程。",
+            "汽化需要吸热，蒸发和沸腾都属于汽化。"
+          ]
+        }
+      ],
+      "required_terms": [
+        "吸热"
+      ],
+      "speaker_notes": "请学生先画出状态变化的箭头，再在箭头上方标注热量变化。",
+      "source_refs": [
+        {
+          "source_id": "lesson",
+          "locator": "从液态到气态"
+        }
+      ]
+    },
+    {
+      "page_id": "p05",
+      "revision": 1,
+      "intent": "探究",
+      "title": "怎样让同样的水干得更快",
+      "teaching_goal": "针对生活问题设计单变量比较",
+      "sections": [
+        {
+          "id": "s1",
+          "title": "温度",
+          "points": [
+            "冷暖不同，其他条件相同"
+          ]
+        },
+        {
+          "id": "s2",
+          "title": "表面积",
+          "points": [
+            "同量的水，铺开或聚成一滴"
+          ]
+        },
+        {
+          "id": "s3",
+          "title": "空气流动",
+          "points": [
+            "保持温度相同，比较有风和无风"
+          ]
+        }
+      ],
+      "speaker_notes": "选一组方案进行全班讨论。比较蒸发快慢时可记录相同时间内质量的减少量。提醒湿度也有影响。",
+      "source_refs": [
+        {
+          "source_id": "lesson",
+          "locator": "怎样让同样的水干得更快"
+        }
+      ]
+    },
+    {
+      "page_id": "p06",
+      "revision": 1,
+      "intent": "辨析",
+      "title": "吹风为什么会感觉更凉",
+      "teaching_goal": "根据吸热方向解释蒸发降温",
+      "sections": [
+        {
+          "id": "s1",
+          "title": "现象",
+          "points": [
+            "手背沾少量水，吹风时凉感更明显。"
+          ]
+        },
+        {
+          "id": "s2",
+          "title": "解释",
+          "points": [
+            "空气流动加快蒸发。",
+            "水蒸发从手背吸热。"
+          ]
+        }
+      ],
+      "required_terms": [
+        "吸热"
+      ],
+      "speaker_notes": "追问干燥的手背吹风也会凉吗？指出这里讨论湿润时多出的凉感，避免忽略对流散热。",
+      "source_refs": [
+        {
+          "source_id": "lesson",
+          "locator": "吹风为什么会感觉更凉"
+        }
+      ]
+    },
+    {
+      "page_id": "p07",
+      "revision": 1,
+      "intent": "过渡",
+      "title": "加热时，水又怎样汽化",
+      "teaching_goal": "把研究对象从表面蒸发转向沸腾",
+      "sections": [
+        {
+          "id": "s1",
+          "title": "新的问题",
+          "points": [
+            "水一直吸热，温度就会一直升高吗？"
+          ]
+        }
+      ],
+      "speaker_notes": "请学生先独立画出预测曲线。保留预测，稍后再与记录比较。",
+      "source_refs": [
+        {
+          "source_id": "lesson",
+          "locator": "加热时，水又怎样汽化"
+        }
+      ]
+    },
+    {
+      "page_id": "p08",
+      "revision": 1,
+      "intent": "观察",
+      "title": "气泡发生了什么变化",
+      "teaching_goal": "识别沸腾时内部产生大量气泡",
+      "sections": [
+        {
+          "id": "s1",
+          "title": "观察杯内",
+          "points": [
+            "大量气泡上升时逐渐变大，到达水面后破裂。",
+            "液体内部和表面都在汽化。"
+          ]
+        }
+      ],
+      "asset_ids": [
+        "boil"
+      ],
+      "speaker_notes": "配图用于辨认位置。一次静态画面无法证明变化趋势，应结合连续观察记录。",
+      "source_refs": [
+        {
+          "source_id": "lesson",
+          "locator": "气泡发生了什么变化"
+        }
+      ]
+    },
+    {
+      "page_id": "p09",
+      "revision": 1,
+      "intent": "步骤",
+      "title": "如何记录水温的变化",
+      "teaching_goal": "理解连续测量和公平比较",
+      "sections": [
+        {
+          "id": "s1",
+          "title": "读数",
+          "points": [
+            "温度计示数稳定后再读数"
+          ]
+        },
+        {
+          "id": "s2",
+          "title": "记录",
+          "points": [
+            "每隔一分钟记录一次水温"
+          ]
+        },
+        {
+          "id": "s3",
+          "title": "标注",
+          "points": [
+            "同步标记开始持续冒大气泡的时刻"
+          ]
+        }
+      ],
+      "speaker_notes": "采用老师提供的记录，不要求学生自行加热。讨论如果只记录第一次和最后一次会漏掉什么信息。",
+      "source_refs": [
+        {
+          "source_id": "lesson",
+          "locator": "如何记录水温的变化"
+        }
+      ]
+    },
+    {
+      "page_id": "p10",
+      "revision": 1,
+      "intent": "数据",
+      "title": "温度在哪一刻趋于稳定",
+      "teaching_goal": "从模拟实验数据识别沸腾平台",
+      "sections": [
+        {
+          "id": "s1",
+          "title": "课堂模拟记录",
+          "points": [
+            "观察第 2 分钟后温度与气泡的变化。",
+            "持续加热时，水温约保持在 98 ℃。"
+          ]
+        }
+      ],
+      "table": [
+        [
+          "时间（分）",
+          "水温（℃）",
+          "气泡"
+        ],
+        [
+          "0",
+          "93",
+          "少量"
+        ],
+        [
+          "1",
+          "96",
+          "增多"
+        ],
+        [
+          "2",
+          "98",
+          "持续翻滚"
+        ],
+        [
+          "3",
+          "98",
+          "持续翻滚"
+        ],
+        [
+          "4",
+          "98",
+          "持续翻滚"
+        ]
+      ],
+      "required_terms": [
+        "98"
+      ],
+      "speaker_notes": "读数有精度限制。让学生在坐标纸上描点，解释这组数据为何不能证明各地水的沸点相同。",
+      "source_refs": [
+        {
+          "source_id": "lesson",
+          "locator": "温度在哪一刻趋于稳定"
+        }
+      ]
+    },
+    {
+      "page_id": "p11",
+      "revision": 1,
+      "intent": "推理",
+      "title": "温度不升，热量去哪了",
+      "teaching_goal": "区分吸热与升温",
+      "sections": [
+        {
+          "id": "s1",
+          "title": "保持不变的量",
+          "points": [
+            "在气压稳定的条件下，纯水沸腾时温度基本不变。"
+          ]
+        },
+        {
+          "id": "s2",
+          "title": "持续变化的量",
+          "points": [
+            "液态水逐渐减少，吸收的热量用于汽化。"
+          ]
+        }
+      ],
+      "speaker_notes": "提醒学生先指出温度计能测量什么，再说明“温度不变”等同于“不吸热”错在哪里。",
+      "source_refs": [
+        {
+          "source_id": "lesson",
+          "locator": "温度不升，热量去哪了"
+        }
+      ]
+    },
+    {
+      "page_id": "p12",
+      "revision": 1,
+      "intent": "概念",
+      "title": "沸腾需要哪些条件",
+      "teaching_goal": "概括持续沸腾所需的两个条件",
+      "sections": [
+        {
+          "id": "s1",
+          "title": "温度条件",
+          "points": [
+            "液体达到当前气压下的沸点。"
+          ]
+        },
+        {
+          "id": "s2",
+          "title": "能量条件",
+          "points": [
+            "液体还需要持续吸热。"
+          ]
+        }
+      ],
+      "required_terms": [
+        "沸点",
+        "持续吸热"
+      ],
+      "speaker_notes": "撤去热源后器皿可能继续传热一段时间，讨论现象时须考虑余热。",
+      "source_refs": [
+        {
+          "source_id": "lesson",
+          "locator": "沸腾需要哪些条件"
+        }
+      ]
+    },
+    {
+      "page_id": "p13",
+      "revision": 1,
+      "intent": "对比",
+      "title": "蒸发与沸腾",
+      "teaching_goal": "按位置和温度对照两种汽化方式",
+      "sections": [
+        {
+          "id": "s1",
+          "title": "蒸发",
+          "points": [
+            "只发生在液体表面。",
+            "在各种温度下都可发生。"
+          ]
+        },
+        {
+          "id": "s2",
+          "title": "沸腾",
+          "points": [
+            "发生在液体内部和表面。",
+            "达到沸点并持续吸热。"
+          ]
+        }
+      ],
+      "asset_ids": [
+        "linen",
+        "boil"
+      ],
+      "required_terms": [
+        "表面",
+        "沸点",
+        "吸热"
+      ],
+      "speaker_notes": "要求学生横向逐项比较，最后补充共同点，两者都吸热。",
+      "source_refs": [
+        {
+          "source_id": "lesson",
+          "locator": "蒸发与沸腾"
+        }
+      ]
+    },
+    {
+      "page_id": "p14",
+      "revision": 1,
+      "intent": "应用",
+      "title": "高山上水开得早吗",
+      "teaching_goal": "用气压解释沸点变化",
+      "sections": [
+        {
+          "id": "s1",
+          "title": "气压改变",
+          "points": [
+            "海拔高处气压通常较低，水的沸点也较低。",
+            "水已经沸腾，食物仍可能需要更长时间才能煮熟。"
+          ]
+        }
+      ],
+      "speaker_notes": "区分达到沸点所需时间与烹饪时间。升温快慢还取决于初温、水量和加热条件。",
+      "source_refs": [
+        {
+          "source_id": "lesson",
+          "locator": "高山上水开得早吗"
+        }
+      ]
+    },
+    {
+      "page_id": "p15",
+      "revision": 1,
+      "intent": "过渡",
+      "title": "气体也能变回液体吗",
+      "teaching_goal": "通过逆向追问引出液化",
+      "sections": [
+        {
+          "id": "s1",
+          "title": "下一次观察",
+          "points": [
+            "窗玻璃上的水珠是从哪一侧来的？"
+          ]
+        }
+      ],
+      "speaker_notes": "请学生想一想冬天室内外的温差，再预测水珠出现在哪一面。",
+      "source_refs": [
+        {
+          "source_id": "lesson",
+          "locator": "气体也能变回液体吗"
+        }
+      ]
+    },
+    {
+      "page_id": "p16",
+      "revision": 1,
+      "intent": "观察",
+      "title": "玻璃上的水珠来自哪里",
+      "teaching_goal": "说明液化的状态变化和热量方向",
+      "sections": [
+        {
+          "id": "s1",
+          "title": "液化",
+          "points": [
+            "空气中的水蒸气遇冷形成小水滴。",
+            "物质从气态变为液态时放热。"
+          ]
+        }
+      ],
+      "asset_ids": [
+        "dew"
+      ],
+      "required_terms": [
+        "放热"
+      ],
+      "speaker_notes": "让学生提出能排除“玻璃渗水”这一说法的证据。结合室内温暖潮湿的情境讨论。",
+      "source_refs": [
+        {
+          "source_id": "lesson",
+          "locator": "玻璃上的水珠来自哪里"
+        }
+      ]
+    },
+    {
+      "page_id": "p17",
+      "revision": 1,
+      "intent": "辨析",
+      "title": "壶嘴旁的白雾是什么",
+      "teaching_goal": "辨别不可见的水蒸气和可见小水滴",
+      "sections": [
+        {
+          "id": "s1",
+          "title": "看不见的部分",
+          "points": [
+            "刚离开壶嘴的水蒸气通常看不见。",
+            "与冷空气混合后，部分水蒸气液化成可见的小水滴。"
+          ]
+        }
+      ],
+      "asset_ids": [
+        "mist"
+      ],
+      "required_terms": [
+        "小水滴"
+      ],
+      "speaker_notes": "指出图中离壶嘴一小段距离才出现白雾的现象。不能把白色直接当作气态水的颜色。",
+      "source_refs": [
+        {
+          "source_id": "lesson",
+          "locator": "壶嘴旁的白雾是什么"
+        }
+      ]
+    },
+    {
+      "page_id": "p18",
+      "revision": 1,
+      "intent": "练习",
+      "title": "冰饮杯外的水是谁的",
+      "teaching_goal": "用证据解释杯壁现象",
+      "sections": [
+        {
+          "id": "s1",
+          "title": "独立判断",
+          "points": [
+            "密封饮料放在桌上，杯壁出现水珠。",
+            "有人认为饮料漏了，你会怎样检验？"
+          ]
+        }
+      ],
+      "speaker_notes": "参考回答为擦干杯壁，对比相同密封杯中的冷饮与常温饮料。控制杯体、环境及观察时长。",
+      "source_refs": [
+        {
+          "source_id": "lesson",
+          "locator": "冰饮杯外的水是谁的"
+        }
+      ]
+    },
+    {
+      "page_id": "p19",
+      "revision": 1,
+      "intent": "总结",
+      "title": "用状态与热量串起全课",
+      "teaching_goal": "建立双向的物态变化关系",
+      "sections": [
+        {
+          "id": "s1",
+          "title": "汽化",
+          "points": [
+            "液态变气态，需要吸热"
+          ]
+        },
+        {
+          "id": "s2",
+          "title": "液化",
+          "points": [
+            "气态变液态，同时放热"
+          ]
+        },
+        {
+          "id": "s3",
+          "title": "判断方法",
+          "points": [
+            "先辨状态变化，再看热量方向"
+          ]
+        }
+      ],
+      "required_terms": [
+        "吸热",
+        "放热"
+      ],
+      "speaker_notes": "不展示答案，让学生先画图再对照。补问蒸发与沸腾各自的位置和条件。",
+      "source_refs": [
+        {
+          "source_id": "lesson",
+          "locator": "用状态与热量串起全课"
+        }
+      ]
+    },
+    {
+      "page_id": "p20",
+      "revision": 1,
+      "intent": "迁移",
+      "title": "一份厨房观察记录",
+      "teaching_goal": "将知识迁移到日常观察",
+      "sections": [
+        {
+          "id": "s1",
+          "title": "课后任务",
+          "points": [
+            "画出厨房里两种物态变化。",
+            "每种写出变化前后状态、热量方向和观察证据。"
+          ]
+        }
+      ],
+      "speaker_notes": "可以使用教师提供的现象图片，不需要操作热源。下一课比较同一水滴经历的不同过程。",
+      "source_refs": [
+        {
+          "source_id": "lesson",
+          "locator": "一份厨房观察记录"
+        }
+      ]
+    }
+  ]
+}

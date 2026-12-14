@@ -1,0 +1,553 @@
+{
+  "lesson_id": "chinese",
+  "version": "1.0",
+  "title": "春",
+  "audience": "七年级",
+  "unit": "现代散文精读 · 45 分钟",
+  "sources": {
+    "lesson": "本项目原创教学设计 · 春",
+    "reference": "朱自清《春》原文 https://zh.wikisource.org/zh-hans/春_(朱自清)"
+  },
+  "assets": {
+    "valley": {
+      "path": "assets/valley.jpg",
+      "description": "江南春山与燕子"
+    },
+    "blossom": {
+      "path": "assets/blossom.jpg",
+      "description": "桃花与蜂"
+    },
+    "rains": {
+      "path": "assets/rains.jpg",
+      "description": "细雨与桥上红伞"
+    },
+    "grass": {
+      "path": "assets/grass.jpg",
+      "description": "草叶与蝴蝶"
+    }
+  },
+  "pages": [
+    {
+      "page_id": "p01",
+      "revision": 1,
+      "intent": "导入",
+      "title": "春",
+      "teaching_goal": "在朗读前建立感官期待",
+      "sections": [
+        {
+          "id": "s1",
+          "title": "朱自清的散文",
+          "points": [
+            "闭上眼睛，你最先从哪里觉察到春天？"
+          ]
+        }
+      ],
+      "asset_ids": [
+        "valley"
+      ],
+      "speaker_notes": "让学生只说一个声音、一种气味或一个动作。把答案写在黑板两侧，读到相关段落时回来核对。",
+      "source_refs": [
+        {
+          "source_id": "lesson",
+          "locator": "春"
+        }
+      ]
+    },
+    {
+      "page_id": "p02",
+      "revision": 1,
+      "intent": "目标",
+      "title": "读出一幅有声音的画",
+      "teaching_goal": "明确从朗读到表达的任务",
+      "sections": [
+        {
+          "id": "s1",
+          "title": "听节奏",
+          "points": [
+            "用停顿读出盼望"
+          ]
+        },
+        {
+          "id": "s2",
+          "title": "找证据",
+          "points": [
+            "从词语辨认观察角度"
+          ]
+        },
+        {
+          "id": "s3",
+          "title": "试写作",
+          "points": [
+            "用两种感官写一个地方"
+          ]
+        }
+      ],
+      "speaker_notes": "说明本节课以手中的课文为准，投影提供阅读问题与原创写作练习。",
+      "source_refs": [
+        {
+          "source_id": "lesson",
+          "locator": "读出一幅有声音的画"
+        }
+      ]
+    },
+    {
+      "page_id": "p03",
+      "revision": 1,
+      "intent": "精读",
+      "title": "开头为什么要反复",
+      "teaching_goal": "通过朗读比较表达效果",
+      "sections": [
+        {
+          "id": "s1",
+          "title": "两次盼望",
+          "points": [
+            "把开头的“盼望着”只读一次，再按原文朗读。",
+            "哪一种更能听出等待的时间？"
+          ]
+        }
+      ],
+      "speaker_notes": "请两位学生朗读。讨论语速和停顿的不同选择，要求解释依据，不规定唯一读法。",
+      "source_refs": [
+        {
+          "source_id": "lesson",
+          "locator": "开头为什么要反复"
+        }
+      ]
+    },
+    {
+      "page_id": "p04",
+      "revision": 1,
+      "intent": "步骤",
+      "title": "用三个动词串联全文",
+      "teaching_goal": "根据情感变化概括篇章结构",
+      "sections": [
+        {
+          "id": "s1",
+          "title": "盼",
+          "points": [
+            "春天还没到，心先动了"
+          ]
+        },
+        {
+          "id": "s2",
+          "title": "绘",
+          "points": [
+            "视线落在草木、风雨和人身上"
+          ]
+        },
+        {
+          "id": "s3",
+          "title": "赞",
+          "points": [
+            "由眼前的景写到对未来的期待"
+          ]
+        }
+      ],
+      "speaker_notes": "请学生在课文里画出视角转换处。这里使用教师概括，不能当作课文原句引用。",
+      "source_refs": [
+        {
+          "source_id": "lesson",
+          "locator": "用三个动词串联全文"
+        }
+      ]
+    },
+    {
+      "page_id": "p05",
+      "revision": 1,
+      "intent": "观察",
+      "title": "草是怎样来到眼前的",
+      "teaching_goal": "从动作描写体会生命力",
+      "sections": [
+        {
+          "id": "s1",
+          "title": "留意一个动词",
+          "points": [
+            "读春草一段，把“钻”换成“长”。",
+            "两个动词让你想象到的速度和力量有什么区别？"
+          ]
+        }
+      ],
+      "asset_ids": [
+        "grass"
+      ],
+      "speaker_notes": "区分突然发现嫩草的惊喜和草生长的实际速度，再让学生用手势演示。",
+      "source_refs": [
+        {
+          "source_id": "lesson",
+          "locator": "草是怎样来到眼前的"
+        }
+      ]
+    },
+    {
+      "page_id": "p06",
+      "revision": 1,
+      "intent": "精读",
+      "title": "先见草，再见人",
+      "teaching_goal": "说明人物活动如何补足景物",
+      "sections": [
+        {
+          "id": "s1",
+          "title": "从近处到远处",
+          "points": [
+            "目光从嫩草的质感移向成片草地。"
+          ]
+        },
+        {
+          "id": "s2",
+          "title": "从景物到动作",
+          "points": [
+            "人的活动让草地的柔软和春日的轻松变得可感。"
+          ]
+        }
+      ],
+      "speaker_notes": "让学生在书上找到能体现触感的动作，用它说明景物描写为何能写进人物。",
+      "source_refs": [
+        {
+          "source_id": "lesson",
+          "locator": "先见草，再见人"
+        }
+      ]
+    },
+    {
+      "page_id": "p07",
+      "revision": 1,
+      "intent": "观察",
+      "title": "花开的声音在哪里",
+      "teaching_goal": "理解动静结合的作用",
+      "sections": [
+        {
+          "id": "s1",
+          "title": "由颜色读到声音",
+          "points": [
+            "读春花一段，圈出写颜色和写声响的词。",
+            "如果删去花间的声音，整幅画会怎样？"
+          ]
+        }
+      ],
+      "asset_ids": [
+        "blossom"
+      ],
+      "speaker_notes": "提示关注昆虫的活动，引导回答从画面的热闹程度落回具体语言。",
+      "source_refs": [
+        {
+          "source_id": "lesson",
+          "locator": "花开的声音在哪里"
+        }
+      ]
+    },
+    {
+      "page_id": "p08",
+      "revision": 1,
+      "intent": "对比",
+      "title": "两幅春景怎样切换",
+      "teaching_goal": "比较观察对象和叙述节奏",
+      "sections": [
+        {
+          "id": "s1",
+          "title": "春草",
+          "points": [
+            "从地面看新绿，动作带出柔软。"
+          ]
+        },
+        {
+          "id": "s2",
+          "title": "春花",
+          "points": [
+            "从枝头读到花间，色彩与声响交织。"
+          ]
+        }
+      ],
+      "asset_ids": [
+        "grass",
+        "blossom"
+      ],
+      "speaker_notes": "分组讨论两段能否互换。可从视线方向、描写角度和情绪变化提出不同意见。",
+      "source_refs": [
+        {
+          "source_id": "lesson",
+          "locator": "两幅春景怎样切换"
+        }
+      ]
+    },
+    {
+      "page_id": "p09",
+      "revision": 1,
+      "intent": "过渡",
+      "title": "看不见的风怎么写",
+      "teaching_goal": "以问题连接视觉和其他感官",
+      "sections": [
+        {
+          "id": "s1",
+          "title": "试着闭眼听一听",
+          "points": [
+            "如果暂时不能写颜色，还能怎样让人感到春风？"
+          ]
+        }
+      ],
+      "speaker_notes": "等十秒钟再提问，鼓励学生先回想生活体验，再在文中找对应语句。",
+      "source_refs": [
+        {
+          "source_id": "lesson",
+          "locator": "看不见的风怎么写"
+        }
+      ]
+    },
+    {
+      "page_id": "p10",
+      "revision": 1,
+      "intent": "辨析",
+      "title": "风有气味吗",
+      "teaching_goal": "找出间接描写的媒介",
+      "sections": [
+        {
+          "id": "s1",
+          "title": "触觉",
+          "points": [
+            "皮肤感到风拂过时的轻柔。"
+          ]
+        },
+        {
+          "id": "s2",
+          "title": "嗅觉和听觉",
+          "points": [
+            "风送来泥土、青草的气息，也让远近的声音发生联系。"
+          ]
+        }
+      ],
+      "speaker_notes": "引导区分风本身和被风带来的气味。让学生补写一个没有直接出现风字的句子。",
+      "source_refs": [
+        {
+          "source_id": "lesson",
+          "locator": "风有气味吗"
+        }
+      ]
+    },
+    {
+      "page_id": "p11",
+      "revision": 1,
+      "intent": "观察",
+      "title": "细雨中的远与近",
+      "teaching_goal": "理解密集的近景与安静的远景",
+      "sections": [
+        {
+          "id": "s1",
+          "title": "沿着雨丝移动视线",
+          "points": [
+            "先看雨丝的细密，再看屋舍与行人。",
+            "画面里哪些景物被雨连接起来？"
+          ]
+        }
+      ],
+      "asset_ids": [
+        "rains"
+      ],
+      "speaker_notes": "请学生找至少两处课文细节。插图是课堂想象，请明确区分插画新增的情景和原文证据。",
+      "source_refs": [
+        {
+          "source_id": "lesson",
+          "locator": "细雨中的远与近"
+        }
+      ]
+    },
+    {
+      "page_id": "p12",
+      "revision": 1,
+      "intent": "精读",
+      "title": "同一个比喻能概括雨吗",
+      "teaching_goal": "比较连续比喻的表达角度",
+      "sections": [
+        {
+          "id": "s1",
+          "title": "抓住形态",
+          "points": [
+            "不同喻体分别突出纤细、明亮或绵密。"
+          ]
+        },
+        {
+          "id": "s2",
+          "title": "读出层次",
+          "points": [
+            "试着停顿三次，再把它们连在一起读，感受节奏变化。"
+          ]
+        }
+      ],
+      "speaker_notes": "让学生解释一个喻体的长处与局限。若只写“用了比喻，很生动”，要求指出看见了什么。",
+      "source_refs": [
+        {
+          "source_id": "lesson",
+          "locator": "同一个比喻能概括雨吗"
+        }
+      ]
+    },
+    {
+      "page_id": "p13",
+      "revision": 1,
+      "intent": "推理",
+      "title": "人物为什么在后面出现",
+      "teaching_goal": "说明写人如何推进情绪",
+      "sections": [
+        {
+          "id": "s1",
+          "title": "春景里的活动",
+          "points": [
+            "视线从自然景物移向走出家门的人。",
+            "人们安排新一年的生活，期待由感受转向行动。"
+          ]
+        }
+      ],
+      "speaker_notes": "请学生找出表现动作和打算的词语，讨论作品中的春天在时间之外还意味着什么。",
+      "source_refs": [
+        {
+          "source_id": "lesson",
+          "locator": "人物为什么在后面出现"
+        }
+      ]
+    },
+    {
+      "page_id": "p14",
+      "revision": 1,
+      "intent": "步骤",
+      "title": "结尾的形象能调换吗",
+      "teaching_goal": "从结构理解情绪递进",
+      "sections": [
+        {
+          "id": "s1",
+          "title": "新生",
+          "points": [
+            "先感到一切刚刚开始"
+          ]
+        },
+        {
+          "id": "s2",
+          "title": "明丽",
+          "points": [
+            "再看到姿态与色彩"
+          ]
+        },
+        {
+          "id": "s3",
+          "title": "力量",
+          "points": [
+            "最后把目光投向前方"
+          ]
+        }
+      ],
+      "speaker_notes": "三组分别朗读结尾的一个形象，交换次序再朗读。请听众解释哪种排列更有向前的力量。",
+      "source_refs": [
+        {
+          "source_id": "lesson",
+          "locator": "结尾的形象能调换吗"
+        }
+      ]
+    },
+    {
+      "page_id": "p15",
+      "revision": 1,
+      "intent": "精读",
+      "title": "把镜头移到校园",
+      "teaching_goal": "在较长的原创片段中找出观察顺序",
+      "sections": [
+        {
+          "id": "s1",
+          "title": "教师示例",
+          "points": [
+            "雨停后，操场像刚洗过的砚台。跑道边，一滴水沿着草尖慢慢挪，忽然落进鞋边的浅洼。楼道里传来一阵脚步声。风推开半扇窗，把泥土的清气和一张没写完的练习纸一起送到了我面前。",
+            "从远景、近景到身边，标出两次视线移动。"
+          ]
+        }
+      ],
+      "speaker_notes": "本段为原创仿写，并非朱自清原文。投影可节选，完整段落保留在讲者备注或阅读材料中。请指出声音如何把视线拉回室内。",
+      "source_refs": [
+        {
+          "source_id": "lesson",
+          "locator": "把镜头移到校园"
+        }
+      ]
+    },
+    {
+      "page_id": "p16",
+      "revision": 1,
+      "intent": "练习",
+      "title": "把一句判断写成现场",
+      "teaching_goal": "让学生用具体细节代替抽象判断",
+      "sections": [
+        {
+          "id": "s1",
+          "title": "改写任务",
+          "points": [
+            "把“校园的春天很美”改成一段约 80 字的描写。",
+            "选一个固定位置，写出两种感官和一个有力量的动词。"
+          ]
+        }
+      ],
+      "speaker_notes": "同伴交换习作，划出最能让自己身临其境的一个词，并指出一个还可以更具体的地方。",
+      "source_refs": [
+        {
+          "source_id": "lesson",
+          "locator": "把一句判断写成现场"
+        }
+      ]
+    },
+    {
+      "page_id": "p17",
+      "revision": 1,
+      "intent": "总结",
+      "title": "从看见到写出",
+      "teaching_goal": "收束阅读和表达方法",
+      "sections": [
+        {
+          "id": "s1",
+          "title": "观察有顺序",
+          "points": [
+            "说明视线从哪里移到哪里"
+          ]
+        },
+        {
+          "id": "s2",
+          "title": "词语有依据",
+          "points": [
+            "比较替换前后的意味"
+          ]
+        },
+        {
+          "id": "s3",
+          "title": "情感有变化",
+          "points": [
+            "说清景物如何引出人的感受"
+          ]
+        }
+      ],
+      "speaker_notes": "回看开头黑板上的词语，让学生挑选一项生活体验并说出可用的写法。",
+      "source_refs": [
+        {
+          "source_id": "lesson",
+          "locator": "从看见到写出"
+        }
+      ]
+    },
+    {
+      "page_id": "p18",
+      "revision": 1,
+      "intent": "迁移",
+      "title": "给明天的春天留一页",
+      "teaching_goal": "将一种写法迁移到新场景",
+      "sections": [
+        {
+          "id": "s1",
+          "title": "观察札记",
+          "points": [
+            "选择同一地点的两个时刻，各写一个细节。",
+            "在结尾说明自己借用了今天学到的哪一种写法。"
+          ]
+        }
+      ],
+      "speaker_notes": "评价时关注观察是否真实、词语选择能否解释，以及细节之间是否有联系。",
+      "source_refs": [
+        {
+          "source_id": "lesson",
+          "locator": "给明天的春天留一页"
+        }
+      ]
+    }
+  ]
+}

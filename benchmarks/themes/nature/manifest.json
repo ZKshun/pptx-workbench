@@ -1,0 +1,1165 @@
+{
+  "theme_id": "nature",
+  "version": "1.0",
+  "name": "自然探索",
+  "template_file": "template.pptx",
+  "samples": [
+    {
+      "sample_id": "cover-type",
+      "name": "排印封面",
+      "source_slide": 1,
+      "suitable_for": [
+        "导入"
+      ],
+      "content_structure": "1组内容",
+      "section_count": 1,
+      "supported_elements": [
+        "text"
+      ],
+      "required_image_count": 0,
+      "preview": "previews/cover-type.png",
+      "slots": {
+        "label": {
+          "type": "text",
+          "object_name": "label",
+          "max_lines": 1,
+          "line_chars": 25
+        },
+        "title": {
+          "type": "text",
+          "object_name": "title",
+          "max_lines": 2,
+          "line_chars": 11
+        },
+        "body": {
+          "type": "text",
+          "object_name": "body",
+          "max_lines": 2,
+          "line_chars": 22
+        }
+      }
+    },
+    {
+      "sample_id": "cover-photo",
+      "name": "主题图封面",
+      "source_slide": 2,
+      "suitable_for": [
+        "导入"
+      ],
+      "content_structure": "1组内容",
+      "section_count": 1,
+      "supported_elements": [
+        "text",
+        "image"
+      ],
+      "required_image_count": 1,
+      "preview": "previews/cover-photo.png",
+      "slots": {
+        "image": {
+          "type": "image",
+          "object_name": "image"
+        },
+        "label": {
+          "type": "text",
+          "object_name": "label",
+          "max_lines": 1,
+          "line_chars": 19
+        },
+        "title": {
+          "type": "text",
+          "object_name": "title",
+          "max_lines": 2,
+          "line_chars": 9
+        },
+        "body": {
+          "type": "text",
+          "object_name": "body",
+          "max_lines": 3,
+          "line_chars": 19
+        }
+      }
+    },
+    {
+      "sample_id": "objectives",
+      "name": "学习目标",
+      "source_slide": 3,
+      "suitable_for": [
+        "目标",
+        "总结",
+        "探究"
+      ],
+      "content_structure": "3组内容",
+      "section_count": 3,
+      "supported_elements": [
+        "text"
+      ],
+      "required_image_count": 0,
+      "preview": "previews/objectives.png",
+      "slots": {
+        "title": {
+          "type": "text",
+          "object_name": "title",
+          "max_lines": 1,
+          "line_chars": 20
+        },
+        "item1_title": {
+          "type": "text",
+          "object_name": "item1_title",
+          "max_lines": 1,
+          "line_chars": 9
+        },
+        "item1_body": {
+          "type": "text",
+          "object_name": "item1_body",
+          "max_lines": 6,
+          "line_chars": 12
+        },
+        "item2_title": {
+          "type": "text",
+          "object_name": "item2_title",
+          "max_lines": 1,
+          "line_chars": 9
+        },
+        "item2_body": {
+          "type": "text",
+          "object_name": "item2_body",
+          "max_lines": 6,
+          "line_chars": 12
+        },
+        "item3_title": {
+          "type": "text",
+          "object_name": "item3_title",
+          "max_lines": 1,
+          "line_chars": 9
+        },
+        "item3_body": {
+          "type": "text",
+          "object_name": "item3_body",
+          "max_lines": 6,
+          "line_chars": 12
+        }
+      }
+    },
+    {
+      "sample_id": "agenda",
+      "name": "分段目录",
+      "source_slide": 4,
+      "suitable_for": [
+        "目标",
+        "步骤",
+        "探究"
+      ],
+      "content_structure": "3组内容",
+      "section_count": 3,
+      "supported_elements": [
+        "text"
+      ],
+      "required_image_count": 0,
+      "preview": "previews/agenda.png",
+      "slots": {
+        "title": {
+          "type": "text",
+          "object_name": "title",
+          "max_lines": 1,
+          "line_chars": 20
+        },
+        "item1_title": {
+          "type": "text",
+          "object_name": "item1_title",
+          "max_lines": 1,
+          "line_chars": 8
+        },
+        "item1_body": {
+          "type": "text",
+          "object_name": "item1_body",
+          "max_lines": 3,
+          "line_chars": 16
+        },
+        "item2_title": {
+          "type": "text",
+          "object_name": "item2_title",
+          "max_lines": 1,
+          "line_chars": 8
+        },
+        "item2_body": {
+          "type": "text",
+          "object_name": "item2_body",
+          "max_lines": 3,
+          "line_chars": 16
+        },
+        "item3_title": {
+          "type": "text",
+          "object_name": "item3_title",
+          "max_lines": 1,
+          "line_chars": 8
+        },
+        "item3_body": {
+          "type": "text",
+          "object_name": "item3_body",
+          "max_lines": 3,
+          "line_chars": 16
+        }
+      }
+    },
+    {
+      "sample_id": "section",
+      "name": "章节过渡",
+      "source_slide": 5,
+      "suitable_for": [
+        "过渡"
+      ],
+      "content_structure": "1组内容",
+      "section_count": 1,
+      "supported_elements": [
+        "text"
+      ],
+      "required_image_count": 0,
+      "preview": "previews/section.png",
+      "slots": {
+        "label": {
+          "type": "text",
+          "object_name": "label",
+          "max_lines": 1,
+          "line_chars": 23
+        },
+        "title": {
+          "type": "text",
+          "object_name": "title",
+          "max_lines": 2,
+          "line_chars": 13
+        },
+        "body": {
+          "type": "text",
+          "object_name": "body",
+          "max_lines": 3,
+          "line_chars": 23
+        }
+      }
+    },
+    {
+      "sample_id": "concept-focus",
+      "name": "核心概念",
+      "source_slide": 6,
+      "suitable_for": [
+        "概念",
+        "推理",
+        "应用",
+        "精读",
+        "迁移"
+      ],
+      "content_structure": "1组内容",
+      "section_count": 1,
+      "supported_elements": [
+        "text"
+      ],
+      "required_image_count": 0,
+      "preview": "previews/concept-focus.png",
+      "slots": {
+        "title": {
+          "type": "text",
+          "object_name": "title",
+          "max_lines": 1,
+          "line_chars": 20
+        },
+        "label": {
+          "type": "text",
+          "object_name": "label",
+          "max_lines": 1,
+          "line_chars": 20
+        },
+        "body": {
+          "type": "text",
+          "object_name": "body",
+          "max_lines": 6,
+          "line_chars": 23
+        }
+      }
+    },
+    {
+      "sample_id": "concept-pair",
+      "name": "主次讲解",
+      "source_slide": 7,
+      "suitable_for": [
+        "概念",
+        "情境",
+        "推理",
+        "精读",
+        "辨析",
+        "对比"
+      ],
+      "content_structure": "2组内容",
+      "section_count": 2,
+      "supported_elements": [
+        "text"
+      ],
+      "required_image_count": 0,
+      "preview": "previews/concept-pair.png",
+      "slots": {
+        "title": {
+          "type": "text",
+          "object_name": "title",
+          "max_lines": 1,
+          "line_chars": 20
+        },
+        "left_title": {
+          "type": "text",
+          "object_name": "left_title",
+          "max_lines": 1,
+          "line_chars": 11
+        },
+        "left_body": {
+          "type": "text",
+          "object_name": "left_body",
+          "max_lines": 7,
+          "line_chars": 14
+        },
+        "right_title": {
+          "type": "text",
+          "object_name": "right_title",
+          "max_lines": 1,
+          "line_chars": 17
+        },
+        "right_body": {
+          "type": "text",
+          "object_name": "right_body",
+          "max_lines": 6,
+          "line_chars": 21
+        }
+      }
+    },
+    {
+      "sample_id": "concept-long",
+      "name": "段落精读",
+      "source_slide": 8,
+      "suitable_for": [
+        "精读",
+        "概念",
+        "应用",
+        "练习",
+        "推理",
+        "迁移"
+      ],
+      "content_structure": "1组内容",
+      "section_count": 1,
+      "supported_elements": [
+        "text"
+      ],
+      "required_image_count": 0,
+      "preview": "previews/concept-long.png",
+      "slots": {
+        "title": {
+          "type": "text",
+          "object_name": "title",
+          "max_lines": 1,
+          "line_chars": 20
+        },
+        "label": {
+          "type": "text",
+          "object_name": "label",
+          "max_lines": 2,
+          "line_chars": 11
+        },
+        "body": {
+          "type": "text",
+          "object_name": "body",
+          "max_lines": 10,
+          "line_chars": 25
+        }
+      }
+    },
+    {
+      "sample_id": "photo-left",
+      "name": "左图右文",
+      "source_slide": 9,
+      "suitable_for": [
+        "观察",
+        "概念",
+        "应用",
+        "推理",
+        "辨析",
+        "精读"
+      ],
+      "content_structure": "1组内容",
+      "section_count": 1,
+      "supported_elements": [
+        "text",
+        "image"
+      ],
+      "required_image_count": 1,
+      "preview": "previews/photo-left.png",
+      "slots": {
+        "title": {
+          "type": "text",
+          "object_name": "title",
+          "max_lines": 1,
+          "line_chars": 20
+        },
+        "image": {
+          "type": "image",
+          "object_name": "image"
+        },
+        "label": {
+          "type": "text",
+          "object_name": "label",
+          "max_lines": 1,
+          "line_chars": 15
+        },
+        "body": {
+          "type": "text",
+          "object_name": "body",
+          "max_lines": 8,
+          "line_chars": 18
+        }
+      }
+    },
+    {
+      "sample_id": "photo-right",
+      "name": "右图左文",
+      "source_slide": 10,
+      "suitable_for": [
+        "观察",
+        "辨析",
+        "应用",
+        "精读",
+        "推理"
+      ],
+      "content_structure": "1组内容",
+      "section_count": 1,
+      "supported_elements": [
+        "text",
+        "image"
+      ],
+      "required_image_count": 1,
+      "preview": "previews/photo-right.png",
+      "slots": {
+        "image": {
+          "type": "image",
+          "object_name": "image"
+        },
+        "title": {
+          "type": "text",
+          "object_name": "title",
+          "max_lines": 2,
+          "line_chars": 12
+        },
+        "label": {
+          "type": "text",
+          "object_name": "label",
+          "max_lines": 1,
+          "line_chars": 18
+        },
+        "body": {
+          "type": "text",
+          "object_name": "body",
+          "max_lines": 7,
+          "line_chars": 21
+        }
+      }
+    },
+    {
+      "sample_id": "photo-wide",
+      "name": "大图导读",
+      "source_slide": 11,
+      "suitable_for": [
+        "观察",
+        "应用",
+        "推理",
+        "精读",
+        "辨析",
+        "导入"
+      ],
+      "content_structure": "1组内容",
+      "section_count": 1,
+      "supported_elements": [
+        "text",
+        "image"
+      ],
+      "required_image_count": 1,
+      "preview": "previews/photo-wide.png",
+      "slots": {
+        "image": {
+          "type": "image",
+          "object_name": "image"
+        },
+        "title": {
+          "type": "text",
+          "object_name": "title",
+          "max_lines": 2,
+          "line_chars": 11
+        },
+        "label": {
+          "type": "text",
+          "object_name": "label",
+          "max_lines": 1,
+          "line_chars": 20
+        },
+        "body": {
+          "type": "text",
+          "object_name": "body",
+          "max_lines": 5,
+          "line_chars": 24
+        }
+      }
+    },
+    {
+      "sample_id": "comparison-text",
+      "name": "双栏对照",
+      "source_slide": 12,
+      "suitable_for": [
+        "对比",
+        "辨析",
+        "概念",
+        "推理",
+        "情境",
+        "精读"
+      ],
+      "content_structure": "2组内容",
+      "section_count": 2,
+      "supported_elements": [
+        "text"
+      ],
+      "required_image_count": 0,
+      "preview": "previews/comparison-text.png",
+      "slots": {
+        "title": {
+          "type": "text",
+          "object_name": "title",
+          "max_lines": 1,
+          "line_chars": 20
+        },
+        "left_title": {
+          "type": "text",
+          "object_name": "left_title",
+          "max_lines": 1,
+          "line_chars": 13
+        },
+        "left_body": {
+          "type": "text",
+          "object_name": "left_body",
+          "max_lines": 6,
+          "line_chars": 16
+        },
+        "right_title": {
+          "type": "text",
+          "object_name": "right_title",
+          "max_lines": 1,
+          "line_chars": 12
+        },
+        "right_body": {
+          "type": "text",
+          "object_name": "right_body",
+          "max_lines": 6,
+          "line_chars": 16
+        }
+      }
+    },
+    {
+      "sample_id": "comparison-images",
+      "name": "双图比较",
+      "source_slide": 13,
+      "suitable_for": [
+        "对比",
+        "辨析",
+        "观察"
+      ],
+      "content_structure": "2组内容",
+      "section_count": 2,
+      "supported_elements": [
+        "text",
+        "image"
+      ],
+      "required_image_count": 2,
+      "preview": "previews/comparison-images.png",
+      "slots": {
+        "title": {
+          "type": "text",
+          "object_name": "title",
+          "max_lines": 1,
+          "line_chars": 20
+        },
+        "left_image": {
+          "type": "image",
+          "object_name": "left_image"
+        },
+        "left_title": {
+          "type": "text",
+          "object_name": "left_title",
+          "max_lines": 1,
+          "line_chars": 17
+        },
+        "left_body": {
+          "type": "text",
+          "object_name": "left_body",
+          "max_lines": 5,
+          "line_chars": 23
+        },
+        "right_image": {
+          "type": "image",
+          "object_name": "right_image"
+        },
+        "right_title": {
+          "type": "text",
+          "object_name": "right_title",
+          "max_lines": 1,
+          "line_chars": 17
+        },
+        "right_body": {
+          "type": "text",
+          "object_name": "right_body",
+          "max_lines": 5,
+          "line_chars": 23
+        }
+      }
+    },
+    {
+      "sample_id": "comparison-figure",
+      "name": "据图比较",
+      "source_slide": 14,
+      "suitable_for": [
+        "对比",
+        "辨析",
+        "推理"
+      ],
+      "content_structure": "2组内容",
+      "section_count": 2,
+      "supported_elements": [
+        "text",
+        "image"
+      ],
+      "required_image_count": 1,
+      "preview": "previews/comparison-figure.png",
+      "slots": {
+        "title": {
+          "type": "text",
+          "object_name": "title",
+          "max_lines": 1,
+          "line_chars": 20
+        },
+        "image": {
+          "type": "image",
+          "object_name": "image"
+        },
+        "left_title": {
+          "type": "text",
+          "object_name": "left_title",
+          "max_lines": 1,
+          "line_chars": 17
+        },
+        "left_body": {
+          "type": "text",
+          "object_name": "left_body",
+          "max_lines": 5,
+          "line_chars": 22
+        },
+        "right_title": {
+          "type": "text",
+          "object_name": "right_title",
+          "max_lines": 1,
+          "line_chars": 17
+        },
+        "right_body": {
+          "type": "text",
+          "object_name": "right_body",
+          "max_lines": 5,
+          "line_chars": 22
+        }
+      }
+    },
+    {
+      "sample_id": "steps-rise",
+      "name": "阶梯步骤",
+      "source_slide": 15,
+      "suitable_for": [
+        "步骤",
+        "探究",
+        "目标",
+        "总结"
+      ],
+      "content_structure": "3组内容",
+      "section_count": 3,
+      "supported_elements": [
+        "text"
+      ],
+      "required_image_count": 0,
+      "preview": "previews/steps-rise.png",
+      "slots": {
+        "title": {
+          "type": "text",
+          "object_name": "title",
+          "max_lines": 1,
+          "line_chars": 20
+        },
+        "item1_title": {
+          "type": "text",
+          "object_name": "item1_title",
+          "max_lines": 1,
+          "line_chars": 9
+        },
+        "item1_body": {
+          "type": "text",
+          "object_name": "item1_body",
+          "max_lines": 6,
+          "line_chars": 12
+        },
+        "item2_title": {
+          "type": "text",
+          "object_name": "item2_title",
+          "max_lines": 1,
+          "line_chars": 9
+        },
+        "item2_body": {
+          "type": "text",
+          "object_name": "item2_body",
+          "max_lines": 6,
+          "line_chars": 12
+        },
+        "item3_title": {
+          "type": "text",
+          "object_name": "item3_title",
+          "max_lines": 1,
+          "line_chars": 9
+        },
+        "item3_body": {
+          "type": "text",
+          "object_name": "item3_body",
+          "max_lines": 6,
+          "line_chars": 12
+        }
+      }
+    },
+    {
+      "sample_id": "steps-list",
+      "name": "纵向步骤",
+      "source_slide": 16,
+      "suitable_for": [
+        "步骤",
+        "探究",
+        "目标",
+        "总结"
+      ],
+      "content_structure": "3组内容",
+      "section_count": 3,
+      "supported_elements": [
+        "text"
+      ],
+      "required_image_count": 0,
+      "preview": "previews/steps-list.png",
+      "slots": {
+        "title": {
+          "type": "text",
+          "object_name": "title",
+          "max_lines": 1,
+          "line_chars": 20
+        },
+        "item1_title": {
+          "type": "text",
+          "object_name": "item1_title",
+          "max_lines": 1,
+          "line_chars": 9
+        },
+        "item1_body": {
+          "type": "text",
+          "object_name": "item1_body",
+          "max_lines": 2,
+          "line_chars": 24
+        },
+        "item2_title": {
+          "type": "text",
+          "object_name": "item2_title",
+          "max_lines": 1,
+          "line_chars": 9
+        },
+        "item2_body": {
+          "type": "text",
+          "object_name": "item2_body",
+          "max_lines": 2,
+          "line_chars": 24
+        },
+        "item3_title": {
+          "type": "text",
+          "object_name": "item3_title",
+          "max_lines": 1,
+          "line_chars": 9
+        },
+        "item3_body": {
+          "type": "text",
+          "object_name": "item3_body",
+          "max_lines": 2,
+          "line_chars": 24
+        }
+      }
+    },
+    {
+      "sample_id": "challenge",
+      "name": "课堂提问",
+      "source_slide": 17,
+      "suitable_for": [
+        "练习",
+        "迁移",
+        "应用",
+        "推理",
+        "精读",
+        "过渡"
+      ],
+      "content_structure": "1组内容",
+      "section_count": 1,
+      "supported_elements": [
+        "text"
+      ],
+      "required_image_count": 0,
+      "preview": "previews/challenge.png",
+      "slots": {
+        "title": {
+          "type": "text",
+          "object_name": "title",
+          "max_lines": 1,
+          "line_chars": 20
+        },
+        "label": {
+          "type": "text",
+          "object_name": "label",
+          "max_lines": 1,
+          "line_chars": 23
+        },
+        "body": {
+          "type": "text",
+          "object_name": "body",
+          "max_lines": 6,
+          "line_chars": 20
+        }
+      }
+    },
+    {
+      "sample_id": "summary",
+      "name": "单元回顾",
+      "source_slide": 18,
+      "suitable_for": [
+        "总结",
+        "目标",
+        "步骤",
+        "探究"
+      ],
+      "content_structure": "3组内容",
+      "section_count": 3,
+      "supported_elements": [
+        "text"
+      ],
+      "required_image_count": 0,
+      "preview": "previews/summary.png",
+      "slots": {
+        "title": {
+          "type": "text",
+          "object_name": "title",
+          "max_lines": 1,
+          "line_chars": 20
+        },
+        "item1_title": {
+          "type": "text",
+          "object_name": "item1_title",
+          "max_lines": 1,
+          "line_chars": 10
+        },
+        "item1_body": {
+          "type": "text",
+          "object_name": "item1_body",
+          "max_lines": 5,
+          "line_chars": 13
+        },
+        "item2_title": {
+          "type": "text",
+          "object_name": "item2_title",
+          "max_lines": 1,
+          "line_chars": 10
+        },
+        "item2_body": {
+          "type": "text",
+          "object_name": "item2_body",
+          "max_lines": 5,
+          "line_chars": 13
+        },
+        "item3_title": {
+          "type": "text",
+          "object_name": "item3_title",
+          "max_lines": 1,
+          "line_chars": 10
+        },
+        "item3_body": {
+          "type": "text",
+          "object_name": "item3_body",
+          "max_lines": 5,
+          "line_chars": 13
+        }
+      }
+    },
+    {
+      "sample_id": "field-table",
+      "name": "观察记录",
+      "source_slide": 19,
+      "suitable_for": [
+        "数据"
+      ],
+      "content_structure": "1组内容",
+      "section_count": 1,
+      "supported_elements": [
+        "text",
+        "table"
+      ],
+      "required_image_count": 0,
+      "preview": "previews/field-table.png",
+      "slots": {
+        "title": {
+          "type": "text",
+          "object_name": "title",
+          "max_lines": 1,
+          "line_chars": 20
+        },
+        "table": {
+          "type": "table",
+          "object_name": "table",
+          "rows": 6,
+          "columns": 3
+        },
+        "label": {
+          "type": "text",
+          "object_name": "label",
+          "max_lines": 1,
+          "line_chars": 12
+        },
+        "body": {
+          "type": "text",
+          "object_name": "body",
+          "max_lines": 8,
+          "line_chars": 16
+        }
+      }
+    },
+    {
+      "sample_id": "field-note",
+      "name": "田野手记",
+      "source_slide": 20,
+      "suitable_for": [
+        "观察",
+        "概念",
+        "辨析",
+        "推理"
+      ],
+      "content_structure": "1组内容",
+      "section_count": 1,
+      "supported_elements": [
+        "text",
+        "image"
+      ],
+      "required_image_count": 1,
+      "preview": "previews/field-note.png",
+      "slots": {
+        "image": {
+          "type": "image",
+          "object_name": "image"
+        },
+        "title": {
+          "type": "text",
+          "object_name": "title",
+          "max_lines": 2,
+          "line_chars": 10
+        },
+        "label": {
+          "type": "text",
+          "object_name": "label",
+          "max_lines": 1,
+          "line_chars": 14
+        },
+        "body": {
+          "type": "text",
+          "object_name": "body",
+          "max_lines": 7,
+          "line_chars": 16
+        }
+      }
+    },
+    {
+      "sample_id": "growth",
+      "name": "生长历程",
+      "source_slide": 21,
+      "suitable_for": [
+        "步骤",
+        "探究",
+        "总结"
+      ],
+      "content_structure": "3组内容",
+      "section_count": 3,
+      "supported_elements": [
+        "text"
+      ],
+      "required_image_count": 0,
+      "preview": "previews/growth.png",
+      "slots": {
+        "title": {
+          "type": "text",
+          "object_name": "title",
+          "max_lines": 1,
+          "line_chars": 20
+        },
+        "item1_title": {
+          "type": "text",
+          "object_name": "item1_title",
+          "max_lines": 1,
+          "line_chars": 10
+        },
+        "item1_body": {
+          "type": "text",
+          "object_name": "item1_body",
+          "max_lines": 5,
+          "line_chars": 13
+        },
+        "item2_title": {
+          "type": "text",
+          "object_name": "item2_title",
+          "max_lines": 1,
+          "line_chars": 10
+        },
+        "item2_body": {
+          "type": "text",
+          "object_name": "item2_body",
+          "max_lines": 5,
+          "line_chars": 13
+        },
+        "item3_title": {
+          "type": "text",
+          "object_name": "item3_title",
+          "max_lines": 1,
+          "line_chars": 10
+        },
+        "item3_body": {
+          "type": "text",
+          "object_name": "item3_body",
+          "max_lines": 5,
+          "line_chars": 13
+        }
+      }
+    },
+    {
+      "sample_id": "control",
+      "name": "实验对照",
+      "source_slide": 22,
+      "suitable_for": [
+        "对比",
+        "推理",
+        "辨析",
+        "探究"
+      ],
+      "content_structure": "2组内容",
+      "section_count": 2,
+      "supported_elements": [
+        "text"
+      ],
+      "required_image_count": 0,
+      "preview": "previews/control.png",
+      "slots": {
+        "title": {
+          "type": "text",
+          "object_name": "title",
+          "max_lines": 1,
+          "line_chars": 20
+        },
+        "left_title": {
+          "type": "text",
+          "object_name": "left_title",
+          "max_lines": 1,
+          "line_chars": 14
+        },
+        "left_body": {
+          "type": "text",
+          "object_name": "left_body",
+          "max_lines": 6,
+          "line_chars": 18
+        },
+        "right_title": {
+          "type": "text",
+          "object_name": "right_title",
+          "max_lines": 1,
+          "line_chars": 14
+        },
+        "right_body": {
+          "type": "text",
+          "object_name": "right_body",
+          "max_lines": 6,
+          "line_chars": 18
+        }
+      }
+    },
+    {
+      "sample_id": "cycle",
+      "name": "因果追踪",
+      "source_slide": 23,
+      "suitable_for": [
+        "概念",
+        "推理",
+        "应用"
+      ],
+      "content_structure": "1组内容",
+      "section_count": 1,
+      "supported_elements": [
+        "text"
+      ],
+      "required_image_count": 0,
+      "preview": "previews/cycle.png",
+      "slots": {
+        "title": {
+          "type": "text",
+          "object_name": "title",
+          "max_lines": 1,
+          "line_chars": 20
+        },
+        "label": {
+          "type": "text",
+          "object_name": "label",
+          "max_lines": 1,
+          "line_chars": 17
+        },
+        "body": {
+          "type": "text",
+          "object_name": "body",
+          "max_lines": 7,
+          "line_chars": 19
+        }
+      }
+    },
+    {
+      "sample_id": "survey",
+      "name": "观察任务",
+      "source_slide": 24,
+      "suitable_for": [
+        "练习",
+        "迁移",
+        "应用"
+      ],
+      "content_structure": "1组内容",
+      "section_count": 1,
+      "supported_elements": [
+        "text"
+      ],
+      "required_image_count": 0,
+      "preview": "previews/survey.png",
+      "slots": {
+        "title": {
+          "type": "text",
+          "object_name": "title",
+          "max_lines": 1,
+          "line_chars": 20
+        },
+        "label": {
+          "type": "text",
+          "object_name": "label",
+          "max_lines": 2,
+          "line_chars": 26
+        },
+        "body": {
+          "type": "text",
+          "object_name": "body",
+          "max_lines": 4,
+          "line_chars": 29
+        }
+      }
+    }
+  ]
+}

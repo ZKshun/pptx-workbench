@@ -1,0 +1,607 @@
+{
+  "lesson_id": "mathematics",
+  "version": "1.0",
+  "title": "一次函数的图象与性质",
+  "audience": "八年级",
+  "unit": "函数 · 45 分钟",
+  "sources": {
+    "lesson": "本项目原创教学设计 · 一次函数的图象与性质",
+    "reference": "OpenStax College Algebra 2e 4.1 https://openstax.org/books/college-algebra-2e/pages/4-1-linear-functions"
+  },
+  "assets": {
+    "growth": {
+      "path": "assets/growth.png",
+      "description": "y = 2x + 1 的坐标图"
+    },
+    "slope": {
+      "path": "assets/slope.png",
+      "description": "同截距且斜率互为相反数的两条直线"
+    },
+    "shift": {
+      "path": "assets/shift.png",
+      "description": "y = x 和 y = x + 2 的图象"
+    },
+    "meet": {
+      "path": "assets/meet.png",
+      "description": "两直线交于 (2, 2)"
+    }
+  },
+  "pages": [
+    {
+      "page_id": "p01",
+      "revision": 1,
+      "intent": "导入",
+      "title": "一次函数的图象与性质",
+      "teaching_goal": "把变化率和直线联系起来",
+      "sections": [
+        {
+          "id": "s1",
+          "title": "从计费问题出发",
+          "points": [
+            "起步费与每公里单价，分别改变图象的什么特征？"
+          ]
+        }
+      ],
+      "speaker_notes": "先收集判断，等学完截距和斜率后再回来解释。",
+      "source_refs": [
+        {
+          "source_id": "lesson",
+          "locator": "一次函数的图象与性质"
+        }
+      ]
+    },
+    {
+      "page_id": "p02",
+      "revision": 1,
+      "intent": "目标",
+      "title": "学会在三种表示间转换",
+      "teaching_goal": "建立式、表、图之间的联系",
+      "sections": [
+        {
+          "id": "s1",
+          "title": "列表",
+          "points": [
+            "从解析式算出对应值"
+          ]
+        },
+        {
+          "id": "s2",
+          "title": "读图",
+          "points": [
+            "用方向与交点判断参数"
+          ]
+        },
+        {
+          "id": "s3",
+          "title": "解释",
+          "points": [
+            "把图象特征还原为情境"
+          ]
+        }
+      ],
+      "speaker_notes": "明确目标是说明理由，不能只说图象向上或向下。",
+      "source_refs": [
+        {
+          "source_id": "lesson",
+          "locator": "学会在三种表示间转换"
+        }
+      ]
+    },
+    {
+      "page_id": "p03",
+      "revision": 1,
+      "intent": "情境",
+      "title": "一段骑行要花多少钱",
+      "teaching_goal": "根据计费规则列式",
+      "sections": [
+        {
+          "id": "s1",
+          "title": "假设按里程计费",
+          "points": [
+            "解锁费 1 元，每千米 2 元。",
+            "设行驶 x 千米，费用为 y 元。"
+          ]
+        },
+        {
+          "id": "s2",
+          "title": "写出关系式",
+          "points": [
+            "y = 2x + 1",
+            "本情境取 x ≥ 0，忽略其他收费。"
+          ]
+        }
+      ],
+      "required_terms": [
+        "2x"
+      ],
+      "speaker_notes": "区分起始时已支付的费用和持续累加的部分。",
+      "source_refs": [
+        {
+          "source_id": "lesson",
+          "locator": "一段骑行要花多少钱"
+        }
+      ]
+    },
+    {
+      "page_id": "p04",
+      "revision": 1,
+      "intent": "概念",
+      "title": "一次函数中的两个参数",
+      "teaching_goal": "说出一次函数定义及限制",
+      "sections": [
+        {
+          "id": "s1",
+          "title": "一般形式",
+          "points": [
+            "y = kx + b，其中 k、b 是常数，k ≠ 0。"
+          ]
+        },
+        {
+          "id": "s2",
+          "title": "特殊情形",
+          "points": [
+            "当 b = 0 时，y = kx 是正比例函数。"
+          ]
+        }
+      ],
+      "required_terms": [
+        "k ≠ 0"
+      ],
+      "speaker_notes": "给出 y = 3 和 y = x² 两个反例，请学生说明哪个条件没有满足。",
+      "source_refs": [
+        {
+          "source_id": "lesson",
+          "locator": "一次函数中的两个参数"
+        }
+      ]
+    },
+    {
+      "page_id": "p05",
+      "revision": 1,
+      "intent": "数据",
+      "title": "从解析式得到点",
+      "teaching_goal": "检查正负数代入和对应关系",
+      "sections": [
+        {
+          "id": "s1",
+          "title": "把定义域扩展到实数",
+          "points": [
+            "按 y = 2x + 1 计算各点，检查相邻的 y 值相差多少。"
+          ]
+        }
+      ],
+      "table": [
+        [
+          "x",
+          "y",
+          "点的位置"
+        ],
+        [
+          "−2",
+          "−3",
+          "第三象限"
+        ],
+        [
+          "−1",
+          "−1",
+          "第三象限"
+        ],
+        [
+          "0",
+          "1",
+          "纵轴"
+        ],
+        [
+          "1",
+          "3",
+          "第一象限"
+        ],
+        [
+          "2",
+          "5",
+          "第一象限"
+        ]
+      ],
+      "required_terms": [
+        "2x"
+      ],
+      "speaker_notes": "说明负的 x 只在纯数学函数中取值，不表示负的行驶里程。",
+      "source_refs": [
+        {
+          "source_id": "lesson",
+          "locator": "从解析式得到点"
+        }
+      ]
+    },
+    {
+      "page_id": "p06",
+      "revision": 1,
+      "intent": "步骤",
+      "title": "在平面上画出直线",
+      "teaching_goal": "掌握两点作图与第三点检验",
+      "sections": [
+        {
+          "id": "s1",
+          "title": "选点",
+          "points": [
+            "取横坐标 0 和 1"
+          ]
+        },
+        {
+          "id": "s2",
+          "title": "描点",
+          "points": [
+            "标出 (0, 1) 和 (1, 3)"
+          ]
+        },
+        {
+          "id": "s3",
+          "title": "连线",
+          "points": [
+            "过两点作直线，再用 (2, 5) 检验"
+          ]
+        }
+      ],
+      "speaker_notes": "强调画的是经过两点并向两侧延伸的直线。有限个点共线仅是观察线索。",
+      "source_refs": [
+        {
+          "source_id": "lesson",
+          "locator": "在平面上画出直线"
+        }
+      ]
+    },
+    {
+      "page_id": "p07",
+      "revision": 1,
+      "intent": "观察",
+      "title": "横坐标每次增加一",
+      "teaching_goal": "从图象估计单位变化量",
+      "sections": [
+        {
+          "id": "s1",
+          "title": "观察红色直线",
+          "points": [
+            "从 (0, 1) 到 (1, 3)，横坐标增加 1，纵坐标增加 2。",
+            "接下来点会落在哪里？"
+          ]
+        }
+      ],
+      "asset_ids": [
+        "growth"
+      ],
+      "speaker_notes": "让学生指出 (2, 5)。再尝试从右向左读图，解释变化方向。",
+      "source_refs": [
+        {
+          "source_id": "lesson",
+          "locator": "横坐标每次增加一"
+        }
+      ]
+    },
+    {
+      "page_id": "p08",
+      "revision": 1,
+      "intent": "推理",
+      "title": "为什么图象是直线",
+      "teaching_goal": "借助平移理解一次函数图象",
+      "sections": [
+        {
+          "id": "s1",
+          "title": "从正比例函数出发",
+          "points": [
+            "y = 2x 的图象是过原点的直线。"
+          ]
+        },
+        {
+          "id": "s2",
+          "title": "同一横坐标下比较",
+          "points": [
+            "y = 2x + 1 的纵坐标始终多 1，图象向上平移 1 个单位。"
+          ]
+        }
+      ],
+      "speaker_notes": "提示相同横坐标是比较两个函数值的前提。请学生解释平移为何保留方向。",
+      "source_refs": [
+        {
+          "source_id": "lesson",
+          "locator": "为什么图象是直线"
+        }
+      ]
+    },
+    {
+      "page_id": "p09",
+      "revision": 1,
+      "intent": "对比",
+      "title": "同过一点，方向不同",
+      "teaching_goal": "分析 k 的正负与增减性的关系",
+      "sections": [
+        {
+          "id": "s1",
+          "title": "绿色直线",
+          "points": [
+            "y = x + 1，随 x 增大而上升。"
+          ]
+        },
+        {
+          "id": "s2",
+          "title": "红色直线",
+          "points": [
+            "y = −x + 1，随 x 增大而下降。"
+          ]
+        }
+      ],
+      "asset_ids": [
+        "slope"
+      ],
+      "speaker_notes": "两条直线都过 (0, 1)，截距相同。追问它们图象向左延伸时各自经过哪些象限。",
+      "source_refs": [
+        {
+          "source_id": "lesson",
+          "locator": "同过一点，方向不同"
+        }
+      ]
+    },
+    {
+      "page_id": "p10",
+      "revision": 1,
+      "intent": "推理",
+      "title": "用差值证明增减性",
+      "teaching_goal": "用代数论证图象趋势",
+      "sections": [
+        {
+          "id": "s1",
+          "title": "取 x₂ 大于 x₁",
+          "points": [
+            "y₂ − y₁ = k(x₂ − x₁)",
+            "括号内为正，差值符号由 k 决定。"
+          ]
+        }
+      ],
+      "required_terms": [
+        "k"
+      ],
+      "speaker_notes": "鼓励学生写出消去截距 b 的步骤，再分别讨论 k 为正和为负的情形。",
+      "source_refs": [
+        {
+          "source_id": "lesson",
+          "locator": "用差值证明增减性"
+        }
+      ]
+    },
+    {
+      "page_id": "p11",
+      "revision": 1,
+      "intent": "观察",
+      "title": "只改变截距会怎样",
+      "teaching_goal": "读图比较不同纵截距",
+      "sections": [
+        {
+          "id": "s1",
+          "title": "平行的两条直线",
+          "points": [
+            "灰线 y = x，蓝线 y = x + 2。",
+            "对同一个 x，蓝线高出 2 个单位。"
+          ]
+        }
+      ],
+      "asset_ids": [
+        "shift"
+      ],
+      "speaker_notes": "辨析纵轴上的交点 (0, 2) 与纵截距 2 的区别。",
+      "source_refs": [
+        {
+          "source_id": "lesson",
+          "locator": "只改变截距会怎样"
+        }
+      ]
+    },
+    {
+      "page_id": "p12",
+      "revision": 1,
+      "intent": "辨析",
+      "title": "交点与截距如何读",
+      "teaching_goal": "通过令变量为零找截距",
+      "sections": [
+        {
+          "id": "s1",
+          "title": "与纵轴相交",
+          "points": [
+            "令 x = 0，得到点 (0, b)。"
+          ]
+        },
+        {
+          "id": "s2",
+          "title": "与横轴相交",
+          "points": [
+            "令 y = 0，得到点 (−b/k, 0)。"
+          ]
+        }
+      ],
+      "speaker_notes": "让学生计算 y = 2x + 1 的两个交点，用数量关系纠正常见的坐标颠倒。",
+      "source_refs": [
+        {
+          "source_id": "lesson",
+          "locator": "交点与截距如何读"
+        }
+      ]
+    },
+    {
+      "page_id": "p13",
+      "revision": 1,
+      "intent": "步骤",
+      "title": "由两个点求解析式",
+      "teaching_goal": "使用待定系数法",
+      "sections": [
+        {
+          "id": "s1",
+          "title": "代入",
+          "points": [
+            "将 (1, 3) 与 (3, 7) 代入"
+          ]
+        },
+        {
+          "id": "s2",
+          "title": "消元",
+          "points": [
+            "两式相减得 2k = 4"
+          ]
+        },
+        {
+          "id": "s3",
+          "title": "回代",
+          "points": [
+            "k = 2，b = 1"
+          ]
+        }
+      ],
+      "speaker_notes": "要求学生将两个点都代回原式检验。请解释为什么需要不同的横坐标。",
+      "source_refs": [
+        {
+          "source_id": "lesson",
+          "locator": "由两个点求解析式"
+        }
+      ]
+    },
+    {
+      "page_id": "p14",
+      "revision": 1,
+      "intent": "应用",
+      "title": "两种方案何时相同",
+      "teaching_goal": "解释两条直线交点的意义",
+      "sections": [
+        {
+          "id": "s1",
+          "title": "追踪相同的纵坐标",
+          "points": [
+            "绿色表示 y = x，红色表示 y = 4 − x。",
+            "在 x = 2 时，两个函数值都等于 2。"
+          ]
+        }
+      ],
+      "asset_ids": [
+        "meet"
+      ],
+      "speaker_notes": "请学生遮住交点坐标，先通过方程求解再与图形核对。",
+      "source_refs": [
+        {
+          "source_id": "lesson",
+          "locator": "两种方案何时相同"
+        }
+      ]
+    },
+    {
+      "page_id": "p15",
+      "revision": 1,
+      "intent": "练习",
+      "title": "哪种付费方案更合算",
+      "teaching_goal": "利用交点比较两种费用",
+      "sections": [
+        {
+          "id": "s1",
+          "title": "任务",
+          "points": [
+            "甲方案 y = 2x + 1，乙方案 y = x + 5。",
+            "当 x ≥ 0 时，分别在哪些里程下选择甲、乙？"
+          ]
+        }
+      ],
+      "speaker_notes": "里程不足 4 千米选甲，等于 4 千米费用都是 9 元，超过 4 千米选乙。",
+      "source_refs": [
+        {
+          "source_id": "lesson",
+          "locator": "哪种付费方案更合算"
+        }
+      ]
+    },
+    {
+      "page_id": "p16",
+      "revision": 1,
+      "intent": "辨析",
+      "title": "函数值为负就递减吗",
+      "teaching_goal": "区分函数值符号和增减性",
+      "sections": [
+        {
+          "id": "s1",
+          "title": "反例",
+          "points": [
+            "y = x − 8 在 x = 1 时取负值。"
+          ]
+        },
+        {
+          "id": "s2",
+          "title": "判断",
+          "points": [
+            "k = 1 大于零，函数仍然递增。"
+          ]
+        }
+      ],
+      "speaker_notes": "用两个点的高低说明增减性取决于变化的方向。",
+      "source_refs": [
+        {
+          "source_id": "lesson",
+          "locator": "函数值为负就递减吗"
+        }
+      ]
+    },
+    {
+      "page_id": "p17",
+      "revision": 1,
+      "intent": "总结",
+      "title": "用两个参数读懂一条线",
+      "teaching_goal": "建立概念之间的联系",
+      "sections": [
+        {
+          "id": "s1",
+          "title": "方向",
+          "points": [
+            "k 的符号决定增减性"
+          ]
+        },
+        {
+          "id": "s2",
+          "title": "位置",
+          "points": [
+            "b 是纵截距"
+          ]
+        },
+        {
+          "id": "s3",
+          "title": "交点",
+          "points": [
+            "联立方程得到公共点"
+          ]
+        }
+      ],
+      "speaker_notes": "请学生任选两条平行直线写出解析式。提醒平行时斜率相同，纵截距不同。",
+      "source_refs": [
+        {
+          "source_id": "lesson",
+          "locator": "用两个参数读懂一条线"
+        }
+      ]
+    },
+    {
+      "page_id": "p18",
+      "revision": 1,
+      "intent": "迁移",
+      "title": "设计自己的计费规则",
+      "teaching_goal": "建模并说明适用范围",
+      "sections": [
+        {
+          "id": "s1",
+          "title": "课后挑战",
+          "points": [
+            "给出两套共享单车定价，画出费用图象。",
+            "标明自变量范围和选择方案的分界点。"
+          ]
+        }
+      ],
+      "speaker_notes": "检查学生是否考虑了非负里程和实际计费中的取整。若按时段收费，讨论一次函数模型的局限。",
+      "source_refs": [
+        {
+          "source_id": "lesson",
+          "locator": "设计自己的计费规则"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,731 @@
+{
+  "lesson_id": "biology",
+  "version": "1.0",
+  "title": "绿色植物的光合作用",
+  "audience": "七年级",
+  "unit": "植物的物质与能量 · 45 分钟",
+  "sources": {
+    "lesson": "本项目原创教学设计 · 绿色植物的光合作用",
+    "reference": "OpenStax Biology 2e 8.1 https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis"
+  },
+  "assets": {
+    "veins": {
+      "path": "assets/veins.jpg",
+      "description": "透光叶片的叶脉"
+    },
+    "canopy": {
+      "path": "assets/canopy.jpg",
+      "description": "树冠中的明暗变化"
+    },
+    "seed": {
+      "path": "assets/seed.jpg",
+      "description": "幼苗与土壤"
+    },
+    "ivy": {
+      "path": "assets/ivy.jpg",
+      "description": "绿白相间的斑叶"
+    }
+  },
+  "pages": [
+    {
+      "page_id": "p01",
+      "revision": 1,
+      "intent": "导入",
+      "title": "绿色植物的光合作用",
+      "teaching_goal": "从生长现象提出物质来源问题",
+      "sections": [
+        {
+          "id": "s1",
+          "title": "一棵树的来处",
+          "points": [
+            "幼苗长成大树，新增的有机物从哪里来？"
+          ]
+        }
+      ],
+      "asset_ids": [
+        "seed"
+      ],
+      "speaker_notes": "先记录学生的直觉答案。保留“来自土壤”“来自水”“来自空气”等猜想，最后回到这个问题。",
+      "source_refs": [
+        {
+          "source_id": "lesson",
+          "locator": "绿色植物的光合作用"
+        }
+      ]
+    },
+    {
+      "page_id": "p02",
+      "revision": 1,
+      "intent": "目标",
+      "title": "带着问题看一片叶",
+      "teaching_goal": "把本课拆成可验证的问题",
+      "sections": [
+        {
+          "id": "s1",
+          "title": "物质",
+          "points": [
+            "辨认原料和产物"
+          ]
+        },
+        {
+          "id": "s2",
+          "title": "能量",
+          "points": [
+            "追踪光能的去向"
+          ]
+        },
+        {
+          "id": "s3",
+          "title": "证据",
+          "points": [
+            "区分观察结果和推论"
+          ]
+        }
+      ],
+      "speaker_notes": "让学生选择最不确定的一项，并在课末重新作答。",
+      "source_refs": [
+        {
+          "source_id": "lesson",
+          "locator": "带着问题看一片叶"
+        }
+      ]
+    },
+    {
+      "page_id": "p03",
+      "revision": 1,
+      "intent": "观察",
+      "title": "光照下的树冠",
+      "teaching_goal": "联系叶片展开与光照条件",
+      "sections": [
+        {
+          "id": "s1",
+          "title": "从下方看树冠",
+          "points": [
+            "叶片在不同高度展开，部分彼此遮挡。",
+            "阳光穿过空隙，形成亮暗斑块。"
+          ]
+        }
+      ],
+      "asset_ids": [
+        "canopy"
+      ],
+      "speaker_notes": "请学生说出图片能直接支持的观察。不要用照片推断每片叶的实际光合作用强度。",
+      "source_refs": [
+        {
+          "source_id": "lesson",
+          "locator": "光照下的树冠"
+        }
+      ]
+    },
+    {
+      "page_id": "p04",
+      "revision": 1,
+      "intent": "概念",
+      "title": "植物怎样制造有机物",
+      "teaching_goal": "用完整句子表述光合作用",
+      "sections": [
+        {
+          "id": "s1",
+          "title": "光合作用",
+          "points": [
+            "绿色植物利用光能，在叶绿体中将二氧化碳和水转化为有机物，并释放氧气。"
+          ]
+        }
+      ],
+      "required_terms": [
+        "二氧化碳",
+        "水",
+        "氧气"
+      ],
+      "speaker_notes": "先用不同符号标出原料和产物，再请学生辨认条件与场所。",
+      "source_refs": [
+        {
+          "source_id": "lesson",
+          "locator": "植物怎样制造有机物"
+        }
+      ]
+    },
+    {
+      "page_id": "p05",
+      "revision": 1,
+      "intent": "观察",
+      "title": "叶片中的运输网络",
+      "teaching_goal": "把叶脉与运输功能联系起来",
+      "sections": [
+        {
+          "id": "s1",
+          "title": "观察叶脉",
+          "points": [
+            "细小的叶脉汇入较粗的叶脉，构成分支网络。",
+            "其中有运输水分和有机物的组织。"
+          ]
+        }
+      ],
+      "asset_ids": [
+        "veins"
+      ],
+      "speaker_notes": "引导学生区分看得见的叶脉和不能直接从照片看见的细胞结构。",
+      "source_refs": [
+        {
+          "source_id": "lesson",
+          "locator": "叶片中的运输网络"
+        }
+      ]
+    },
+    {
+      "page_id": "p06",
+      "revision": 1,
+      "intent": "对比",
+      "title": "水和二氧化碳从哪里来",
+      "teaching_goal": "说明不同原料进入植物的路径",
+      "sections": [
+        {
+          "id": "s1",
+          "title": "水",
+          "points": [
+            "根吸收水，水经导管运到叶片。"
+          ]
+        },
+        {
+          "id": "s2",
+          "title": "二氧化碳",
+          "points": [
+            "空气中的二氧化碳主要通过气孔进入叶片。"
+          ]
+        }
+      ],
+      "required_terms": [
+        "导管",
+        "气孔"
+      ],
+      "speaker_notes": "让学生各画一条箭头连向叶片，指出两种物质起点不同。",
+      "source_refs": [
+        {
+          "source_id": "lesson",
+          "locator": "水和二氧化碳从哪里来"
+        }
+      ]
+    },
+    {
+      "page_id": "p07",
+      "revision": 1,
+      "intent": "推理",
+      "title": "阳光也属于原料吗",
+      "teaching_goal": "区分物质来源与能量来源",
+      "sections": [
+        {
+          "id": "s1",
+          "title": "物质来源",
+          "points": [
+            "二氧化碳提供制造有机物所需的碳，水参与物质转化。"
+          ]
+        },
+        {
+          "id": "s2",
+          "title": "能量来源",
+          "points": [
+            "光能转化为储存在有机物中的化学能。"
+          ]
+        }
+      ],
+      "required_terms": [
+        "化学能"
+      ],
+      "speaker_notes": "让学生说出为什么不能把光照和水并列为两种物质。",
+      "source_refs": [
+        {
+          "source_id": "lesson",
+          "locator": "阳光也属于原料吗"
+        }
+      ]
+    },
+    {
+      "page_id": "p08",
+      "revision": 1,
+      "intent": "过渡",
+      "title": "证据能告诉我们什么",
+      "teaching_goal": "从概念转向已有观察记录",
+      "sections": [
+        {
+          "id": "s1",
+          "title": "阅读一份课堂记录",
+          "points": [
+            "相同叶片上的两个区域，结果为什么不同？"
+          ]
+        }
+      ],
+      "speaker_notes": "提出“看到颜色是否等于直接看到光合作用”的问题，留待核对证据。",
+      "source_refs": [
+        {
+          "source_id": "lesson",
+          "locator": "证据能告诉我们什么"
+        }
+      ]
+    },
+    {
+      "page_id": "p09",
+      "revision": 1,
+      "intent": "数据",
+      "title": "读懂叶片显色记录",
+      "teaching_goal": "解释模拟观察记录中的差异",
+      "sections": [
+        {
+          "id": "s1",
+          "title": "淀粉检测模拟数据",
+          "points": [
+            "蓝黑色提示检测到淀粉。",
+            "比较同一叶片不同区域的记录。"
+          ]
+        }
+      ],
+      "table": [
+        [
+          "叶片区域",
+          "光照",
+          "显色结果"
+        ],
+        [
+          "甲区",
+          "有光",
+          "蓝黑"
+        ],
+        [
+          "乙区",
+          "遮光",
+          "未显蓝黑"
+        ],
+        [
+          "丙区",
+          "有光",
+          "蓝黑"
+        ],
+        [
+          "丁区",
+          "遮光",
+          "未显蓝黑"
+        ]
+      ],
+      "speaker_notes": "数据为阅读练习而设。假设起始淀粉已消耗且其他条件一致，未显色只能说明未检出。",
+      "source_refs": [
+        {
+          "source_id": "lesson",
+          "locator": "读懂叶片显色记录"
+        }
+      ]
+    },
+    {
+      "page_id": "p10",
+      "revision": 1,
+      "intent": "辨析",
+      "title": "颜色变化能证明什么",
+      "teaching_goal": "区分检测对象和推论范围",
+      "sections": [
+        {
+          "id": "s1",
+          "title": "观察记录",
+          "points": [
+            "有光区域检测到淀粉，遮光区域没有检测到。"
+          ]
+        },
+        {
+          "id": "s2",
+          "title": "结论边界",
+          "points": [
+            "结果支持光是形成淀粉所需的条件之一，不能直接证明有氧气释放。"
+          ]
+        }
+      ],
+      "required_terms": [
+        "淀粉"
+      ],
+      "speaker_notes": "请学生用“在本组条件下”开头描述结论，避免把间接证据写成直接证据。",
+      "source_refs": [
+        {
+          "source_id": "lesson",
+          "locator": "颜色变化能证明什么"
+        }
+      ]
+    },
+    {
+      "page_id": "p11",
+      "revision": 1,
+      "intent": "观察",
+      "title": "同一叶片为何有两种颜色",
+      "teaching_goal": "从斑叶情境提出新的比较问题",
+      "sections": [
+        {
+          "id": "s1",
+          "title": "绿色与浅色区域",
+          "points": [
+            "叶片边缘呈乳白色，中央呈绿色。",
+            "这些区域制造有机物的能力一定相同吗？"
+          ]
+        }
+      ],
+      "asset_ids": [
+        "ivy"
+      ],
+      "speaker_notes": "插图只提供观察线索。把“叶色不同”和“叶绿体情况不同”分开表达，后者需要其他证据。",
+      "source_refs": [
+        {
+          "source_id": "lesson",
+          "locator": "同一叶片为何有两种颜色"
+        }
+      ]
+    },
+    {
+      "page_id": "p12",
+      "revision": 1,
+      "intent": "对比",
+      "title": "两个问题，两种比较",
+      "teaching_goal": "识别影响解释的主要因素",
+      "sections": [
+        {
+          "id": "s1",
+          "title": "比较受光情况",
+          "points": [
+            "同种绿色组织在不同光照条件下的表现。"
+          ]
+        },
+        {
+          "id": "s2",
+          "title": "比较叶片区域",
+          "points": [
+            "受光相同，比较绿色和浅色区域。"
+          ]
+        }
+      ],
+      "speaker_notes": "请学生说明两组比较分别针对什么问题，为什么不能同时改变多项条件。",
+      "source_refs": [
+        {
+          "source_id": "lesson",
+          "locator": "两个问题，两种比较"
+        }
+      ]
+    },
+    {
+      "page_id": "p13",
+      "revision": 1,
+      "intent": "概念",
+      "title": "叶绿体和叶绿素",
+      "teaching_goal": "正确区分场所与色素",
+      "sections": [
+        {
+          "id": "s1",
+          "title": "叶绿体",
+          "points": [
+            "绿色植物细胞内进行光合作用的主要场所。"
+          ]
+        },
+        {
+          "id": "s2",
+          "title": "叶绿素",
+          "points": [
+            "叶绿体中能吸收光能的绿色色素。"
+          ]
+        }
+      ],
+      "speaker_notes": "以教室和教具作类比，然后回到生物学术语，避免混用两个名称。",
+      "source_refs": [
+        {
+          "source_id": "lesson",
+          "locator": "叶绿体和叶绿素"
+        }
+      ]
+    },
+    {
+      "page_id": "p14",
+      "revision": 1,
+      "intent": "步骤",
+      "title": "追踪有机物中的碳",
+      "teaching_goal": "把碳元素从空气追踪到植物体",
+      "sections": [
+        {
+          "id": "s1",
+          "title": "进入",
+          "points": [
+            "二氧化碳进入叶片"
+          ]
+        },
+        {
+          "id": "s2",
+          "title": "转化",
+          "points": [
+            "碳进入合成的有机物"
+          ]
+        },
+        {
+          "id": "s3",
+          "title": "利用",
+          "points": [
+            "有机物用于生长、储存或呼吸"
+          ]
+        }
+      ],
+      "speaker_notes": "要求学生用同一种颜色追踪碳，用另一种颜色表示能量去向。",
+      "source_refs": [
+        {
+          "source_id": "lesson",
+          "locator": "追踪有机物中的碳"
+        }
+      ]
+    },
+    {
+      "page_id": "p15",
+      "revision": 1,
+      "intent": "应用",
+      "title": "果实的甜味从哪里来",
+      "teaching_goal": "联系叶片制造和果实积累",
+      "sections": [
+        {
+          "id": "s1",
+          "title": "从叶片到果实",
+          "points": [
+            "叶片制造的有机物可经筛管运往果实，在成熟过程中发生转化和积累。"
+          ]
+        }
+      ],
+      "speaker_notes": "追问一片叶是否只为自己制造有机物，讨论不同器官的联系。",
+      "source_refs": [
+        {
+          "source_id": "lesson",
+          "locator": "果实的甜味从哪里来"
+        }
+      ]
+    },
+    {
+      "page_id": "p16",
+      "revision": 1,
+      "intent": "对比",
+      "title": "幼苗与树冠",
+      "teaching_goal": "用同一过程解释不同阶段",
+      "sections": [
+        {
+          "id": "s1",
+          "title": "幼苗",
+          "points": [
+            "叶片展开后，可以借助光合作用积累有机物。"
+          ]
+        },
+        {
+          "id": "s2",
+          "title": "树冠",
+          "points": [
+            "大量叶片参与光合作用，为整株植物提供有机物。"
+          ]
+        }
+      ],
+      "asset_ids": [
+        "seed",
+        "canopy"
+      ],
+      "speaker_notes": "强调种子萌发早期还会消耗自身储存的有机物。",
+      "source_refs": [
+        {
+          "source_id": "lesson",
+          "locator": "幼苗与树冠"
+        }
+      ]
+    },
+    {
+      "page_id": "p17",
+      "revision": 1,
+      "intent": "辨析",
+      "title": "夜间植物还呼吸吗",
+      "teaching_goal": "理解两种生命活动的关系",
+      "sections": [
+        {
+          "id": "s1",
+          "title": "光合作用",
+          "points": [
+            "需要光，合成有机物并储存能量。"
+          ]
+        },
+        {
+          "id": "s2",
+          "title": "呼吸作用",
+          "points": [
+            "活细胞昼夜都进行呼吸作用，分解有机物并释放能量。"
+          ]
+        }
+      ],
+      "required_terms": [
+        "昼夜"
+      ],
+      "speaker_notes": "追问白天能否同时进行两种活动，再引导区分净气体交换和单个过程。",
+      "source_refs": [
+        {
+          "source_id": "lesson",
+          "locator": "夜间植物还呼吸吗"
+        }
+      ]
+    },
+    {
+      "page_id": "p18",
+      "revision": 1,
+      "intent": "数据",
+      "title": "明亮时为何仍有呼吸",
+      "teaching_goal": "阅读净气体交换的示意数据",
+      "sections": [
+        {
+          "id": "s1",
+          "title": "单位时间净放氧量",
+          "points": [
+            "正数表示净释放，负数表示净吸收。",
+            "找出净交换接近零的条件。"
+          ]
+        }
+      ],
+      "table": [
+        [
+          "环境",
+          "净放氧量",
+          "净交换"
+        ],
+        [
+          "黑暗",
+          "−2",
+          "吸收"
+        ],
+        [
+          "弱光",
+          "0",
+          "平衡"
+        ],
+        [
+          "中光",
+          "3",
+          "释放"
+        ],
+        [
+          "强光",
+          "4",
+          "释放"
+        ]
+      ],
+      "speaker_notes": "数据是课堂模拟值，单位为相对单位。净值为零也可能表示释放与消耗相当。",
+      "source_refs": [
+        {
+          "source_id": "lesson",
+          "locator": "明亮时为何仍有呼吸"
+        }
+      ]
+    },
+    {
+      "page_id": "p19",
+      "revision": 1,
+      "intent": "练习",
+      "title": "光越强一定越好吗",
+      "teaching_goal": "识别单一因素推论的限制",
+      "sections": [
+        {
+          "id": "s1",
+          "title": "同伴讨论",
+          "points": [
+            "有人建议让所有植物接受最强日照。",
+            "上页数据能支持这个建议吗？"
+          ]
+        }
+      ],
+      "speaker_notes": "只能描述所给条件下的净变化。还需考虑植物种类、温度、水分和更高光强下的表现。",
+      "source_refs": [
+        {
+          "source_id": "lesson",
+          "locator": "光越强一定越好吗"
+        }
+      ]
+    },
+    {
+      "page_id": "p20",
+      "revision": 1,
+      "intent": "推理",
+      "title": "回到一棵树的问题",
+      "teaching_goal": "修正最初的物质来源解释",
+      "sections": [
+        {
+          "id": "s1",
+          "title": "树体增加的有机物",
+          "points": [
+            "二氧化碳是有机物中碳的主要来源。",
+            "根还吸收水和无机盐，光提供能量。"
+          ]
+        }
+      ],
+      "asset_ids": [
+        "seed"
+      ],
+      "speaker_notes": "区分干物质和鲜重。对比课前作答，让学生标出自己修改的一个词。",
+      "source_refs": [
+        {
+          "source_id": "lesson",
+          "locator": "回到一棵树的问题"
+        }
+      ]
+    },
+    {
+      "page_id": "p21",
+      "revision": 1,
+      "intent": "总结",
+      "title": "用三句话说明光合作用",
+      "teaching_goal": "在物质、能量和证据之间建立联系",
+      "sections": [
+        {
+          "id": "s1",
+          "title": "物质",
+          "points": [
+            "二氧化碳和水转化成有机物并释放氧气"
+          ]
+        },
+        {
+          "id": "s2",
+          "title": "能量",
+          "points": [
+            "光能转化为化学能"
+          ]
+        },
+        {
+          "id": "s3",
+          "title": "证据",
+          "points": [
+            "显色结果指向淀粉"
+          ]
+        }
+      ],
+      "required_terms": [
+        "氧气",
+        "化学能"
+      ],
+      "speaker_notes": "请学生给三句话各找一个支持它的模型、事实或证据。",
+      "source_refs": [
+        {
+          "source_id": "lesson",
+          "locator": "用三句话说明光合作用"
+        }
+      ]
+    },
+    {
+      "page_id": "p22",
+      "revision": 1,
+      "intent": "迁移",
+      "title": "为校园植物写一张解说牌",
+      "teaching_goal": "把知识转为准确的公众表达",
+      "sections": [
+        {
+          "id": "s1",
+          "title": "独立完成",
+          "points": [
+            "用自己的话解释一片叶如何参与植物生长。",
+            "在图上画出两种原料的路径，并区分能量与物质。"
+          ]
+        }
+      ],
+      "speaker_notes": "评价要点为状态方向正确、术语准确、没有将土壤看作有机物的唯一来源。",
+      "source_refs": [
+        {
+          "source_id": "lesson",
+          "locator": "为校园植物写一张解说牌"
+        }
+      ]
+    }
+  ]
+}

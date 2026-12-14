@@ -5,7 +5,7 @@ from contextlib import closing
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
-from src.pipeline import run
+from src.agents.pipeline import run
 
 
 def offline(prompt, data, previews):
@@ -37,7 +37,9 @@ class PipelineTests(unittest.TestCase):
                                      Path(tmp), offline)
                         row = db.execute("SELECT metadata, content, manifest, design, production FROM runs "
                                          "WHERE run_id = ?", (folder.name,)).fetchone()
-                        for key, value in zip(["run", "content", "manifest", "design", "production"], row):
+                        keys = ["model", "content", "manifest", "design", "production"]
+                        self.assertEqual({p.stem for p in folder.glob("*.json")}, set(keys))
+                        for key, value in zip(keys, row, strict=True):
                             self.assertEqual(json.loads(value), json.loads((folder / f"{key}.json").read_bytes()))
                         meta, content, manifest, plan, output = map(json.loads, row)
                         self.assertEqual(meta["parameters"]["model"], "offline")

@@ -23,7 +23,7 @@ python -m unittest discover -s tests -v
 python -m src.main --lesson physics --theme academic
 ```
 
-从 `outputs/<run_id>/design.json` 查看选型，从 `production.json` 查看完整页面制作稿。SQLite 记录位于 `outputs/workbench.db`。当前阶段不导出成品课件。
+在 `outputs/<run_id>/` 中，`model.json` 记录模型参数和版本，`design.json` 记录选型，`production.json` 保存完整页面制作稿。SQLite 记录位于 `outputs/workbench.db`。当前阶段不导出成品课件。
 
 ## 项目目标
 

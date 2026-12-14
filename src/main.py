@@ -1,8 +1,9 @@
 import argparse
+import os
 from pathlib import Path
 
-from src.llm.client import DeepSeek
-from src.pipeline import run
+from src.agents.pipeline import run
+from src.llm.deepseek_flash import DeepSeekFlash
 
 
 def main():
@@ -12,8 +13,12 @@ def main():
         parser.add_argument("--" + name, required=True,
                             choices=sorted(d.name for d in root.iterdir() if d.is_dir()))
     args = parser.parse_args()
+    models = {DeepSeekFlash.name: DeepSeekFlash}
+    model = os.getenv("DEEPSEEK_MODEL", DeepSeekFlash.name)
+    if model not in models:
+        parser.error(f"未接入模型 {model}，可用模型为 {', '.join(models)}")
     folder = run(Path("benchmarks/lessons") / args.lesson, Path("benchmarks/themes") / args.theme,
-                 Path("outputs"), DeepSeek())
+                 Path("outputs"), models[model]())
     print(folder / "production.json")
 
 

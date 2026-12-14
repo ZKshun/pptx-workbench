@@ -4,11 +4,13 @@ import os
 from urllib.request import Request, urlopen
 
 
-class DeepSeek:
+class DeepSeekFlash:
+    name = "deepseek-flash"
+
     def __init__(self):
         self.key = os.environ["DEEPSEEK_API_KEY"]
         self.parameters = {
-            "model": os.getenv("DEEPSEEK_MODEL", "deepseek-flash"),
+            "model": self.name,
             "temperature": 0.2,
             "thinking": {"type": "disabled"},
             "response_format": {"type": "json_object"},

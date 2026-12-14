@@ -32,7 +32,7 @@ def run(lesson_dir: Path, theme_dir: Path, output: Path, complete) -> Path:
         "lesson_id": lesson.lesson_id, "lesson_version": lesson.version,
         "theme_id": manifest.theme_id, "theme_version": manifest.version,
         "lesson_sha256": fingerprint(lesson_dir, files), "theme_sha256": fingerprint(theme_dir, files),
-        "agent_sha256": fingerprint(Path(__file__).parent, {".py", ".md"}),
+        "agent_sha256": fingerprint(Path(__file__).parents[1], {".py", ".md"}),
         "parameters": complete.parameters,
     }
     plan = design(lesson, manifest, theme_dir, complete)

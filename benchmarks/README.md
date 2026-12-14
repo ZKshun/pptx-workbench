@@ -15,12 +15,14 @@
 
 每套包含 18 张通用样板和 6 张特色样板。清单提供从 1 开始的原生页码、槽位与对象名、候选条件、文字容量和预览路径。字体由本机提供，缺少字体时显示可能有差异。预览由 LibreOffice 渲染，未填入模型生成的文案。
 
-| 主题 | 模板与清单 | 特色示例 |
-| --- | --- | --- |
-| 学术理性 | [模板](themes/academic/template.pptx) · [清单](themes/academic/manifest.json) | [实验记录](themes/academic/previews/experiment-table.png) · [控制变量](themes/academic/previews/variables.png) |
-| 自然探索 | [模板](themes/nature/template.pptx) · [清单](themes/nature/manifest.json) | [田野手记](themes/nature/previews/field-note.png) · [生长历程](themes/nature/previews/growth.png) |
-| 人文雅韵 | [模板](themes/humanities/template.pptx) · [清单](themes/humanities/manifest.json) | [批注精读](themes/humanities/previews/close-reading.png) · [画面赏读](themes/humanities/previews/landscape.png) |
+| 主题与版本 | 模板与清单 | 双图示例 | 特色示例 |
+| --- | --- | --- | --- |
+| 学术理性 1.2 | [模板](themes/academic/template.pptx) · [清单](themes/academic/manifest.json) | [地球与月球](themes/academic/previews/comparison-images.png) | [影长记录](themes/academic/previews/experiment-table.png) · [控制变量](themes/academic/previews/variables.png) |
+| 自然探索 1.1 | [模板](themes/nature/template.pptx) · [清单](themes/nature/manifest.json) | [海星与螃蟹](themes/nature/previews/comparison-images.png) | [田野手记](themes/nature/previews/field-note.png) · [潮池观察](themes/nature/previews/field-table.png) |
+| 人文雅韵 1.1 | [模板](themes/humanities/template.pptx) · [清单](themes/humanities/manifest.json) | [帆影与江亭](themes/humanities/previews/comparison-images.png) | [批注精读](themes/humanities/previews/close-reading.png) · [画面赏读](themes/humanities/previews/landscape.png) |
 
-新主题只交付 `template.pptx`、`manifest.json` 和 `previews/`。示例图嵌入模板，课程原图保存在 `lessons/<lesson_id>/assets/`。学术理性 1.1 移除了重复的源图，模板与预览未变。复测 1.0 时使用 Git 提交 `e19192f`。
+主题只交付 `template.pptx`、`manifest.json` 和 `previews/`。2026-12-14 为三套主题单独生成了天文、潮池和秋江插图，均为 AI 课堂示意图，直接嵌入模板。课程原图保存在 `lessons/<lesson_id>/assets/`，与主题示例图保持[相互独立](../Principle.md)。运行 `python -m unittest discover -s tests -v` 检查文件重复，并人工比对画面以排除同源变体。
+
+复测改版前的主题可使用 Git 提交 `a1d0116`。若要复现首次模型联调使用的学术理性 1.0，使用 `e19192f`。
 
 按 Git 版本保留原始数据。修改数据时更新对应版本号，保留历史提交。比对时固定课程、主题和数据哈希，单独更换模型或修改 Agent。

@@ -1,5 +1,6 @@
 import posixpath
 import unittest
+from hashlib import sha256
 from pathlib import Path
 from xml.etree import ElementTree
 from zipfile import ZipFile
@@ -8,6 +9,21 @@ from src.schemas import Manifest
 
 
 class ThemeTests(unittest.TestCase):
+    def test_theme_images_are_independent(self):
+        originals = {sha256(p.read_bytes()).digest(): p
+                     for p in Path("benchmarks/lessons").glob("*/assets/**/*") if p.is_file()}
+        self.assertTrue(originals)
+        for path in Path("benchmarks/themes").glob("*/manifest.json"):
+            with self.subTest(theme=path.parent.name):
+                manifest = Manifest.model_validate_json(path.read_bytes())
+                with ZipFile(path.parent / manifest.template_file) as pptx:
+                    media = {sha256(pptx.read(name)).digest() for name in pptx.namelist()
+                             if name.startswith("ppt/media/") and not name.endswith("/")}
+                previews = {sha256((path.parent / s.preview).read_bytes()).digest() for s in manifest.samples}
+                reused = [str(p) for digest, p in originals.items() if digest in media or digest in previews]
+                self.assertEqual(reused, [], "主题包复用了课程原图")
+                self.assertFalse((path.parent / "assets").exists(), "示例图只保留在模板内")
+
     def test_native_slots_and_previews(self):
         roots = sorted(Path("benchmarks/themes").glob("*/manifest.json"))
         baseline = {"academic", "nature", "humanities"}

@@ -1,4 +1,4 @@
-# 第一阶段基准数据 · 1.0
+# 第一阶段基准数据
 
 四份教学内容稿和三套主题包可交叉组合。内容页按教学目标分组，附带教师提示、出处以及需要保留的术语。图片顺序与内容分组顺序一致。每份内容稿与配图均可独立于主题包使用。
 
@@ -20,5 +20,7 @@
 | 学术理性 | [模板](themes/academic/template.pptx) · [清单](themes/academic/manifest.json) | [实验记录](themes/academic/previews/experiment-table.png) · [控制变量](themes/academic/previews/variables.png) |
 | 自然探索 | [模板](themes/nature/template.pptx) · [清单](themes/nature/manifest.json) | [田野手记](themes/nature/previews/field-note.png) · [生长历程](themes/nature/previews/growth.png) |
 | 人文雅韵 | [模板](themes/humanities/template.pptx) · [清单](themes/humanities/manifest.json) | [批注精读](themes/humanities/previews/close-reading.png) · [画面赏读](themes/humanities/previews/landscape.png) |
+
+新主题只交付 `template.pptx`、`manifest.json` 和 `previews/`。示例图嵌入模板，课程原图保存在 `lessons/<lesson_id>/assets/`。学术理性 1.1 移除了重复的源图，模板与预览未变。复测 1.0 时使用 Git 提交 `e19192f`。
 
 按 Git 版本保留原始数据。修改数据时更新对应版本号，保留历史提交。比对时固定课程、主题和数据哈希，单独更换模型或修改 Agent。

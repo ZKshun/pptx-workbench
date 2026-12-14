@@ -1,0 +1,12 @@
+[project]
+name = "pptx-workbench"
+version = "0.1.0"
+description = "从教学内容稿和可编辑样板生成页面制作稿"
+requires-python = ">=3.11"
+dependencies = ["pydantic>=2.7,<3"]
+
+[tool.setuptools.packages.find]
+include = ["src*"]
+
+[tool.setuptools.package-data]
+"*" = ["*.md"]

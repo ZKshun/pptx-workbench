@@ -24,7 +24,7 @@ python -m pip install .
 python -m unittest discover -s tests -v
 ```
 
-联网运行前在环境中设置 `DEEPSEEK_API_KEY`。程序会发送课程内容、素材说明及候选预览给 DeepSeek，按模型服务计费。
+联网运行前在环境中设置 `DEEPSEEK_API_KEY`。设计 Agent 向 DeepSeek 发送课程内容、所用素材的说明与缩略图、候选样板信息和预览。制作 Agent 逐页发送教学内容、设计结果、槽位要求及选中的样板预览。调用按模型服务计费。
 
 ```powershell
 python -m src.main --lesson physics --theme academic

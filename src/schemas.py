@@ -1,6 +1,6 @@
 from typing import Annotated, Literal
 
-from pydantic import BaseModel, ConfigDict, Field, PositiveInt, StringConstraints
+from pydantic import BaseModel, ConfigDict, Field, PositiveFloat, PositiveInt, StringConstraints
 
 
 Text = Annotated[str, StringConstraints(strip_whitespace=True, min_length=1)]
@@ -13,6 +13,11 @@ class Record(BaseModel):
 class Asset(Record):
     path: Text
     description: Text
+    width: PositiveInt
+    height: PositiveInt
+    image_type: Literal["diagram", "photograph", "illustration"]
+    fit_mode: Literal["contain", "cover"]
+    visual_focus: Text
 
 
 class Section(Record):
@@ -54,6 +59,12 @@ class Lesson(Record):
 class Slot(Record):
     object_name: Text
     type: Literal["text", "image", "table"]
+    visual_role: Literal["title", "heading", "primary_focus", "supporting", "illustration", "data"]
+    content_guidance: Text
+    font_size: PositiveFloat | None = None
+    width_pt: PositiveFloat | None = None
+    height_pt: PositiveFloat | None = None
+    aspect_ratio: PositiveFloat | None = None
     max_lines: PositiveInt | None = None
     line_chars: PositiveInt | None = None
     rows: PositiveInt | None = None

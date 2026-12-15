@@ -1,7 +1,10 @@
 import base64
 import json
 import os
+from io import BytesIO
 from urllib.request import Request, urlopen
+
+from PIL import Image
 
 
 class DeepSeekFlash:
@@ -19,9 +22,17 @@ class DeepSeekFlash:
 
     def __call__(self, prompt, data, previews):
         content = [{"type": "text", "text": json.dumps(data, ensure_ascii=False)}]
-        for sample_id, path in previews.items():
-            encoded = base64.b64encode(path.read_bytes()).decode("ascii")
-            content.append({"type": "text", "text": sample_id})
+        for label, path in previews.items():
+            if label.startswith("asset:"):
+                with Image.open(path) as image:
+                    image.thumbnail((512, 512))
+                    buffer = BytesIO()
+                    image.save(buffer, format="PNG")
+                    raw = buffer.getvalue()
+            else:
+                raw = path.read_bytes()
+            encoded = base64.b64encode(raw).decode("ascii")
+            content.append({"type": "text", "text": label})
             content.append({"type": "image_url", "image_url": {
                 "url": "data:image/png;base64," + encoded, "detail": "low"}})
         messages = [{"role": "system", "content": prompt.read_text("utf-8")},

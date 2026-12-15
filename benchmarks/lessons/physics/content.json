@@ -1,6 +1,6 @@
 {
   "lesson_id": "physics",
-  "version": "1.0",
+  "version": "1.1",
   "title": "汽化和液化",
   "audience": "八年级",
   "unit": "物态变化 · 45 分钟",
@@ -11,19 +11,39 @@
   "assets": {
     "boil": {
       "path": "assets/boil.jpg",
-      "description": "玻璃容器中上升的大量气泡"
+      "description": "玻璃容器中上升的大量气泡",
+      "width": 617,
+      "height": 617,
+      "image_type": "photograph",
+      "fit_mode": "cover",
+      "visual_focus": "杯内上升的气泡和液面"
     },
     "dew": {
       "path": "assets/dew.jpg",
-      "description": "冷窗上的水滴"
+      "description": "冷窗上的水滴",
+      "width": 617,
+      "height": 617,
+      "image_type": "photograph",
+      "fit_mode": "cover",
+      "visual_focus": "玻璃上凝结的水滴"
     },
     "linen": {
       "path": "assets/linen.jpg",
-      "description": "迎风晾晒的湿布"
+      "description": "迎风晾晒的湿布",
+      "width": 617,
+      "height": 617,
+      "image_type": "photograph",
+      "fit_mode": "cover",
+      "visual_focus": "晾衣绳上的湿布与迎风展开的边缘"
     },
     "mist": {
       "path": "assets/mist.jpg",
-      "description": "壶嘴与白雾之间的空隙"
+      "description": "壶嘴与白雾之间的空隙",
+      "width": 617,
+      "height": 617,
+      "image_type": "photograph",
+      "fit_mode": "cover",
+      "visual_focus": "壶嘴和白雾间的空隙"
     }
   },
   "pages": [

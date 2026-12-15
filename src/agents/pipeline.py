@@ -1,6 +1,7 @@
 from datetime import datetime, timezone
 from hashlib import sha256
 from pathlib import Path
+from uuid import uuid4
 
 from src.agents.page_designer.agent import design
 from src.agents.page_producer.agent import produce
@@ -28,19 +29,19 @@ def run(lesson_dir: Path, theme_dir: Path, output: Path, complete) -> Path:
     validate_inputs(lesson, manifest, lesson_dir, theme_dir)
     files = {".json", ".jpg", ".png", ".pptx"}
     metadata = {
-        "run_id": datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S%fZ"),
+        "run_id": datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S%fZ") + "-" + uuid4().hex[:8],
         "lesson_id": lesson.lesson_id, "lesson_version": lesson.version,
         "theme_id": manifest.theme_id, "theme_version": manifest.version,
         "lesson_sha256": fingerprint(lesson_dir, files), "theme_sha256": fingerprint(theme_dir, files),
         "agent_sha256": fingerprint(Path(__file__).parents[1], {".py", ".md"}),
         "parameters": complete.parameters,
     }
-    plan = design(lesson, manifest, theme_dir, complete)
+    plan = design(lesson, manifest, theme_dir, lesson_dir, complete)
     samples = {s.sample_id: s for s in manifest.samples}
     pages = []
     for page, choice in zip(lesson.pages, plan.pages, strict=True):
         try:
-            pages.append(produce(lesson, page, choice, manifest, samples[choice.sample_id], complete))
+            pages.append(produce(lesson, page, choice, manifest, samples[choice.sample_id], theme_dir, complete))
         except ValueError as exc:
             raise ValueError(f"{page.page_id} 制作失败，{exc}") from exc
     return save(output, metadata, lesson, manifest, plan, pages)

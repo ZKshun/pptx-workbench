@@ -1,6 +1,6 @@
 {
   "theme_id": "academic",
-  "version": "1.2",
+  "version": "1.3",
   "name": "学术理性",
   "template_file": "template.pptx",
   "samples": [
@@ -23,19 +23,28 @@
           "type": "text",
           "object_name": "label",
           "max_lines": 1,
-          "line_chars": 25
+          "line_chars": 25,
+          "font_size": 20.0,
+          "visual_role": "heading",
+          "content_guidance": "课程类别或导入线索"
         },
         "title": {
           "type": "text",
           "object_name": "title",
           "max_lines": 2,
-          "line_chars": 11
+          "line_chars": 11,
+          "font_size": 44.0,
+          "visual_role": "title",
+          "content_guidance": "沿用原页标题"
         },
         "body": {
           "type": "text",
           "object_name": "body",
           "max_lines": 2,
-          "line_chars": 22
+          "line_chars": 22,
+          "font_size": 22.0,
+          "visual_role": "supporting",
+          "content_guidance": "用一个问题引出课堂任务"
         }
       }
     },
@@ -57,25 +66,39 @@
       "slots": {
         "image": {
           "type": "image",
-          "object_name": "image"
+          "object_name": "image",
+          "width_pt": 453.096,
+          "height_pt": 540.0,
+          "aspect_ratio": 0.839067,
+          "visual_role": "illustration",
+          "content_guidance": "按原顺序绑定素材，保留观察主体"
         },
         "label": {
           "type": "text",
           "object_name": "label",
           "max_lines": 1,
-          "line_chars": 19
+          "line_chars": 19,
+          "font_size": 20.0,
+          "visual_role": "heading",
+          "content_guidance": "课程类别或导入线索"
         },
         "title": {
           "type": "text",
           "object_name": "title",
           "max_lines": 2,
-          "line_chars": 9
+          "line_chars": 9,
+          "font_size": 42.0,
+          "visual_role": "title",
+          "content_guidance": "沿用原页标题"
         },
         "body": {
           "type": "text",
           "object_name": "body",
           "max_lines": 3,
-          "line_chars": 19
+          "line_chars": 19,
+          "font_size": 20.0,
+          "visual_role": "supporting",
+          "content_guidance": "结合主图提出导入问题"
         }
       }
     },
@@ -100,43 +123,64 @@
           "type": "text",
           "object_name": "title",
           "max_lines": 1,
-          "line_chars": 20
+          "line_chars": 20,
+          "font_size": 35.0,
+          "visual_role": "title",
+          "content_guidance": "沿用原页标题"
         },
         "item1_title": {
           "type": "text",
           "object_name": "item1_title",
           "max_lines": 1,
-          "line_chars": 9
+          "line_chars": 9,
+          "font_size": 24.0,
+          "visual_role": "heading",
+          "content_guidance": "用动词概括目标"
         },
         "item1_body": {
           "type": "text",
           "object_name": "item1_body",
           "max_lines": 6,
-          "line_chars": 12
+          "line_chars": 12,
+          "font_size": 18.0,
+          "visual_role": "supporting",
+          "content_guidance": "说明可观察的学习成果"
         },
         "item2_title": {
           "type": "text",
           "object_name": "item2_title",
           "max_lines": 1,
-          "line_chars": 9
+          "line_chars": 9,
+          "font_size": 24.0,
+          "visual_role": "heading",
+          "content_guidance": "用动词概括目标"
         },
         "item2_body": {
           "type": "text",
           "object_name": "item2_body",
           "max_lines": 6,
-          "line_chars": 12
+          "line_chars": 12,
+          "font_size": 18.0,
+          "visual_role": "supporting",
+          "content_guidance": "说明可观察的学习成果"
         },
         "item3_title": {
           "type": "text",
           "object_name": "item3_title",
           "max_lines": 1,
-          "line_chars": 9
+          "line_chars": 9,
+          "font_size": 24.0,
+          "visual_role": "heading",
+          "content_guidance": "用动词概括目标"
         },
         "item3_body": {
           "type": "text",
           "object_name": "item3_body",
           "max_lines": 6,
-          "line_chars": 12
+          "line_chars": 12,
+          "font_size": 18.0,
+          "visual_role": "supporting",
+          "content_guidance": "说明可观察的学习成果"
         }
       }
     },
@@ -161,43 +205,64 @@
           "type": "text",
           "object_name": "title",
           "max_lines": 1,
-          "line_chars": 20
+          "line_chars": 20,
+          "font_size": 35.0,
+          "visual_role": "title",
+          "content_guidance": "沿用原页标题"
         },
         "item1_title": {
           "type": "text",
           "object_name": "item1_title",
           "max_lines": 1,
-          "line_chars": 8
+          "line_chars": 8,
+          "font_size": 21.0,
+          "visual_role": "heading",
+          "content_guidance": "阶段名称"
         },
         "item1_body": {
           "type": "text",
           "object_name": "item1_body",
           "max_lines": 3,
-          "line_chars": 16
+          "line_chars": 16,
+          "font_size": 17.0,
+          "visual_role": "supporting",
+          "content_guidance": "说明本阶段要完成的任务"
         },
         "item2_title": {
           "type": "text",
           "object_name": "item2_title",
           "max_lines": 1,
-          "line_chars": 8
+          "line_chars": 8,
+          "font_size": 21.0,
+          "visual_role": "heading",
+          "content_guidance": "阶段名称"
         },
         "item2_body": {
           "type": "text",
           "object_name": "item2_body",
           "max_lines": 3,
-          "line_chars": 16
+          "line_chars": 16,
+          "font_size": 17.0,
+          "visual_role": "supporting",
+          "content_guidance": "说明本阶段要完成的任务"
         },
         "item3_title": {
           "type": "text",
           "object_name": "item3_title",
           "max_lines": 1,
-          "line_chars": 8
+          "line_chars": 8,
+          "font_size": 21.0,
+          "visual_role": "heading",
+          "content_guidance": "阶段名称"
         },
         "item3_body": {
           "type": "text",
           "object_name": "item3_body",
           "max_lines": 3,
-          "line_chars": 16
+          "line_chars": 16,
+          "font_size": 17.0,
+          "visual_role": "supporting",
+          "content_guidance": "说明本阶段要完成的任务"
         }
       }
     },
@@ -220,19 +285,28 @@
           "type": "text",
           "object_name": "label",
           "max_lines": 1,
-          "line_chars": 23
+          "line_chars": 23,
+          "font_size": 22.0,
+          "visual_role": "heading",
+          "content_guidance": "概括本节方向"
         },
         "title": {
           "type": "text",
           "object_name": "title",
           "max_lines": 2,
-          "line_chars": 13
+          "line_chars": 13,
+          "font_size": 38.0,
+          "visual_role": "title",
+          "content_guidance": "沿用原页标题"
         },
         "body": {
           "type": "text",
           "object_name": "body",
           "max_lines": 3,
-          "line_chars": 23
+          "line_chars": 23,
+          "font_size": 22.0,
+          "visual_role": "supporting",
+          "content_guidance": "承接前文，引出下一问题"
         }
       }
     },
@@ -259,19 +333,28 @@
           "type": "text",
           "object_name": "title",
           "max_lines": 1,
-          "line_chars": 20
+          "line_chars": 20,
+          "font_size": 35.0,
+          "visual_role": "title",
+          "content_guidance": "沿用原页标题"
         },
         "label": {
           "type": "text",
           "object_name": "label",
           "max_lines": 1,
-          "line_chars": 20
+          "line_chars": 20,
+          "font_size": 26.0,
+          "visual_role": "primary_focus",
+          "content_guidance": "核心术语或结论"
         },
         "body": {
           "type": "text",
           "object_name": "body",
           "max_lines": 6,
-          "line_chars": 23
+          "line_chars": 23,
+          "font_size": 23.0,
+          "visual_role": "supporting",
+          "content_guidance": "解释含义并保留成立条件"
         }
       }
     },
@@ -299,31 +382,46 @@
           "type": "text",
           "object_name": "title",
           "max_lines": 1,
-          "line_chars": 20
+          "line_chars": 20,
+          "font_size": 35.0,
+          "visual_role": "title",
+          "content_guidance": "沿用原页标题"
         },
         "left_title": {
           "type": "text",
           "object_name": "left_title",
           "max_lines": 1,
-          "line_chars": 11
+          "line_chars": 11,
+          "font_size": 22.0,
+          "visual_role": "heading",
+          "content_guidance": "概括本组概念"
         },
         "left_body": {
           "type": "text",
           "object_name": "left_body",
           "max_lines": 7,
-          "line_chars": 14
+          "line_chars": 14,
+          "font_size": 18.0,
+          "visual_role": "supporting",
+          "content_guidance": "按原顺序解释两组内容，左侧精简，右侧展开"
         },
         "right_title": {
           "type": "text",
           "object_name": "right_title",
           "max_lines": 1,
-          "line_chars": 17
+          "line_chars": 17,
+          "font_size": 26.0,
+          "visual_role": "heading",
+          "content_guidance": "概括本组概念"
         },
         "right_body": {
           "type": "text",
           "object_name": "right_body",
           "max_lines": 6,
-          "line_chars": 21
+          "line_chars": 21,
+          "font_size": 21.0,
+          "visual_role": "supporting",
+          "content_guidance": "按原顺序解释两组内容，左侧精简，右侧展开"
         }
       }
     },
@@ -351,19 +449,28 @@
           "type": "text",
           "object_name": "title",
           "max_lines": 1,
-          "line_chars": 20
+          "line_chars": 20,
+          "font_size": 35.0,
+          "visual_role": "title",
+          "content_guidance": "沿用原页标题"
         },
         "label": {
           "type": "text",
           "object_name": "label",
           "max_lines": 2,
-          "line_chars": 11
+          "line_chars": 11,
+          "font_size": 19.0,
+          "visual_role": "heading",
+          "content_guidance": "标明片段性质或来源"
         },
         "body": {
           "type": "text",
           "object_name": "body",
           "max_lines": 10,
-          "line_chars": 25
+          "line_chars": 25,
+          "font_size": 22.0,
+          "visual_role": "primary_focus",
+          "content_guidance": "保留段落和阅读任务，按完整语句分段"
         }
       }
     },
@@ -392,23 +499,37 @@
           "type": "text",
           "object_name": "title",
           "max_lines": 1,
-          "line_chars": 20
+          "line_chars": 20,
+          "font_size": 35.0,
+          "visual_role": "title",
+          "content_guidance": "沿用原页标题"
         },
         "image": {
           "type": "image",
-          "object_name": "image"
+          "object_name": "image",
+          "width_pt": 406.08,
+          "height_pt": 370.08,
+          "aspect_ratio": 1.097276,
+          "visual_role": "illustration",
+          "content_guidance": "按原顺序绑定素材，保留观察主体"
         },
         "label": {
           "type": "text",
           "object_name": "label",
           "max_lines": 1,
-          "line_chars": 15
+          "line_chars": 15,
+          "font_size": 24.0,
+          "visual_role": "heading",
+          "content_guidance": "指出观察焦点"
         },
         "body": {
           "type": "text",
           "object_name": "body",
           "max_lines": 8,
-          "line_chars": 18
+          "line_chars": 18,
+          "font_size": 20.0,
+          "visual_role": "supporting",
+          "content_guidance": "结合图中细节说明要点"
         }
       }
     },
@@ -434,25 +555,39 @@
       "slots": {
         "image": {
           "type": "image",
-          "object_name": "image"
+          "object_name": "image",
+          "width_pt": 433.008,
+          "height_pt": 540.0,
+          "aspect_ratio": 0.801867,
+          "visual_role": "illustration",
+          "content_guidance": "按原顺序绑定素材，保留观察主体"
         },
         "title": {
           "type": "text",
           "object_name": "title",
           "max_lines": 2,
-          "line_chars": 12
+          "line_chars": 12,
+          "font_size": 34.0,
+          "visual_role": "title",
+          "content_guidance": "沿用原页标题"
         },
         "label": {
           "type": "text",
           "object_name": "label",
           "max_lines": 1,
-          "line_chars": 18
+          "line_chars": 18,
+          "font_size": 22.0,
+          "visual_role": "heading",
+          "content_guidance": "指出观察焦点"
         },
         "body": {
           "type": "text",
           "object_name": "body",
           "max_lines": 7,
-          "line_chars": 21
+          "line_chars": 21,
+          "font_size": 19.0,
+          "visual_role": "supporting",
+          "content_guidance": "结合图中细节说明要点"
         }
       }
     },
@@ -479,25 +614,39 @@
       "slots": {
         "image": {
           "type": "image",
-          "object_name": "image"
+          "object_name": "image",
+          "width_pt": 960.0,
+          "height_pt": 305.28,
+          "aspect_ratio": 3.144654,
+          "visual_role": "illustration",
+          "content_guidance": "按原顺序绑定素材，保留观察主体"
         },
         "title": {
           "type": "text",
           "object_name": "title",
           "max_lines": 2,
-          "line_chars": 11
+          "line_chars": 11,
+          "font_size": 32.0,
+          "visual_role": "title",
+          "content_guidance": "沿用原页标题"
         },
         "label": {
           "type": "text",
           "object_name": "label",
           "max_lines": 1,
-          "line_chars": 20
+          "line_chars": 20,
+          "font_size": 20.0,
+          "visual_role": "heading",
+          "content_guidance": "概括大图中的线索"
         },
         "body": {
           "type": "text",
           "object_name": "body",
           "max_lines": 5,
-          "line_chars": 24
+          "line_chars": 24,
+          "font_size": 17.0,
+          "visual_role": "supporting",
+          "content_guidance": "用短句引导观察全景"
         }
       }
     },
@@ -525,31 +674,46 @@
           "type": "text",
           "object_name": "title",
           "max_lines": 1,
-          "line_chars": 20
+          "line_chars": 20,
+          "font_size": 35.0,
+          "visual_role": "title",
+          "content_guidance": "沿用原页标题"
         },
         "left_title": {
           "type": "text",
           "object_name": "left_title",
           "max_lines": 1,
-          "line_chars": 13
+          "line_chars": 13,
+          "font_size": 27.0,
+          "visual_role": "heading",
+          "content_guidance": "比较对象或观点"
         },
         "left_body": {
           "type": "text",
           "object_name": "left_body",
           "max_lines": 6,
-          "line_chars": 16
+          "line_chars": 16,
+          "font_size": 21.0,
+          "visual_role": "supporting",
+          "content_guidance": "两组按相同维度和次序逐项比较"
         },
         "right_title": {
           "type": "text",
           "object_name": "right_title",
           "max_lines": 1,
-          "line_chars": 12
+          "line_chars": 12,
+          "font_size": 27.0,
+          "visual_role": "heading",
+          "content_guidance": "比较对象或观点"
         },
         "right_body": {
           "type": "text",
           "object_name": "right_body",
           "max_lines": 6,
-          "line_chars": 16
+          "line_chars": 16,
+          "font_size": 21.0,
+          "visual_role": "supporting",
+          "content_guidance": "两组按相同维度和次序逐项比较"
         }
       }
     },
@@ -575,39 +739,64 @@
           "type": "text",
           "object_name": "title",
           "max_lines": 1,
-          "line_chars": 20
+          "line_chars": 20,
+          "font_size": 35.0,
+          "visual_role": "title",
+          "content_guidance": "沿用原页标题"
         },
         "left_image": {
           "type": "image",
-          "object_name": "left_image"
+          "object_name": "left_image",
+          "width_pt": 410.4,
+          "height_pt": 210.24,
+          "aspect_ratio": 1.952055,
+          "visual_role": "illustration",
+          "content_guidance": "按原顺序绑定素材，保留观察主体"
         },
         "left_title": {
           "type": "text",
           "object_name": "left_title",
           "max_lines": 1,
-          "line_chars": 17
+          "line_chars": 17,
+          "font_size": 22.0,
+          "visual_role": "heading",
+          "content_guidance": "本图对应的比较对象"
         },
         "left_body": {
           "type": "text",
           "object_name": "left_body",
           "max_lines": 5,
-          "line_chars": 23
+          "line_chars": 23,
+          "font_size": 17.0,
+          "visual_role": "supporting",
+          "content_guidance": "按相同维度描述各图，保持图文对应"
         },
         "right_image": {
           "type": "image",
-          "object_name": "right_image"
+          "object_name": "right_image",
+          "width_pt": 410.4,
+          "height_pt": 210.24,
+          "aspect_ratio": 1.952055,
+          "visual_role": "illustration",
+          "content_guidance": "按原顺序绑定素材，保留观察主体"
         },
         "right_title": {
           "type": "text",
           "object_name": "right_title",
           "max_lines": 1,
-          "line_chars": 17
+          "line_chars": 17,
+          "font_size": 22.0,
+          "visual_role": "heading",
+          "content_guidance": "本图对应的比较对象"
         },
         "right_body": {
           "type": "text",
           "object_name": "right_body",
           "max_lines": 5,
-          "line_chars": 23
+          "line_chars": 23,
+          "font_size": 17.0,
+          "visual_role": "supporting",
+          "content_guidance": "按相同维度描述各图，保持图文对应"
         }
       }
     },
@@ -633,35 +822,55 @@
           "type": "text",
           "object_name": "title",
           "max_lines": 1,
-          "line_chars": 20
+          "line_chars": 20,
+          "font_size": 35.0,
+          "visual_role": "title",
+          "content_guidance": "沿用原页标题"
         },
         "image": {
           "type": "image",
-          "object_name": "image"
+          "object_name": "image",
+          "width_pt": 400.32,
+          "height_pt": 365.04,
+          "aspect_ratio": 1.096647,
+          "visual_role": "illustration",
+          "content_guidance": "按原顺序绑定素材，保留观察主体"
         },
         "left_title": {
           "type": "text",
           "object_name": "left_title",
           "max_lines": 1,
-          "line_chars": 17
+          "line_chars": 17,
+          "font_size": 22.0,
+          "visual_role": "heading",
+          "content_guidance": "指出本组读图位置或对象"
         },
         "left_body": {
           "type": "text",
           "object_name": "left_body",
           "max_lines": 5,
-          "line_chars": 22
+          "line_chars": 22,
+          "font_size": 17.0,
+          "visual_role": "supporting",
+          "content_guidance": "依据同一幅图给出本组观察要点"
         },
         "right_title": {
           "type": "text",
           "object_name": "right_title",
           "max_lines": 1,
-          "line_chars": 17
+          "line_chars": 17,
+          "font_size": 22.0,
+          "visual_role": "heading",
+          "content_guidance": "指出本组读图位置或对象"
         },
         "right_body": {
           "type": "text",
           "object_name": "right_body",
           "max_lines": 5,
-          "line_chars": 22
+          "line_chars": 22,
+          "font_size": 17.0,
+          "visual_role": "supporting",
+          "content_guidance": "依据同一幅图给出本组观察要点"
         }
       }
     },
@@ -687,43 +896,64 @@
           "type": "text",
           "object_name": "title",
           "max_lines": 1,
-          "line_chars": 20
+          "line_chars": 20,
+          "font_size": 35.0,
+          "visual_role": "title",
+          "content_guidance": "沿用原页标题"
         },
         "item1_title": {
           "type": "text",
           "object_name": "item1_title",
           "max_lines": 1,
-          "line_chars": 9
+          "line_chars": 9,
+          "font_size": 24.0,
+          "visual_role": "heading",
+          "content_guidance": "动作或阶段"
         },
         "item1_body": {
           "type": "text",
           "object_name": "item1_body",
           "max_lines": 6,
-          "line_chars": 12
+          "line_chars": 12,
+          "font_size": 18.0,
+          "visual_role": "supporting",
+          "content_guidance": "写清该步骤的动作和结果"
         },
         "item2_title": {
           "type": "text",
           "object_name": "item2_title",
           "max_lines": 1,
-          "line_chars": 9
+          "line_chars": 9,
+          "font_size": 24.0,
+          "visual_role": "heading",
+          "content_guidance": "动作或阶段"
         },
         "item2_body": {
           "type": "text",
           "object_name": "item2_body",
           "max_lines": 6,
-          "line_chars": 12
+          "line_chars": 12,
+          "font_size": 18.0,
+          "visual_role": "supporting",
+          "content_guidance": "写清该步骤的动作和结果"
         },
         "item3_title": {
           "type": "text",
           "object_name": "item3_title",
           "max_lines": 1,
-          "line_chars": 9
+          "line_chars": 9,
+          "font_size": 24.0,
+          "visual_role": "heading",
+          "content_guidance": "动作或阶段"
         },
         "item3_body": {
           "type": "text",
           "object_name": "item3_body",
           "max_lines": 6,
-          "line_chars": 12
+          "line_chars": 12,
+          "font_size": 18.0,
+          "visual_role": "supporting",
+          "content_guidance": "写清该步骤的动作和结果"
         }
       }
     },
@@ -749,43 +979,64 @@
           "type": "text",
           "object_name": "title",
           "max_lines": 1,
-          "line_chars": 20
+          "line_chars": 20,
+          "font_size": 35.0,
+          "visual_role": "title",
+          "content_guidance": "沿用原页标题"
         },
         "item1_title": {
           "type": "text",
           "object_name": "item1_title",
           "max_lines": 1,
-          "line_chars": 9
+          "line_chars": 9,
+          "font_size": 23.0,
+          "visual_role": "heading",
+          "content_guidance": "步骤名称"
         },
         "item1_body": {
           "type": "text",
           "object_name": "item1_body",
           "max_lines": 2,
-          "line_chars": 24
+          "line_chars": 24,
+          "font_size": 19.0,
+          "visual_role": "supporting",
+          "content_guidance": "交代该步操作或推理依据"
         },
         "item2_title": {
           "type": "text",
           "object_name": "item2_title",
           "max_lines": 1,
-          "line_chars": 9
+          "line_chars": 9,
+          "font_size": 23.0,
+          "visual_role": "heading",
+          "content_guidance": "步骤名称"
         },
         "item2_body": {
           "type": "text",
           "object_name": "item2_body",
           "max_lines": 2,
-          "line_chars": 24
+          "line_chars": 24,
+          "font_size": 19.0,
+          "visual_role": "supporting",
+          "content_guidance": "交代该步操作或推理依据"
         },
         "item3_title": {
           "type": "text",
           "object_name": "item3_title",
           "max_lines": 1,
-          "line_chars": 9
+          "line_chars": 9,
+          "font_size": 23.0,
+          "visual_role": "heading",
+          "content_guidance": "步骤名称"
         },
         "item3_body": {
           "type": "text",
           "object_name": "item3_body",
           "max_lines": 2,
-          "line_chars": 24
+          "line_chars": 24,
+          "font_size": 19.0,
+          "visual_role": "supporting",
+          "content_guidance": "交代该步操作或推理依据"
         }
       }
     },
@@ -813,19 +1064,28 @@
           "type": "text",
           "object_name": "title",
           "max_lines": 1,
-          "line_chars": 20
+          "line_chars": 20,
+          "font_size": 35.0,
+          "visual_role": "title",
+          "content_guidance": "沿用原页标题"
         },
         "label": {
           "type": "text",
           "object_name": "label",
           "max_lines": 1,
-          "line_chars": 23
+          "line_chars": 23,
+          "font_size": 22.0,
+          "visual_role": "heading",
+          "content_guidance": "点明思考方向"
         },
         "body": {
           "type": "text",
           "object_name": "body",
           "max_lines": 6,
-          "line_chars": 20
+          "line_chars": 20,
+          "font_size": 26.0,
+          "visual_role": "primary_focus",
+          "content_guidance": "给出可作答的问题与必要条件，不提前揭示答案"
         }
       }
     },
@@ -851,43 +1111,64 @@
           "type": "text",
           "object_name": "title",
           "max_lines": 1,
-          "line_chars": 20
+          "line_chars": 20,
+          "font_size": 35.0,
+          "visual_role": "title",
+          "content_guidance": "沿用原页标题"
         },
         "item1_title": {
           "type": "text",
           "object_name": "item1_title",
           "max_lines": 1,
-          "line_chars": 10
+          "line_chars": 10,
+          "font_size": 24.0,
+          "visual_role": "heading",
+          "content_guidance": "提炼一个关键词"
         },
         "item1_body": {
           "type": "text",
           "object_name": "item1_body",
           "max_lines": 5,
-          "line_chars": 13
+          "line_chars": 13,
+          "font_size": 19.0,
+          "visual_role": "supporting",
+          "content_guidance": "概括对应结论，保留限定条件"
         },
         "item2_title": {
           "type": "text",
           "object_name": "item2_title",
           "max_lines": 1,
-          "line_chars": 10
+          "line_chars": 10,
+          "font_size": 24.0,
+          "visual_role": "heading",
+          "content_guidance": "提炼一个关键词"
         },
         "item2_body": {
           "type": "text",
           "object_name": "item2_body",
           "max_lines": 5,
-          "line_chars": 13
+          "line_chars": 13,
+          "font_size": 19.0,
+          "visual_role": "supporting",
+          "content_guidance": "概括对应结论，保留限定条件"
         },
         "item3_title": {
           "type": "text",
           "object_name": "item3_title",
           "max_lines": 1,
-          "line_chars": 10
+          "line_chars": 10,
+          "font_size": 24.0,
+          "visual_role": "heading",
+          "content_guidance": "提炼一个关键词"
         },
         "item3_body": {
           "type": "text",
           "object_name": "item3_body",
           "max_lines": 5,
-          "line_chars": 13
+          "line_chars": 13,
+          "font_size": 19.0,
+          "visual_role": "supporting",
+          "content_guidance": "概括对应结论，保留限定条件"
         }
       }
     },
@@ -911,25 +1192,36 @@
           "type": "text",
           "object_name": "title",
           "max_lines": 1,
-          "line_chars": 20
+          "line_chars": 20,
+          "font_size": 35.0,
+          "visual_role": "title",
+          "content_guidance": "沿用原页标题"
         },
         "table": {
           "type": "table",
           "object_name": "table",
           "rows": 6,
-          "columns": 3
+          "columns": 3,
+          "visual_role": "data",
+          "content_guidance": "沿用原表头和全部数据"
         },
         "label": {
           "type": "text",
           "object_name": "label",
           "max_lines": 1,
-          "line_chars": 12
+          "line_chars": 12,
+          "font_size": 23.0,
+          "visual_role": "heading",
+          "content_guidance": "保留原表题"
         },
         "body": {
           "type": "text",
           "object_name": "body",
           "max_lines": 8,
-          "line_chars": 16
+          "line_chars": 16,
+          "font_size": 18.0,
+          "visual_role": "supporting",
+          "content_guidance": "提示读表方法或关键差异，不复述整表"
         }
       }
     },
@@ -954,19 +1246,28 @@
           "type": "text",
           "object_name": "title",
           "max_lines": 1,
-          "line_chars": 20
+          "line_chars": 20,
+          "font_size": 35.0,
+          "visual_role": "title",
+          "content_guidance": "沿用原页标题"
         },
         "label": {
           "type": "text",
           "object_name": "label",
           "max_lines": 1,
-          "line_chars": 17
+          "line_chars": 17,
+          "font_size": 47.0,
+          "visual_role": "primary_focus",
+          "content_guidance": "优先展示完整核心公式，无公式时写核心结论"
         },
         "body": {
           "type": "text",
           "object_name": "body",
           "max_lines": 3,
-          "line_chars": 31
+          "line_chars": 31,
+          "font_size": 22.0,
+          "visual_role": "supporting",
+          "content_guidance": "交代公式的前提、符号含义或推论"
         }
       }
     },
@@ -992,31 +1293,46 @@
           "type": "text",
           "object_name": "title",
           "max_lines": 1,
-          "line_chars": 20
+          "line_chars": 20,
+          "font_size": 35.0,
+          "visual_role": "title",
+          "content_guidance": "沿用原页标题"
         },
         "left_title": {
           "type": "text",
           "object_name": "left_title",
           "max_lines": 2,
-          "line_chars": 8
+          "line_chars": 8,
+          "font_size": 22.0,
+          "visual_role": "heading",
+          "content_guidance": "概括本组的逻辑作用"
         },
         "left_body": {
           "type": "text",
           "object_name": "left_body",
           "max_lines": 4,
-          "line_chars": 28
+          "line_chars": 28,
+          "font_size": 20.0,
+          "visual_role": "supporting",
+          "content_guidance": "区分现象、依据和解释，保留推理边界"
         },
         "right_title": {
           "type": "text",
           "object_name": "right_title",
           "max_lines": 2,
-          "line_chars": 8
+          "line_chars": 8,
+          "font_size": 22.0,
+          "visual_role": "heading",
+          "content_guidance": "概括本组的逻辑作用"
         },
         "right_body": {
           "type": "text",
           "object_name": "right_body",
           "max_lines": 4,
-          "line_chars": 28
+          "line_chars": 28,
+          "font_size": 20.0,
+          "visual_role": "supporting",
+          "content_guidance": "区分现象、依据和解释，保留推理边界"
         }
       }
     },
@@ -1041,43 +1357,64 @@
           "type": "text",
           "object_name": "title",
           "max_lines": 1,
-          "line_chars": 20
+          "line_chars": 20,
+          "font_size": 35.0,
+          "visual_role": "title",
+          "content_guidance": "沿用原页标题"
         },
         "item1_title": {
           "type": "text",
           "object_name": "item1_title",
           "max_lines": 2,
-          "line_chars": 10
+          "line_chars": 10,
+          "font_size": 22.0,
+          "visual_role": "heading",
+          "content_guidance": "标出变量或操作"
         },
         "item1_body": {
           "type": "text",
           "object_name": "item1_body",
           "max_lines": 3,
-          "line_chars": 24
+          "line_chars": 24,
+          "font_size": 19.0,
+          "visual_role": "supporting",
+          "content_guidance": "说明改变、控制或测量的方法"
         },
         "item2_title": {
           "type": "text",
           "object_name": "item2_title",
           "max_lines": 2,
-          "line_chars": 10
+          "line_chars": 10,
+          "font_size": 22.0,
+          "visual_role": "heading",
+          "content_guidance": "标出变量或操作"
         },
         "item2_body": {
           "type": "text",
           "object_name": "item2_body",
           "max_lines": 3,
-          "line_chars": 24
+          "line_chars": 24,
+          "font_size": 19.0,
+          "visual_role": "supporting",
+          "content_guidance": "说明改变、控制或测量的方法"
         },
         "item3_title": {
           "type": "text",
           "object_name": "item3_title",
           "max_lines": 2,
-          "line_chars": 10
+          "line_chars": 10,
+          "font_size": 22.0,
+          "visual_role": "heading",
+          "content_guidance": "标出变量或操作"
         },
         "item3_body": {
           "type": "text",
           "object_name": "item3_body",
           "max_lines": 3,
-          "line_chars": 24
+          "line_chars": 24,
+          "font_size": 19.0,
+          "visual_role": "supporting",
+          "content_guidance": "说明改变、控制或测量的方法"
         }
       }
     },
@@ -1104,23 +1441,37 @@
           "type": "text",
           "object_name": "title",
           "max_lines": 1,
-          "line_chars": 20
+          "line_chars": 20,
+          "font_size": 35.0,
+          "visual_role": "title",
+          "content_guidance": "沿用原页标题"
         },
         "image": {
           "type": "image",
-          "object_name": "image"
+          "object_name": "image",
+          "width_pt": 568.8,
+          "height_pt": 365.76,
+          "aspect_ratio": 1.555118,
+          "visual_role": "illustration",
+          "content_guidance": "按原顺序绑定素材，保留观察主体"
         },
         "label": {
           "type": "text",
           "object_name": "label",
           "max_lines": 1,
-          "line_chars": 10
+          "line_chars": 10,
+          "font_size": 22.0,
+          "visual_role": "heading",
+          "content_guidance": "点明读图目标"
         },
         "body": {
           "type": "text",
           "object_name": "body",
           "max_lines": 10,
-          "line_chars": 13
+          "line_chars": 13,
+          "font_size": 18.0,
+          "visual_role": "supporting",
+          "content_guidance": "给出读图依据，保留单位和参照点"
         }
       }
     },
@@ -1146,19 +1497,28 @@
           "type": "text",
           "object_name": "title",
           "max_lines": 1,
-          "line_chars": 20
+          "line_chars": 20,
+          "font_size": 35.0,
+          "visual_role": "title",
+          "content_guidance": "沿用原页标题"
         },
         "label": {
           "type": "text",
           "object_name": "label",
           "max_lines": 2,
-          "line_chars": 33
+          "line_chars": 33,
+          "font_size": 23.0,
+          "visual_role": "primary_focus",
+          "content_guidance": "完整呈现关键问题或待判断的说法"
         },
         "body": {
           "type": "text",
           "object_name": "body",
           "max_lines": 5,
-          "line_chars": 34
+          "line_chars": 34,
+          "font_size": 22.0,
+          "visual_role": "supporting",
+          "content_guidance": "说明已知条件、推理步骤或作答要求"
         }
       }
     }

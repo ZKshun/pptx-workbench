@@ -12,7 +12,7 @@ description: 为 PPTX Workbench 新增或改版可编辑教学主题包。适用
 - 读 `benchmarks/README.md`。对照 `benchmarks/themes/academic/manifest.json` 与其中的封面、双图、长文、数据页预览，理解当前槽位。以 `src/schemas.py`、`src/tools/templates.py` 和两个 Agent 的实际读写为准。
 - 新主题用独立的英文短名，如 `geo-atlas`，与目录名一致。先检查是否重名。已有主题改版时按 `Principle.md` 更新版本并保留前一版可复测的记录。
 - 默认沿用基准规模，18 张通用样板覆盖开场、目标、过渡、概念、长文、单图、双图对比、据图比较、步骤、练习和总结。可沿用学术主题前 18 页的样板 ID、用途和分组，重新设计构图与容量。再做 6 张主题特色样板，含一张可编辑的数据表页。用户指定其他规模时按要求调整。
-- 用四门课程的 `content.json` 核对每种 `intent`、分组数、图数和有无表格的组合。用途必须能匹配课程中的实际词，如地图判读页可用“观察”和“推理”。特色样板要能进入候选，排序受正文容量和用途在 `suitable_for` 中的位置影响，每页只取前三个。
+- 用四门课程的 `content.json` 核对每种 `intent`、分组数、图数和有无表格的组合。用途必须能匹配课程中的实际词，如地图判读页可用“观察”和“推理”。检查特色样板能否进入候选。每页只取前三个，依次比较需要压缩的正文组数、适配最差的图片槽和用途在 `suitable_for` 中的位置。
 
 ## 2. 定下视觉与示例内容
 
@@ -33,7 +33,9 @@ description: 为 PPTX Workbench 新增或改版可编辑教学主题包。适用
 - 顶层含 `theme_id`、字符串 `version`、中文 `name`、`template_file` 与 `samples`。每页 `sample_id` 唯一，`source_slide` 按放映顺序从 1 开始，`preview` 为 `previews/<sample_id>.png`。
 - 每页声明 `name`、`suitable_for`、`content_structure`、`section_count`、`supported_elements`、`required_image_count` 和 `slots`。对象名在页内唯一，`object_name` 与实际对象逐字一致。
 - 每页一个 `title`。按内容顺序登记每组小标题和正文，单组用 `label, body`，两组用 `left_title, left_body, right_title, right_body`，三组用 `item1_title, item1_body` 依次类推。每组恰好一个以 `body` 结尾的正文槽。不要把槽位按字母重新排序。
-- 文本槽声明 `type=text`、`line_chars` 和 `max_lines`。可用文本框净宽（英寸）乘 70 再除以字号（磅）向下取整，初估每行汉字数。用实际字号和长句试排后收紧容量，别为通过检查虚增数字。
+- 所有槽位都填写 `visual_role` 和 `content_guidance`。角色从 `title`（页标题）、`heading`（分组标题）、`primary_focus`（主视觉重点）、`supporting`（辅助解释）、`illustration`（图）和 `data`（表）中选择。结合真实预览写一句能复用于其他课程的填写建议。例如关系式样板的主槽放完整公式，辅助槽写前提和含义。不要照抄示例内容。
+- 文本槽声明 `type=text`、`line_chars`、`max_lines` 和 `font_size`。在可替换文字上显式设置字号，按首段首个文字片段的实际磅值登记。可用文本框净宽（英寸）乘 70 再除以字号（磅）向下取整，初估每行汉字数。用实际字号和长句试排后收紧容量，别为通过检查虚增数字。
+- 图槽按原生对象的展示框登记 `width_pt`、`height_pt`（EMU 除以 12700，保留三位小数）和 `aspect_ratio`（原生宽度除以高度，保留六位小数）。不要使用示例图片的像素尺寸。核对横幅、近方形图和双图，确保坐标图有完整展示的候选。
 - 图片槽声明 `type=image`，单图用 `image`，双图按 `left_image, right_image` 排列，与课程的 `asset_ids` 顺序一致。表格页用 `title, label, body, table`。表格槽声明 `type=table` 与实际 `rows, columns`，现有基准需要 3 列、最多 6 行含表头。程序会保留原表题和原始数值。
 
 ## 4. 渲染、检查、交付

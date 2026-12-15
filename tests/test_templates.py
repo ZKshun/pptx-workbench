@@ -51,11 +51,17 @@ class ThemeTests(unittest.TestCase):
                         for slot in sample.slots.values():
                             self.assertEqual(names.count(slot.object_name), 1)
                             shape = shapes[names.index(slot.object_name)]
+                            self.assertTrue(slot.visual_role and slot.content_guidance)
                             if slot.type == "table":
                                 self.assertEqual(len(shape.findall(".//{*}tr")), slot.rows)
                                 self.assertEqual(len(shape.findall(".//{*}gridCol")), slot.columns)
                             elif slot.type == "text":
-                                self.assertIsNotNone(shape.find("{*}txBody"))
+                                run = shape.find("{*}txBody/{*}p/{*}r/{*}rPr")
+                                self.assertEqual(slot.font_size, int(run.get("sz")) / 100)
                             else:
                                 self.assertTrue(shape.tag.endswith("}pic"))
                                 self.assertIsNotNone(shape.find(".//{*}blip"))
+                                size = shape.find("{*}spPr/{*}xfrm/{*}ext")
+                                self.assertAlmostEqual(slot.width_pt, int(size.get("cx")) / 12700, places=2)
+                                self.assertAlmostEqual(slot.height_pt, int(size.get("cy")) / 12700, places=2)
+                                self.assertAlmostEqual(slot.aspect_ratio, slot.width_pt / slot.height_pt, places=4)

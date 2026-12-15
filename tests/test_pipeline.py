@@ -4,6 +4,7 @@ import unittest
 from contextlib import closing
 from pathlib import Path
 from tempfile import TemporaryDirectory
+from unittest.mock import patch
 
 from src.agents.pipeline import run
 
@@ -11,12 +12,25 @@ from src.agents.pipeline import run
 def offline(prompt, data, previews):
     """仅替代模型调用，选首个候选，按原稿逐字填入，保留全部检查和持久化。"""
     if "pages" in data:
-        assert set(previews) == set(data["samples"]) == {s for p in data["pages"] for s in p["candidates"]}
+        samples = {s for p in data["pages"] for s in p["candidates"]}
+        assets = {a for p in data["pages"] for a in p.get("asset_ids", [])}
+        assert set(data["samples"]) == samples
+        assert set(data["assets"]) == assets
+        assert set(previews) == {f"sample:{s}" for s in samples} | {f"asset:{a}" for a in assets}
+        assert all(path.is_file() for path in previews.values())
+        for page in data["pages"]:
+            if page.get("asset_ids"):
+                assert set(page["image_fit"]) == set(page["candidates"])
+                for fit in page["image_fit"].values():
+                    assert [slot["asset_id"] for slot in fit.values()] == page["asset_ids"]
         return {"pages": [
             {"page_id": p["page_id"], "sample_id": p["candidates"][0],
              "selection_reason": "离线测试首个候选", "presentation_strategy": p["teaching_goal"]}
             for p in data["pages"]]}
     page = data["page"]
+    assert list(previews) == ["sample:" + data["design"]["sample_id"]]
+    assert all(slot["visual_role"] and slot["content_guidance"] and slot["font_size"]
+               for slot in data["text_slots"].values())
     values = [v for section in page["sections"] for v in [section["title"], "\n".join(section["points"])]]
     return {"bindings": dict(zip(data["text_slots"], values, strict=True)),
             "assets": dict(zip(data["image_slots"], page["asset_ids"], strict=True)),
@@ -27,6 +41,16 @@ offline.parameters = {"model": "offline"}
 
 
 class PipelineTests(unittest.TestCase):
+    @patch("src.agents.pipeline.datetime")
+    def test_same_timestamp_keeps_both_runs(self, clock):
+        clock.now.return_value.strftime.return_value = "20261215T000000000000Z"
+        with TemporaryDirectory() as tmp:
+            paths = [run(Path("benchmarks/lessons/physics"), Path("benchmarks/themes/academic"),
+                         Path(tmp), offline) for _ in range(2)]
+            self.assertNotEqual(paths[0], paths[1])
+            for folder in paths:
+                self.assertEqual(json.loads((folder / "model.json").read_bytes())["run_id"], folder.name)
+
     def test_all_combinations(self):
         lessons = {"physics": 20, "mathematics": 18, "biology": 22, "chinese": 18}
         themes = sorted(path.name for path in Path("benchmarks/themes").iterdir() if path.is_dir())

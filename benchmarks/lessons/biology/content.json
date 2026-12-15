@@ -1,6 +1,6 @@
 {
   "lesson_id": "biology",
-  "version": "1.0",
+  "version": "1.1",
   "title": "绿色植物的光合作用",
   "audience": "七年级",
   "unit": "植物的物质与能量 · 45 分钟",
@@ -11,19 +11,39 @@
   "assets": {
     "veins": {
       "path": "assets/veins.jpg",
-      "description": "透光叶片的叶脉"
+      "description": "透光叶片的叶脉",
+      "width": 617,
+      "height": 617,
+      "image_type": "photograph",
+      "fit_mode": "cover",
+      "visual_focus": "主叶脉及其向两侧延伸的细脉"
     },
     "canopy": {
       "path": "assets/canopy.jpg",
-      "description": "树冠中的明暗变化"
+      "description": "树冠中的明暗变化",
+      "width": 617,
+      "height": 617,
+      "image_type": "photograph",
+      "fit_mode": "cover",
+      "visual_focus": "枝叶间的透光区与阴影"
     },
     "seed": {
       "path": "assets/seed.jpg",
-      "description": "幼苗与土壤"
+      "description": "幼苗与土壤",
+      "width": 617,
+      "height": 617,
+      "image_type": "photograph",
+      "fit_mode": "cover",
+      "visual_focus": "两片幼叶、茎和土壤交界"
     },
     "ivy": {
       "path": "assets/ivy.jpg",
-      "description": "绿白相间的斑叶"
+      "description": "绿白相间的斑叶",
+      "width": 617,
+      "height": 617,
+      "image_type": "photograph",
+      "fit_mode": "cover",
+      "visual_focus": "叶缘浅色区和绿色叶心"
     }
   },
   "pages": [

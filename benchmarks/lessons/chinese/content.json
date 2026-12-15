@@ -1,6 +1,6 @@
 {
   "lesson_id": "chinese",
-  "version": "1.0",
+  "version": "1.1",
   "title": "春",
   "audience": "七年级",
   "unit": "现代散文精读 · 45 分钟",
@@ -11,19 +11,39 @@
   "assets": {
     "valley": {
       "path": "assets/valley.jpg",
-      "description": "江南春山与燕子"
+      "description": "江南春山与燕子",
+      "width": 617,
+      "height": 617,
+      "image_type": "illustration",
+      "fit_mode": "cover",
+      "visual_focus": "江南春山与空中的燕子"
     },
     "blossom": {
       "path": "assets/blossom.jpg",
-      "description": "桃花与蜂"
+      "description": "桃花与蜂",
+      "width": 617,
+      "height": 617,
+      "image_type": "illustration",
+      "fit_mode": "cover",
+      "visual_focus": "枝头桃花与花旁的蜂"
     },
     "rains": {
       "path": "assets/rains.jpg",
-      "description": "细雨与桥上红伞"
+      "description": "细雨与桥上红伞",
+      "width": 617,
+      "height": 617,
+      "image_type": "illustration",
+      "fit_mode": "cover",
+      "visual_focus": "细雨中的桥和红伞"
     },
     "grass": {
       "path": "assets/grass.jpg",
-      "description": "草叶与蝴蝶"
+      "description": "草叶与蝴蝶",
+      "width": 617,
+      "height": 617,
+      "image_type": "illustration",
+      "fit_mode": "cover",
+      "visual_focus": "草尖和上方蝴蝶"
     }
   },
   "pages": [

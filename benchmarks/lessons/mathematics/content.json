@@ -1,6 +1,6 @@
 {
   "lesson_id": "mathematics",
-  "version": "1.0",
+  "version": "1.1",
   "title": "一次函数的图象与性质",
   "audience": "八年级",
   "unit": "函数 · 45 分钟",
@@ -11,19 +11,39 @@
   "assets": {
     "growth": {
       "path": "assets/growth.png",
-      "description": "y = 2x + 1 的坐标图"
+      "description": "y = 2x + 1 的坐标图",
+      "width": 900,
+      "height": 900,
+      "image_type": "diagram",
+      "fit_mode": "contain",
+      "visual_focus": "坐标轴、刻度与直线上的标记点"
     },
     "slope": {
       "path": "assets/slope.png",
-      "description": "同截距且斜率互为相反数的两条直线"
+      "description": "同截距且斜率互为相反数的两条直线",
+      "width": 900,
+      "height": 900,
+      "image_type": "diagram",
+      "fit_mode": "contain",
+      "visual_focus": "两条直线、共同截距和坐标轴"
     },
     "shift": {
       "path": "assets/shift.png",
-      "description": "y = x 和 y = x + 2 的图象"
+      "description": "y = x 和 y = x + 2 的图象",
+      "width": 900,
+      "height": 900,
+      "image_type": "diagram",
+      "fit_mode": "contain",
+      "visual_focus": "平行直线与纵轴上的两个截距"
     },
     "meet": {
       "path": "assets/meet.png",
-      "description": "两直线交于 (2, 2)"
+      "description": "两直线交于 (2, 2)",
+      "width": 900,
+      "height": 900,
+      "image_type": "diagram",
+      "fit_mode": "contain",
+      "visual_focus": "两条直线、交点和坐标刻度"
     }
   },
   "pages": [

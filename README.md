@@ -45,6 +45,8 @@ python -m src.main --lesson physics --theme academic
 - [中间数据与样板选择](docs/02-中间数据与样板选择.md)：两份 JSON 稿件、主题包 manifest，以及页面设计 Agent 的选型流程。
 - [模板分析与样板入库](docs/03-模板分析与样板入库.md) 介绍如何从精选教学 PPTX 中提取样板，完成试填、人工确认和入库。
 - [教学课件生成流水线](docs/04-教学课件生成流水线.md) 说明多 Agent 如何协作生成课件，以及如何复核内容、导出 PPTX 和返修问题页面。
+- [课件生成基准评测提案](docs/06-课件生成基准评测提案.md) · [Issue #5](https://github.com/ZKshun/pptx-workbench/issues/5) 记录四组对照实验、评分建议和首批复查案例，留待后续建设。
+- [主题包检索与整课适配提案](docs/07-主题包检索与整课适配提案.md) · [Issue #6](https://github.com/ZKshun/pptx-workbench/issues/6) 讨论如何根据教师需求和整套教学内容选择主题。第一阶段继续手动指定。
 - [协作约定](AGENTS.md)：当前工作范围、记录原则和中文提交要求。
 
 历史方案保留调研时的建议。实际开发范围以对应阶段的开发说明为准。

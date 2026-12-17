@@ -19,7 +19,7 @@
 
 ## 快速验证
 
-在仓库根目录使用 Python 3.11 或更高版本和 Node.js（实测 22）。生成预览还需要 LibreOffice，确保 `soffice` 在 PATH 中或安装在 Windows 默认目录。以下命令安装依赖并运行离线测试。
+在仓库根目录使用 Python 3.11 或更高版本和 Node.js（实测 22）。以下命令安装依赖并运行离线测试。离线测试和第一阶段均无需启动 Docker。
 
 ```powershell
 python -m pip install .
@@ -37,11 +37,14 @@ python -m src.main --lesson physics --theme academic
 
 ## 导出已有制作稿
 
-把下面的 `<run_id>` 换成第一阶段输出的目录名。已有运行快照时直接执行此命令，无需模型密钥。
+成品和主题包预览共用 Docker Compose 管理的 LibreOffice 服务，无需在宿主机安装 LibreOffice。启动 Docker 后，在仓库根目录构建并启动服务。服务已就绪时只需执行第二条命令，把 `<run_id>` 换成第一阶段输出的目录名，无需模型密钥。
 
 ```powershell
+docker compose up -d --build --wait libreoffice
 python -m src.exporter.export --run-id "<run_id>"
 ```
+
+服务仅在本机 `127.0.0.1:3090` 提供转换。用 `docker compose ps libreoffice` 查看状态，用 `docker compose stop libreoffice` 停止。详见[第二阶段运行方法](docs/08-v1第二阶段-PPTX导出与预览.md#运行方法)。
 
 成品保存在同一目录的 `presentation.pptx` 与 `previews/`。重新导出成功会替换这两项，手动编辑过的成品请先另存。保留对应版本的 `benchmarks/lessons/` 与 `benchmarks/themes/`，程序会核对文件指纹。
 

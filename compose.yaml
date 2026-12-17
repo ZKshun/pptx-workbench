@@ -1,0 +1,18 @@
+services:
+  libreoffice:
+    image: pptx-workbench-libreoffice:local
+    build: ./docker/libreoffice
+    ports:
+      - "127.0.0.1:3090:3000"
+    environment:
+      LIBREOFFICE_AUTO_START: "true"
+      API_TIMEOUT: 110s
+      API_DISABLE_DOWNLOAD_FROM: "true"
+      WEBHOOK_DISABLE: "true"
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://127.0.0.1:3000/health"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+    restart: unless-stopped

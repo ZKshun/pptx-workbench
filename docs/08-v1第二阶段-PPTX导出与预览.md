@@ -249,16 +249,31 @@ pptx-workbench/
 
 ### 运行方法
 
-使用 Python 3.11+、Node.js 和 LibreOffice。实测 Node.js 22、pptx-automizer 0.9.4、LibreOffice 26.8 和 pypdfium2 5.13。确保 `soffice` 位于 PATH 或 Windows 默认安装位置。
+使用 Python 3.11+、Node.js 和带 Compose 的 Docker。实测 Node.js 22、pptx-automizer 0.9.4、容器内 LibreOffice 26.8 和宿主机 pypdfium2 5.13。离线测试无需启动服务。导出课件或生成主题包预览前启动 Docker，宿主机无需安装 LibreOffice。
 
 ```powershell
 python -m pip install .
 npm ci --ignore-scripts
 python -m unittest discover -s tests -v
+docker compose up -d --build --wait libreoffice
 python -m src.exporter.export --run-id "<run_id>"
 ```
 
 替换 `<run_id>` 为本机 `outputs/` 下已有的运行目录名。新检出仓库没有历史快照，可以先按[第一阶段说明](https://github.com/ZKshun/pptx-workbench/issues/4)生成一次，或直接运行离线测试。不可只拷贝 `production.json`。交付文件为同目录下的 `presentation.pptx` 和 `previews/01.png` 等逐页预览。重新导出成功会替换这两项，人工改稿要另存。
+
+### 管理 LibreOffice 服务
+
+`compose.yaml` 使用 `docker/libreoffice/` 构建本地镜像 `pptx-workbench-libreoffice:local`。Dockerfile 按摘要固定 Gotenberg 9 的 LibreOffice 镜像，并加入简体中文字体映射。首次构建可能需要下载基础镜像。服务已运行时可以直接导出多份课件。
+
+| 操作 | 在项目根目录执行 |
+|---|---|
+| 首次启动或更新镜像 | `docker compose up -d --build --wait libreoffice` |
+| 查看状态 | `docker compose ps libreoffice`，就绪时显示 `healthy` |
+| 排查启动或转换错误 | `docker compose logs --tail 50 libreoffice` |
+| 停止服务 | `docker compose stop libreoffice` |
+| 再次启动 | `docker compose up -d --wait libreoffice` |
+
+服务只向本机发布 `127.0.0.1:3090`。两个预览入口都向 [Gotenberg 转换接口](https://gotenberg.dev/docs/libreoffice/convert) 提交一份 PPTX，直接读取返回的 PDF。容器不挂载项目目录。若 [健康检查](http://127.0.0.1:3090/health) 无响应，先确认 Docker 已启动，检查端口占用和服务日志。程序不会调用宿主机的 LibreOffice。
 
 ### 实际代码与原规划的对应关系
 
@@ -267,11 +282,12 @@ python -m src.exporter.export --run-id "<run_id>"
 | `src/exporter/adapter.py` | 读取同次运行的 model、content、manifest、production 四份快照，核对课程、主题、页序、修订、槽位及文件指纹。以清单中的原生对象名为键，解析课程原图、尺寸、适配方式和替代文字。 |
 | `src/exporter/export.py` | 每份课件启动一次 Node 子进程，通过标准输入传递 UTF-8 JSON。渲染通过后发布文件，生成或渲染失败保留上一份成品。 |
 | `src/exporter/automizer.js` | 按制作稿顺序复制样板，保留可编辑文字、表格与图形。处理局部加粗、中文断行、两种图片适配、备注、页码和旧样板引用。 |
-| `src/exporter/render.py` | 使用独立 LibreOffice 配置转出临时 PDF，核对页数后由 pypdfium2 逐页生成 PNG。当前三套主题预览均为 1600 × 900。 |
+| `src/exporter/render.py` | 调用容器转换 PPTX，在内存中读取 PDF，核对页数后由 pypdfium2 生成 1600 × 900 的课件预览。 |
+| `.agents/skills/create-pptx-theme/scripts/render_previews.py` | 复用同一转换函数，生成 960 × 540 的样板预览和整套审阅图。 |
 
 上文 `operations` 是原规划示意。实际内部请求用 `template`、`title` 和 `pages` 表示整课。每页用 `page_id`、`source_slide`、`texts`、`images`、`tables`、`bold`、`speaker_notes` 表示。无需再存一份稿件。版本或文件指纹不匹配时停止，恢复原版本课程与主题包后可复测。
 
-### 验收结果
+### 初次验收结果（宿主机 LibreOffice）
 
 复用第一阶段现有的四份 DeepSeek 制作稿，课程为 1.1 版，主题为学术理性 1.3 版。重复运行相同编号完成四份导出，未调用模型。
 
@@ -287,7 +303,15 @@ python -m src.exporter.export --run-id "<run_id>"
 - **PowerPoint**　Microsoft PowerPoint 16.0 完成 10 页技术样例的打开、原生编辑、保存和重开。复测四份整课时遇到本机 Office 授权提示，整课的 PowerPoint 兼容性仍待验证。
 - **离线回归**　25 项自动化测试通过。用合成数据在三套主题中逐一试填 72 张样板，覆盖倒序、重复复制和替换。另用首选候选与课程原稿生成 4 门课 × 3 个主题共 12 份文件，逐项核对 234 页次的文字、图片、表格、备注和文件引用。后者覆盖 50 张不同样板，其他两个主题未实测模型选版。
 
+### Docker 迁移复测（2026-12-17）
+
+- 容器健康检查通过。用四份运行快照的副本重新导出 78 页，逐页核对 PNG 尺寸。对照 PPTX 文本框与表格，按页统计 PDF 中的字符，忽略空白并统一字符形式后未发现缺字。按 2 pt 容差检查字符坐标，未发现越出页面的文字。
+- 使用主题包副本生成 3 套共 72 张样板预览和 3 张审阅图，逐一核对预览文件与尺寸。保留原有基准数据和历史成品。
+- 25 项离线测试通过。另实测停止服务后重新导出，程序提示启动命令，原有文件内容保持不变。重启服务后健康检查通过。接口和配置参考 [Gotenberg 转换说明](https://gotenberg.dev/docs/libreoffice/convert)与[服务配置](https://gotenberg.dev/docs/configuration)，核查于 2026-12-17。
+
 ### 已知限制
+
+- 容器用 Noto Sans CJK SC 和 Noto Serif CJK SC 替代部分 Windows 字体，PPTX 仍保留样板原字体。预览换行可能与 PowerPoint 不同，字符检查无法判断所有遮挡和排版问题。
 
 - `cover` 采用等比居中裁切。生物第 16 页幼叶上缘被裁，物理第 13 页右图液面接近上缘。双图槽过宽时仍可能损失局部信息。后续选版或样板调整可比较更高的图槽与完整显示效果。
 - 对部分接近一行宽度的中文短句，保留字号并小幅收紧字距。个别末行仍偏短，例如语文第 16 页。不同设备的字体和换行可能有差异。

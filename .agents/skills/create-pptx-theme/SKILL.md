@@ -40,9 +40,10 @@ description: 为 PPTX Workbench 新增或改版可编辑教学主题包。适用
 
 ## 4. 渲染、检查、交付
 
-预览必须由当前模板渲染。脚本需要 LibreOffice、Pillow、pypdfium2，缺少 Python 库时仅在本次制作环境中安装。以下命令在项目根目录执行，替换示例目录名。若找不到 LibreOffice，可追加 `--soffice` 和可执行文件路径。
+预览必须由当前模板渲染。与成品导出共用 Docker Compose 管理的 LibreOffice 服务。脚本需要 Pillow 和 pypdfium2，缺少 Python 库时仅在本次制作环境中安装。以下命令在项目根目录执行，替换示例目录名。服务已就绪时跳过第一条命令。
 
 ```powershell
+docker compose up -d --build --wait libreoffice
 python .agents/skills/create-pptx-theme/scripts/render_previews.py benchmarks/themes/geo-atlas
 python -m unittest discover -s tests -v
 ```

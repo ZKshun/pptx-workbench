@@ -2,7 +2,7 @@
 
 > [项目文档](https://github.com/ZKshun/pptx-workbench/blob/v1/lxs-2026-12-14/docs/09-PPTX%E5%AF%BC%E5%87%BA%E5%BC%95%E6%93%8E%E9%80%89%E5%9E%8B.md) · [GitHub Issue #8](https://github.com/ZKshun/pptx-workbench/issues/8) · 2026-12-17
 >
-> 对应 [v1 第二阶段规划 · Issue #7](https://github.com/ZKshun/pptx-workbench/issues/7)。本文记录技术建议，尚未做两个引擎的同稿导出对照，也未锁定最终依赖。
+> 对应 [v1 第二阶段开发记录 · Issue #7](https://github.com/ZKshun/pptx-workbench/issues/7)。已采用 pptx-automizer 0.9.4。前四节保留原始选型依据，第五节记录项目实测，未运行双引擎同稿对照。
 
 ## 一、建议
 
@@ -57,3 +57,16 @@
 | 物理第 10 页 | 表格仍可逐格编辑，数据、行列、样式与预期相符 |
 
 用渲染图检查视觉效果，再在 PowerPoint 中抽查打开、编辑和保存。若 pptx-automizer 通过以上验证，就采用该方案并锁定实测版本。若关键能力需要大量自定义 XML 或出现无法解决的保真问题，再用相同样例验证 python-pptx，比较额外代码量、部署成本和成品质量后决定。
+
+## 五、选型结果（2026-12-17）
+
+**采用 Python 适配器和 Node.js 子进程，锁定 pptx-automizer 0.9.4。** 此版本已能完成现有主题包的全部必需操作，保留单一导出引擎。选型依据是当前样板的实际兼容性，尚无证据比较两个库的速度或最终视觉质量。
+
+| 实测发现 | 处理方式 |
+|---|---|
+| 同一原生样板可连续复制，但仅复制备注无法得到每页新讲稿 | 在副本的备注正文框写入该页讲稿，同步更新页码。 |
+| 原样板的图片裁切会影响替换结果 | 取消原始裁切，依据新图与图槽宽高比重新计算，保留原图字节及图片对象。 |
+| 样表数据行数少于模板 | 删除多余示例行，按实际行数重新分配原表高度。 |
+| 内置清理后仍可能遗留旧备注、关系文件和失效图片引用 | 在输出包中清理原样板残留，更新文档属性与内容类型，使用关系目标检查回归。 |
+
+Microsoft PowerPoint 16.0 通过了 10 页技术样例的原生编辑与重开。四份整课通过了结构检查、LibreOffice 渲染与 WPS 编辑重开，完整 PowerPoint 复测受本机授权提示阻塞。详见[第二阶段验收记录](https://github.com/ZKshun/pptx-workbench/issues/7)。

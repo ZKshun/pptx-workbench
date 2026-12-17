@@ -1,12 +1,12 @@
 # PPTX Workbench
 
-面向教学课件的多 Agent PPTX 生成工程。v1 第一阶段根据教学内容稿与可编辑样板库生成页面制作稿 JSON。
+面向教学课件的多 Agent PPTX 生成工程。v1 第一阶段从教学内容稿与可编辑样板库生成页面制作稿，第二阶段复用制作稿导出原生可编辑的 PPTX 和逐页 PNG。
 
 ## 开发进度
 
 - [第一阶段开发说明](docs/05-v1第一阶段-页面设计与制作.md) · [Issue #4](https://github.com/ZKshun/pptx-workbench/issues/4)
-- [第二阶段规划](docs/08-v1第二阶段-PPTX导出与预览.md) · [Issue #7](https://github.com/ZKshun/pptx-workbench/issues/7) · 从页面制作稿导出可编辑 PPTX 和逐页预览，尚未开发。
-- [PPTX 导出引擎选型](docs/09-PPTX导出引擎选型.md) · [Issue #8](https://github.com/ZKshun/pptx-workbench/issues/8) · 对比 python-pptx 与 pptx-automizer，记录选型依据和待验证项。
+- [第二阶段开发说明](docs/08-v1第二阶段-PPTX导出与预览.md) · [Issue #7](https://github.com/ZKshun/pptx-workbench/issues/7) · 导出流程、运行方法、四门课件的验收结果和局限。
+- [PPTX 导出引擎选型](docs/09-PPTX导出引擎选型.md) · [Issue #8](https://github.com/ZKshun/pptx-workbench/issues/8) · 已采用 pptx-automizer 0.9.4。
 - [项目开发原则](Principle.md)
 - [基准数据与样板预览](benchmarks/README.md) · 四份课程、三套可编辑主题包
 - [目录与代码阅读顺序](docs/05-v1第一阶段-页面设计与制作.md#第一阶段目录与阅读顺序) · 跟着物理第 13 页理解两个 Agent 的分工
@@ -19,10 +19,11 @@
 
 ## 快速验证
 
-在仓库根目录使用 Python 3.11 或更高版本。以下命令安装依赖并运行离线测试。
+在仓库根目录使用 Python 3.11 或更高版本和 Node.js（实测 22）。生成预览还需要 LibreOffice，确保 `soffice` 在 PATH 中或安装在 Windows 默认目录。以下命令安装依赖并运行离线测试。
 
 ```powershell
 python -m pip install .
+npm ci --ignore-scripts
 python -m unittest discover -s tests -v
 ```
 
@@ -32,7 +33,17 @@ python -m unittest discover -s tests -v
 python -m src.main --lesson physics --theme academic
 ```
 
-在 `outputs/<run_id>/` 中，`model.json` 记录模型参数和版本，`design.json` 记录选型，`production.json` 保存完整页面制作稿。SQLite 记录位于 `outputs/workbench.db`。当前阶段不导出成品课件。
+在 `outputs/<run_id>/` 中，`model.json` 记录模型参数和版本，`design.json` 记录选型，`production.json` 保存完整页面制作稿。SQLite 记录位于 `outputs/workbench.db`。
+
+## 导出已有制作稿
+
+把下面的 `<run_id>` 换成第一阶段输出的目录名。已有运行快照时直接执行此命令，无需模型密钥。
+
+```powershell
+python -m src.exporter.export --run-id "<run_id>"
+```
+
+成品保存在同一目录的 `presentation.pptx` 与 `previews/`。重新导出成功会替换这两项，手动编辑过的成品请先另存。保留对应版本的 `benchmarks/lessons/` 与 `benchmarks/themes/`，程序会核对文件指纹。
 
 ## 项目目标
 

@@ -1,0 +1,7 @@
+{
+  "name": "pptx-workbench",
+  "private": true,
+  "dependencies": {
+    "pptx-automizer": "0.9.4"
+  }
+}

@@ -5,6 +5,8 @@
 ## 开发进度
 
 - [第一阶段开发说明](docs/05-v1第一阶段-页面设计与制作.md) · [Issue #4](https://github.com/ZKshun/pptx-workbench/issues/4)
+- [第二阶段规划](docs/08-v1第二阶段-PPTX导出与预览.md) · [Issue #7](https://github.com/ZKshun/pptx-workbench/issues/7) · 从页面制作稿导出可编辑 PPTX 和逐页预览，尚未开发。
+- [PPTX 导出引擎选型](docs/09-PPTX导出引擎选型.md) · [Issue #8](https://github.com/ZKshun/pptx-workbench/issues/8) · 对比 python-pptx 与 pptx-automizer，记录选型依据和待验证项。
 - [项目开发原则](Principle.md)
 - [基准数据与样板预览](benchmarks/README.md) · 四份课程、三套可编辑主题包
 - [目录与代码阅读顺序](docs/05-v1第一阶段-页面设计与制作.md#第一阶段目录与阅读顺序) · 跟着物理第 13 页理解两个 Agent 的分工

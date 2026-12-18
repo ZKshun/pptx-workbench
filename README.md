@@ -4,6 +4,7 @@
 
 ## 开发进度
 
+- [多分支并行开发与协作约定](docs/11-多分支并行开发与协作约定.md) · [Issue #10](https://github.com/ZKshun/pptx-workbench/issues/10) · v1、v2、v3 的职责、数据交接、阶段合并与公共 Skill 和规则同步。
 - [v2 第一阶段 · 教学 PPTX 解析工具](docs/10-v2第一阶段-解析工具.md) · [Issue #9](https://github.com/ZKshun/pptx-workbench/issues/9) · `template_build/` 独立解析教学原稿，输出页面结构和逐页预览。与 `src/` 共用 `shared/render.py`。
 - [第一阶段开发说明](docs/05-v1第一阶段-页面设计与制作.md) · [Issue #4](https://github.com/ZKshun/pptx-workbench/issues/4)
 - [第二阶段开发说明](docs/08-v1第二阶段-PPTX导出与预览.md) · [Issue #7](https://github.com/ZKshun/pptx-workbench/issues/7) · 导出流程、运行方法、四门课件的验收结果和局限。

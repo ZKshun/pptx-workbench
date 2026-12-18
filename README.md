@@ -8,6 +8,7 @@
 - [v2 第一阶段 · 教学 PPTX 解析工具](docs/10-v2第一阶段-解析工具.md) · [Issue #9](https://github.com/ZKshun/pptx-workbench/issues/9) · `template_build/` 独立解析教学原稿，输出页面结构和逐页预览。与 `src/` 共用 `shared/render.py`。
 - [第一阶段开发说明](docs/05-v1第一阶段-页面设计与制作.md) · [Issue #4](https://github.com/ZKshun/pptx-workbench/issues/4)
 - [第二阶段开发说明](docs/08-v1第二阶段-PPTX导出与预览.md) · [Issue #7](https://github.com/ZKshun/pptx-workbench/issues/7) · 导出流程、运行方法、四门课件的验收结果和局限。
+- [v1 四套课件深度审查与成品审校基准](docs/13-v1四套课件深度审查与成品审校基准.md) · [Issue #12](https://github.com/ZKshun/pptx-workbench/issues/12) · 78 页审阅结果、问题归因、误报对照与复测方法。
 - [PPTX 导出引擎选型](docs/09-PPTX导出引擎选型.md) · [Issue #8](https://github.com/ZKshun/pptx-workbench/issues/8) · 已采用 pptx-automizer 0.9.4。
 - [项目开发原则](Principle.md)
 - [基准数据与样板预览](benchmarks/README.md) · 四份课程、三套可编辑主题包

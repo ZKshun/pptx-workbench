@@ -164,12 +164,14 @@ pptx-workbench/
 │   │
 │   ├── exporter/                # 新增
 │   │   ├── adapter.py           # 导出适配器
-│   │   ├── export.py            # 导出流程入口
-│   │   └── automizer.js         # PPTX 原生操作
+│   │   └── export.py            # 导出流程入口
 │   │
 │   └── main.py
 │
-├── shared/render.py             # v2 第一阶段迁入，与样板库共用
+├── shared/
+│   ├── render.py                # v2 第一阶段迁入，与样板库共用
+│   ├── exporter.py              # v2 第三阶段共享单页映射与写入
+│   └── automizer.js             # PPTX 原生操作
 ├── package.json                 # Node.js 依赖
 ├── pyproject.toml
 ├── tests/
@@ -280,8 +282,9 @@ python -m src.exporter.export --run-id "<run_id>"
 | 文件 | 行为 |
 |---|---|
 | `src/exporter/adapter.py` | 读取同次运行的 model、content、manifest、production 四份快照，核对课程、主题、页序、修订、槽位及文件指纹。以清单中的原生对象名为键，解析课程原图、尺寸、适配方式和替代文字。 |
-| `src/exporter/export.py` | 每份课件启动一次 Node 子进程，通过标准输入传递 UTF-8 JSON。渲染通过后发布文件，生成或渲染失败保留上一份成品。 |
-| `src/exporter/automizer.js` | 按制作稿顺序复制样板，保留可编辑文字、表格与图形。处理局部加粗、中文断行、两种图片适配、备注、页码和旧样板引用。 |
+| `src/exporter/export.py` | 调用共享导出，渲染通过后发布文件，生成或渲染失败保留上一份成品。 |
+| `shared/exporter.py` | 按对象名生成单页请求。每份课件启动一次 Node 子进程，通过标准输入传递 UTF-8 JSON。 |
+| `shared/automizer.js` | 按制作稿顺序复制样板，保留可编辑文字、表格与图形。处理局部加粗、中文断行、两种图片适配、备注、页码和旧样板引用。 |
 | `shared/render.py` | 调用容器转换 PPTX，在内存中读取 PDF，核对页数后由 pypdfium2 生成 1600 × 900 的课件预览。 |
 | `.agents/skills/create-pptx-theme/scripts/render_previews.py` | 复用同一转换函数，生成 960 × 540 的样板预览和整套审阅图。 |
 

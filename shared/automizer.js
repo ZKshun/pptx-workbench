@@ -99,12 +99,17 @@ async function save(deck, output, title, count) {
   }
   zip.file('[Content_Types].xml', types.toString());
   const app = await archive.readXml('docProps/app.xml');
-  for (const tag of ['Slides', 'Notes']) first(app, tag).textContent = String(count);
+  for (const tag of ['Slides', 'Notes']) {
+    const field = first(app, tag);
+    if (field) field.textContent = String(count);
+  }
   for (const tag of ['HeadingPairs', 'TitlesOfParts']) all(app, tag).forEach(remove);
   zip.file('docProps/app.xml', app.toString());
   const core = await archive.readXml('docProps/core.xml');
-  first(core, 'dc:title').textContent = title;
-  first(core, 'dc:subject').textContent = '教学课件';
+  for (const [tag, value] of [['dc:title', title], ['dc:subject', '教学课件']]) {
+    const field = first(core, tag);
+    if (field) field.textContent = value;
+  }
   zip.file('docProps/core.xml', core.toString());
   for (const name of Object.keys(zip.files)) if (zip.files[name].dir) delete zip.files[name];
   fs.writeFileSync(output, await zip.generateAsync({ type: 'nodebuffer', compression: 'DEFLATE' }));

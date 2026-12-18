@@ -1,45 +1,22 @@
 import json
 from pathlib import Path
 
+from shared.exporter import page_request
 from src.agents.pipeline import fingerprint
 from src.schemas import Lesson, Manifest, Page, Production, Sample
 from src.tools.templates import validate_inputs
 
 
 def _page_request(page: Production, source: Page, sample: Sample, lesson: Lesson, lesson_dir: Path):
-    slots = sample.slots
-    image_keys = [k for k, slot in slots.items() if slot.type == "image"]
-    missing = page.bindings.keys() ^ (slots.keys() - set(image_keys))
-    if missing:
-        raise ValueError(f"{page.page_id} 槽位不匹配 {sorted(missing)}")
+    image_keys = [k for k, slot in sample.slots.items() if slot.type == "image"]
     if len(image_keys) != len(source.asset_ids) or page.assets != dict(zip(image_keys, source.asset_ids)):
         raise ValueError(f"{page.page_id} 图片槽位与课程素材不匹配")
-    if len({s.object_name for s in slots.values()}) != len(slots):
-        raise ValueError(f"{page.page_id} 样板对象名重复")
-
-    texts, tables, images, bold = {}, {}, {}, {}
-    for key, slot in slots.items():
-        name = slot.object_name
-        if slot.type == "image":
-            asset = lesson.assets[page.assets[key]]
-            images[name] = {"path": str(lesson_dir / asset.path), "description": asset.description,
-                            "width": asset.width, "height": asset.height, "fit": asset.fit_mode}
-        elif slot.type == "table":
-            rows = page.bindings[key]
-            if (not isinstance(rows, list) or not rows or len(rows) > slot.rows
-                    or any(len(row) != slot.columns for row in rows)):
-                raise ValueError(f"{page.page_id}.{key} 表格行列与样板不符")
-            tables[name] = rows
-        else:
-            if not isinstance(page.bindings[key], str):
-                raise ValueError(f"{page.page_id}.{key} 槽位需要文字")
-            texts[name] = page.bindings[key]
-    for key, phrase in page.overrides.items():
-        if key not in slots or phrase not in texts.get(slots[key].object_name, ""):
-            raise ValueError(f"{page.page_id}.{key} 强调内容不在文字中")
-        bold[slots[key].object_name] = phrase
-    return {"page_id": page.page_id, "source_slide": sample.source_slide, "texts": texts,
-            "images": images, "tables": tables, "bold": bold, "speaker_notes": page.speaker_notes}
+    images = {}
+    for key, asset_id in page.assets.items():
+        asset = lesson.assets[asset_id]
+        images[key] = {"path": str(lesson_dir / asset.path), "description": asset.description,
+                       "width": asset.width, "height": asset.height, "fit": asset.fit_mode}
+    return page_request(page.page_id, sample, page.bindings, images, page.overrides, page.speaker_notes)
 
 
 def build_request(folder: Path) -> dict:

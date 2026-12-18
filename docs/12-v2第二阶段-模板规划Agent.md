@@ -211,7 +211,7 @@ flowchart TD
 
 ## 5. 程序如何生成可试填草稿
 
-程序在两轮之间计算容量、检查对象，第二轮后只将合格的 `candidate` 组装成草稿。`section_count` 取 `groups` 的长度并核对正文组数，`required_image_count` 与 `supported_elements` 从最终槽位统计，`sample_id` 从原始页码生成。按现有 [数据模型](../src/schemas.py)、[候选筛选](../src/tools/templates.py)、[页面制作](../src/agents/page_producer/agent.py) 和 [导出实现](../src/exporter/automizer.js) 验证。
+程序在两轮之间计算容量、检查对象，第二轮后只将合格的 `candidate` 组装成草稿。`section_count` 取 `groups` 的长度并核对正文组数，`required_image_count` 与 `supported_elements` 从最终槽位统计，`sample_id` 从原始页码生成。按现有 [数据模型](../src/schemas.py)、[候选筛选](../src/tools/templates.py)、[页面制作](../src/agents/page_producer/agent.py) 和 [导出实现](../shared/automizer.js) 验证。
 
 | 检查项 | 可进入草稿的条件 |
 |---|---|

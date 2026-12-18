@@ -35,13 +35,16 @@ def convert_to_pdf(pptx: Path, *, include_hidden: bool = False) -> bytes:
     return data
 
 
-def render(pptx: Path, page_count: int, *, include_hidden: bool = False) -> Path:
-    previews = pptx.parent / "previews"
-    with pdfium.PdfDocument(convert_to_pdf(pptx, include_hidden=include_hidden)) as document:
-        if len(document) != page_count:
-            raise ValueError(f"预览页数不符，预计 {page_count} 页，实际 {len(document)} 页")
-        previews.mkdir()
-        for index, page in enumerate(document, 1):
-            image = page.render(scale=1600 / page.get_width()).to_pil()
-            image.save(previews / f"{index:02d}.png")
+def render_pdf(document: pdfium.PdfDocument, page_count: int, previews: Path) -> Path:
+    if len(document) != page_count:
+        raise ValueError(f"预览页数不符，预计 {page_count} 页，实际 {len(document)} 页")
+    previews.mkdir()
+    for index, page in enumerate(document, 1):
+        image = page.render(scale=1600 / page.get_width()).to_pil()
+        image.save(previews / f"{index:02d}.png")
     return previews
+
+
+def render(pptx: Path, page_count: int, *, include_hidden: bool = False) -> Path:
+    with pdfium.PdfDocument(convert_to_pdf(pptx, include_hidden=include_hidden)) as document:
+        return render_pdf(document, page_count, pptx.parent / "previews")

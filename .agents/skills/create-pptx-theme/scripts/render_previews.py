@@ -7,7 +7,7 @@ import pypdfium2 as pdfium
 from PIL import Image, ImageDraw
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[4]))
-from src.exporter.render import convert_to_pdf
+from shared.render import convert_to_pdf
 
 
 def render(theme: Path):

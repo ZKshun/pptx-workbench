@@ -6,7 +6,7 @@ from unittest.mock import patch
 
 from PIL import Image
 
-from src.exporter.render import render
+from shared.render import render
 
 
 def two_pages():
@@ -22,7 +22,7 @@ class RenderTests(unittest.TestCase):
         self.addCleanup(tmp.cleanup)
         self.pptx = Path(tmp.name) / "课堂 示例.pptx"
         self.pptx.write_bytes(b"PK\x03\x04\x00\xff")
-        self.connect = self.enterContext(patch("src.exporter.render.HTTPConnection"))
+        self.connect = self.enterContext(patch("shared.render.HTTPConnection"))
         self.client = self.connect.return_value
         self.response = self.client.getresponse.return_value
         self.response.status = 200
@@ -35,6 +35,7 @@ class RenderTests(unittest.TestCase):
         self.assertEqual((method, path), ("POST", "/forms/libreoffice/convert"))
         boundary = headers["Content-Type"].split("boundary=")[1].encode()
         self.assertIn(b'name="files"; filename="presentation.pptx"', body)
+        self.assertNotIn(b'exportHiddenSlides', body)
         self.assertTrue(body.endswith(b"\r\n\r\n" + self.pptx.read_bytes() + b"\r\n--" + boundary + b"--\r\n"))
         self.client.close.assert_called_once()
         self.assertEqual(set(self.pptx.parent.iterdir()), {self.pptx, previews})
@@ -44,6 +45,13 @@ class RenderTests(unittest.TestCase):
                 self.assertEqual(image.format, "PNG")
                 self.assertEqual(image.size, (1600, 900))
                 self.assertGreater(image.getpixel((0, 0))[channel], 240)
+
+    def test_include_hidden_slides(self):
+        render(self.pptx, 2, include_hidden=True)
+        _, _, body, headers = self.client.request.call_args.args
+        boundary = headers["Content-Type"].split("boundary=")[1].encode()
+        field = b'Content-Disposition: form-data; name="exportHiddenSlides"\r\n\r\ntrue\r\n'
+        self.assertTrue(body.startswith(b"--" + boundary + b"\r\n" + field + b"--" + boundary + b"\r\n"))
 
     def test_service_unavailable(self):
         self.client.request.side_effect = ConnectionRefusedError()

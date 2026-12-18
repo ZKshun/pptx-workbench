@@ -6,11 +6,15 @@ from uuid import uuid4
 import pypdfium2 as pdfium
 
 
-def convert_to_pdf(pptx: Path) -> bytes:
+def convert_to_pdf(pptx: Path, *, include_hidden: bool = False) -> bytes:
     """只向本机的 Gotenberg 服务提交一份 PPTX，直接读取 PDF 响应。"""
     boundary = uuid4().hex
-    body = (
+    hidden = (
         f'--{boundary}\r\n'
+        'Content-Disposition: form-data; name="exportHiddenSlides"\r\n\r\ntrue\r\n'
+    ) if include_hidden else ""
+    body = (
+        f'{hidden}--{boundary}\r\n'
         'Content-Disposition: form-data; name="files"; filename="presentation.pptx"\r\n'
         'Content-Type: application/vnd.openxmlformats-officedocument.presentationml.presentation\r\n\r\n'
     ).encode() + pptx.read_bytes() + f"\r\n--{boundary}--\r\n".encode()
@@ -31,9 +35,9 @@ def convert_to_pdf(pptx: Path) -> bytes:
     return data
 
 
-def render(pptx: Path, page_count: int) -> Path:
+def render(pptx: Path, page_count: int, *, include_hidden: bool = False) -> Path:
     previews = pptx.parent / "previews"
-    with pdfium.PdfDocument(convert_to_pdf(pptx)) as document:
+    with pdfium.PdfDocument(convert_to_pdf(pptx, include_hidden=include_hidden)) as document:
         if len(document) != page_count:
             raise ValueError(f"预览页数不符，预计 {page_count} 页，实际 {len(document)} 页")
         previews.mkdir()

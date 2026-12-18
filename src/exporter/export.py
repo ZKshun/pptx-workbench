@@ -6,7 +6,7 @@ from pathlib import Path
 from uuid import uuid4
 
 from src.exporter.adapter import build_request
-from src.exporter.render import render
+from shared.render import render
 
 
 def write_pptx(request: dict, target: Path):

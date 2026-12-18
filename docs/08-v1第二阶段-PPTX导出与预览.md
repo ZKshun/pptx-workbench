@@ -165,11 +165,11 @@ pptx-workbench/
 │   ├── exporter/                # 新增
 │   │   ├── adapter.py           # 导出适配器
 │   │   ├── export.py            # 导出流程入口
-│   │   ├── render.py            # 成品渲染
 │   │   └── automizer.js         # PPTX 原生操作
 │   │
 │   └── main.py
 │
+├── shared/render.py             # v2 第一阶段迁入，与样板库共用
 ├── package.json                 # Node.js 依赖
 ├── pyproject.toml
 ├── tests/
@@ -282,7 +282,7 @@ python -m src.exporter.export --run-id "<run_id>"
 | `src/exporter/adapter.py` | 读取同次运行的 model、content、manifest、production 四份快照，核对课程、主题、页序、修订、槽位及文件指纹。以清单中的原生对象名为键，解析课程原图、尺寸、适配方式和替代文字。 |
 | `src/exporter/export.py` | 每份课件启动一次 Node 子进程，通过标准输入传递 UTF-8 JSON。渲染通过后发布文件，生成或渲染失败保留上一份成品。 |
 | `src/exporter/automizer.js` | 按制作稿顺序复制样板，保留可编辑文字、表格与图形。处理局部加粗、中文断行、两种图片适配、备注、页码和旧样板引用。 |
-| `src/exporter/render.py` | 调用容器转换 PPTX，在内存中读取 PDF，核对页数后由 pypdfium2 生成 1600 × 900 的课件预览。 |
+| `shared/render.py` | 调用容器转换 PPTX，在内存中读取 PDF，核对页数后由 pypdfium2 生成 1600 × 900 的课件预览。 |
 | `.agents/skills/create-pptx-theme/scripts/render_previews.py` | 复用同一转换函数，生成 960 × 540 的样板预览和整套审阅图。 |
 
 上文 `operations` 是原规划示意。实际内部请求用 `template`、`title` 和 `pages` 表示整课。每页用 `page_id`、`source_slide`、`texts`、`images`、`tables`、`bold`、`speaker_notes` 表示。无需再存一份稿件。版本或文件指纹不匹配时停止，恢复原版本课程与主题包后可复测。

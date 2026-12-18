@@ -5,8 +5,11 @@ description = "从教学内容稿和样板生成页面制作稿、可编辑 PPTX
 requires-python = ">=3.11"
 dependencies = ["pydantic>=2.7,<3", "Pillow>=10", "pypdfium2>=5.13,<6"]
 
+[project.optional-dependencies]
+template-build = ["python-pptx>=1.0.2,<2"]
+
 [tool.setuptools.packages.find]
-include = ["src*"]
+include = ["src*", "shared", "template_build"]
 
 [tool.setuptools.package-data]
 "*" = ["*.md", "*.js"]

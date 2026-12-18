@@ -1,22 +1,12 @@
 import argparse
-import json
 import shutil
 import subprocess
 from pathlib import Path
 from uuid import uuid4
 
-from src.exporter.adapter import build_request
+from shared.exporter import write_pptx
 from shared.render import render
-
-
-def write_pptx(request: dict, target: Path):
-    result = subprocess.run(
-        ["node", Path(__file__).with_name("automizer.js"), target.resolve()],
-        input=json.dumps(request, ensure_ascii=False).encode("utf-8"),
-        capture_output=True, timeout=120,
-    )
-    if result.returncode:
-        raise RuntimeError(result.stderr.decode("utf-8", errors="replace").strip())
+from src.exporter.adapter import build_request
 
 
 def export(folder: Path) -> Path:

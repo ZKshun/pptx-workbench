@@ -6,6 +6,11 @@ from unittest.mock import patch
 from xml.etree import ElementTree as ET
 from zipfile import ZipFile
 
+import pypdfium2 as pdfium
+from PIL import Image
+
+from shared.exporter import page_request
+from shared.render import render_pdf
 from src.exporter.export import export, write_pptx
 from src.schemas import Manifest
 
@@ -34,6 +39,46 @@ def text(node):
 
 
 class ExportTests(unittest.TestCase):
+    def test_shared_request_checks_explicit_image_slot(self):
+        manifest = Manifest.model_validate_json(Path("benchmarks/themes/academic/manifest.json").read_bytes())
+        sample = next(s for s in manifest.samples if s.required_image_count == 1)
+        sample.slots["image"].object_name = "试填主图"
+        bindings = {k: k for k in sample.slots if k != "image"}
+        image = example(sample, 1)["images"]["试填主图"]
+        request = page_request("normal", sample, bindings, {"image": image}, {}, "试填")
+        self.assertEqual(request["images"], {"试填主图": image})
+        for images in ({}, {"left_image": image}, {"image": image, "extra": image}):
+            with self.assertRaisesRegex(ValueError, "槽位"):
+                page_request("normal", sample, bindings, images, {}, "试填")
+
+    def test_optional_document_properties(self):
+        theme = Path("benchmarks/themes/academic")
+        sample = Manifest.model_validate_json((theme / "manifest.json").read_bytes()).samples[0]
+        with TemporaryDirectory() as tmp:
+            source, target = Path(tmp) / "minimal.pptx", Path(tmp) / "output.pptx"
+            with ZipFile(theme / "template.pptx") as original, ZipFile(source, "w") as deck:
+                for part in original.namelist():
+                    raw = original.read(part)
+                    if part in ("docProps/app.xml", "docProps/core.xml"):
+                        root = ET.fromstring(raw)
+                        root.clear()
+                        raw = ET.tostring(root)
+                    deck.writestr(part, raw)
+            write_pptx({"template": str(source), "title": "试填", "pages": [example(sample, 0)]}, target)
+            with ZipFile(target) as deck:
+                self.check_parts(deck, 1)
+
+    def test_render_pdf_reuses_open_document(self):
+        with pdfium.PdfDocument.new() as pdf, TemporaryDirectory() as tmp:
+            pdf.new_page(800, 400).close()
+            previews = Path(tmp) / "previews"
+            with self.assertRaisesRegex(ValueError, "页数"):
+                render_pdf(pdf, 2, previews)
+            render_pdf(pdf, 1, previews)
+            self.assertEqual(len(pdf), 1)
+            with Image.open(previews / "01.png") as image:
+                self.assertEqual(image.size, (1600, 800))
+
     def test_native_samples(self):
         for path in Path("benchmarks/themes").glob("*/manifest.json"):
             with self.subTest(theme=path.parent.name), TemporaryDirectory() as tmp:

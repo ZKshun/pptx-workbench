@@ -5,6 +5,7 @@
 ## 开发进度
 
 - [多分支并行开发与协作约定](docs/11-多分支并行开发与协作约定.md) · [Issue #10](https://github.com/ZKshun/pptx-workbench/issues/10) · v1、v2、v3 的职责、数据交接、阶段合并与公共 Skill 和规则同步。
+- [v2 第三阶段 · 自动试填与效果验证](docs/15-v2第三阶段-自动试填与效果验证提案.md#8-实施与验证) · [Issue #17](https://github.com/ZKshun/pptx-workbench/issues/17) · 从分析草稿生成可编辑测试稿、预览与复核清单。三套主题共试填 165 页，支持局部复测和中断恢复。
 - [v2 第二阶段 · 模板规划 Agent](docs/12-v2第二阶段-模板规划Agent.md) · [Issue #11](https://github.com/ZKshun/pptx-workbench/issues/11) · 分析原生对象，复核教学用途，比较相似页面，输出逐页决策和候选清单。支持按批次恢复和基准评估。详见[图槽和用途复测结果](docs/12a-v2第二阶段-教学用途与图片槽位优化提案.md#6-实施与验证)。
 - [v2 第一阶段 · 教学 PPTX 解析工具](docs/10-v2第一阶段-解析工具.md) · [Issue #9](https://github.com/ZKshun/pptx-workbench/issues/9) · `template_build/` 独立解析教学原稿，输出页面结构和逐页预览。与 `src/` 共用 `shared/render.py`。
 - [第一阶段开发说明](docs/05-v1第一阶段-页面设计与制作.md) · [Issue #4](https://github.com/ZKshun/pptx-workbench/issues/4)
